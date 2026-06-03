@@ -10,8 +10,6 @@
 #include <iostream>
 #include <random>
 #include <string>
-#include <sys/stat.h>
-#include <sys/types.h>
 
 namespace genshin {
 
@@ -43,7 +41,7 @@ static constexpr double main_hp_flat[3][6] = {
 };
 
 static constexpr double main_atk_flat[3][6] = {
-//              +0       +4      +8     +12     +16     +20
+//               +0      +4      +8     +12     +16     +20
     /* 3★ */ { 28.0,   60.0,   91.0,  123.0,   NA,     NA  },
     /* 4★ */ { 42.0,   90.0,  137.0,  185.0,  232.0,   NA  },
     /* 5★ */ { 47.0,  100.0,  152.0,  205.0,  258.0,  311.0 }
@@ -64,7 +62,7 @@ static constexpr double main_def_percent[3][6] = {
 };
 
 static constexpr double main_elemental_mastery[3][6] = {
-//               +0     +4      +8     +12     +16     +20
+//               +0      +4      +8     +12     +16     +20
     /* 3★ */ { 21.0,   44.8,   68.5,   92.3,    NA,     NA  },
     /* 4★ */ { 25.2,   53.7,   82.2,  110.8,  139.3,    NA  },
     /* 5★ */ { 28.0,   59.7,   91.4,  123.1,  154.8,  186.5 }
