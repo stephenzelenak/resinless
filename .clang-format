@@ -1,0 +1,49 @@
+# Basic formatting rules for C++ using clang-format
+
+Language: Cpp
+BasedOnStyle: Microsoft
+IndentWidth: 4            # Use 4 spaces for indentation
+TabWidth: 4               # Width of tab characters
+UseTab: Never             # Never use tabs, only spaces
+AccessModifierOffset: -4
+
+# Braces settings
+BreakBeforeBraces: Custom
+BraceWrapping:
+  AfterClass: true             # Put braces on the next line after class definition
+  AfterControlStatement: true  # Always place braces after control statements (e.g., if, for)
+  AfterEnum: true              # Place braces after enum declaration
+  AfterFunction: true          # Place braces after function definitions
+  AfterNamespace: false        # Namespace braces stay on the same line
+  BeforeCatch: true            # Place catch braces on a new line
+  BeforeElse: true             # Place else braces on a new line
+  SplitEmptyFunction: false    # Keep empty functions on one line
+  SplitEmptyRecord: true       # Split empty classes into two lines
+
+# Column limit and alignment
+ColumnLimit: 120             # Set maximum line length to 120 characters
+AlignTrailingComments: true  # Align trailing comments
+
+AlignConsecutiveDeclarations:
+  Enabled: false
+  AcrossEmptyLines: false
+  AcrossComments: false
+
+AlignConsecutiveAssignments:
+  Enabled: false
+  AcrossEmptyLines: false
+  AcrossComments: false
+
+AllowShortEnumsOnASingleLine: false
+InsertNewlineAtEOF: true
+IndentPPDirectives: AfterHash
+
+# Control statements
+AllowShortIfStatementsOnASingleLine: false  # Always split if-else statements into multiple lines
+
+# Miscellaneous settings
+KeepEmptyLinesAtEOF: true
+SortIncludes: false                   # Don't automatically sort using directives
+SpaceBeforeParens: ControlStatements  # Add space before parentheses in control statements
+PointerAlignment: Left
+
