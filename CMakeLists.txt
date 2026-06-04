@@ -8,7 +8,6 @@ set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 add_executable(resinless src/main.cpp
                          src/artifact.cpp
                          src/domain.cpp
-                         src/artifact_set.cpp
                          src/json_loader.cpp
                          src/rng.cpp)
 
