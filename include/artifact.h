@@ -72,6 +72,7 @@ struct Artifact
 {
     double main_stat_value = 0.0;
     std::array<Affix, 4> substats;
+    std::string set_id;
     Rarity rarity = Rarity::five_star;
     ArtifactSlot slot = ArtifactSlot::flower;
     StatType main_stat = StatType::hp_flat;
