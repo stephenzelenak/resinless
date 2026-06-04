@@ -1,4 +1,4 @@
-.PHONY: all debug release clean
+.PHONY: all debug release install clean
 
 all: debug
 
@@ -9,6 +9,9 @@ debug:
 release:
 	cmake --preset release
 	cmake --build --preset release
+
+install: release
+	cmake --install build/release
 
 clean:
 	rm -rf build/
