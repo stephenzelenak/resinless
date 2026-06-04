@@ -56,36 +56,40 @@
             "name": "Tiny Miracle",
             "id": "tiny_miracle",
             "rarity": [
-                3,
-{
-    "artifact_sets": [
+                3
+            ],
+            "2pc_bonus": "All Elemental RES increased by 20%.",
+            "4pc_bonus": "Incoming Elemental DMG increases corresponding Elemental RES by 30% for 10s. Can only occur once every 10s."
+        },
         {
             "name": "Resolution of Sojourner",
             "id": "resolution_of_sojourne",
-            "rarity": [3, 4],
+            "rarity": [
+                3,
+                4
+            ],
             "2pc_bonus": "ATK +18%",
             "4pc_bonus": "Increases Charged Attack CRIT Rate by 30%"
         },
         {
             "name": "Tiny Miracle",
             "id": "tiny_miracle",
-            "rarity": [3, 4],
+            "rarity": [
+                3,
+                4
+            ],
             "2pc_bonus": "All Elemental RES increased by 20%",
             "4pc_bonus": "Incoming Elemental DMG increases corresponding Elemental RES by 30% for 10s. Can only occur once every 10s."
         },
         {
             "name": "Berserker",
             "id": "berserker",
-            "rarity": [3, 4],
-            "2pc_bonus": "CRIT Rate +12%",
-            "4pc_bonus": "When HP is below 70%, CRIT Rate increases by an additional 24%."
-        },
-    ]
-}
+            "rarity": [
+                3,
                 4
             ],
-            "2pc_bonus": "All Elemental RES increased by 20%.",
-            "4pc_bonus": "Incoming Elemental DMG increases corresponding Elemental RES by 30% for 10s. Can only occur once every 10s."
+            "2pc_bonus": "CRIT Rate +12%",
+            "4pc_bonus": "When HP is below 70%, CRIT Rate increases by an additional 24%."
         },
         {
             "name": "Berserker",
