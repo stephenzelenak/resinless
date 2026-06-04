@@ -1,0 +1,193 @@
+{
+    "domains": [
+        {
+            "name": "Domain of Guyun",
+            "id": "domain_of_guyun",
+            "resin_cost": 20,
+            "drops": [
+                "archaic_petra",
+                "retracing_bolide"
+            ]
+        },
+        {
+            "name": "Midsummer Courtyard",
+            "id": "midsummer_courtyard",
+            "resin_cost": 20,
+            "drops": [
+                "thundering_fury",
+                "thundersoother"
+            ]
+        },
+        {
+            "name": "Valley of Remembrance",
+            "id": "valley_of_remembrance",
+            "resin_cost": 20,
+            "drops": [
+                "viridescent_venerer",
+                "maiden_beloved"
+            ]
+        },
+        {
+            "name": "City of Gold",
+            "id": "city_of_gold",
+            "resin_cost": 20,
+            "drops": [
+                "desert_pavilion_chronicle",
+                "flower_of_paradise_lost"
+            ]
+        },
+        {
+            "name": "Denouement of Sin",
+            "id": "denouement_of_sin",
+            "resin_cost": 20,
+            "drops": [
+                "marechaussee_hunter",
+                "golden_troupe"
+            ]
+        },
+        {
+            "name": "Derelict Masonry Dock",
+            "id": "derelict_masonry_dock",
+            "resin_cost": 20,
+            "drops": [
+                "long_nights_oath",
+                "finale_of_the_deep_galleries"
+            ]
+        },
+        {
+            "name": "Faded Theater",
+            "id": "faded_theater",
+            "resin_cost": 20,
+            "drops": [
+                "fragment_of_harmonic_whimsy",
+                "unfinished_reverie"
+            ]
+        },
+        {
+            "name": "Frostladen Machinery",
+            "id": "frostladen_machinery",
+            "resin_cost": 20,
+            "drops": [
+                "night_of_the_skys_unveiling",
+                "silken_moons_serenade"
+            ]
+        },
+        {
+            "name": "Hidden Palace of Zhou Formula",
+            "id": "hidden_palace_of_zhou_formula",
+            "resin_cost": 20,
+            "drops": [
+                "crimson_witch_of_flames",
+                "lavawalker"
+            ]
+        },
+        {
+            "name": "Molten Iron Fortress",
+            "id": "molten_iron_fortress",
+            "resin_cost": 20,
+            "drops": [
+                "nymphs_dream",
+                "vourukashas_glow"
+            ]
+        },
+        {
+            "name": "Momiji-Dyed Court",
+            "id": "momiji_dyed_court",
+            "resin_cost": 20,
+            "drops": [
+                "shimenawas_reminiscence",
+                "emblem_of_severed_fate"
+            ]
+        },
+        {
+            "name": "Moonchild's Treasures",
+            "id": "moonchilds_treasures",
+            "resin_cost": 20,
+            "drops": [
+                "aubade_of_morningstar_and_moon",
+                "a_day_carved_from_rising_winds"
+            ]
+        },
+        {
+            "name": "Peak of Vindagnyr",
+            "id": "peak_of_vindagnyr",
+            "resin_cost": 20,
+            "drops": [
+                "blizzard_strayer",
+                "heart_of_depth"
+            ]
+        },
+        {
+            "name": "Ridge Watch",
+            "id": "ridge_watch",
+            "resin_cost": 20,
+            "drops": [
+                "tenacity_of_the_millelith",
+                "pale_flame"
+            ]
+        },
+        {
+            "name": "Sanctum of Rainbow Spirits",
+            "id": "sanctum_of_rainbow_spirits",
+            "resin_cost": 20,
+            "drops": [
+                "scroll_of_the_hero_of_cinder_city",
+                "obsidian_codex"
+            ]
+        },
+        {
+            "name": "Slumbering Court",
+            "id": "slumbering_court",
+            "resin_cost": 20,
+            "drops": [
+                "husk_of_opulent_dreams",
+                "ocean_hued_clam"
+            ]
+        },
+        {
+            "name": "Spire of Solitary Enlightenment",
+            "id": "spire_of_solitary_enlightenment",
+            "resin_cost": 20,
+            "drops": [
+                "deepwood_memories",
+                "gilded_dreams"
+            ]
+        },
+        {
+            "name": "The Lost Valley",
+            "id": "the_lost_valley",
+            "resin_cost": 20,
+            "drops": [
+                "vermillion_hereafter",
+                "echoes_of_an_offering"
+            ]
+        },
+        {
+            "name": "Thorny Crown of the Mountain Wind",
+            "id": "thorny_crown_of_the_mountain_wind",
+            "resin_cost": 20,
+            "drops": [
+                "celestial_gift",
+                "disenchantment_in_deep_shadow"
+            ]
+        },
+        {
+            "name": "Waterfall Wen",
+            "id": "waterfall_wen",
+            "resin_cost": 20,
+            "drops": [
+                "song_of_days_past",
+                "nighttime_whispers_in_the_echoing_woods"
+            ]
+        },
+        {
+            "name": "Clear Pool and Mountain Cavern",
+            "id": "clear_pool_and_mountain_cavern",
+            "resin_cost": 20,
+            "drops": [
+                "bloodstained_chivalry",
+                "noblesse_oblige"
+            ]
+        }
+    ]
+}
