@@ -459,6 +459,7 @@ void print_artifact(const Artifact& a)
     std::cout << '\n';
 }
 
+// Returns substat roll values by substat and RollQuality: low, mid_low, mid_high, high
 std::array<double, 4> get_substat_values(StatType stat)
 {
     switch (stat)
