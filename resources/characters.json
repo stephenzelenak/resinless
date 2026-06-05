@@ -67,7 +67,7 @@
                 "def": 876
             },
             "ascension_stat": {
-                "stat": "geo_dmg_bonus",
+                "stat": "geo_dmg",
                 "value": 28.8
             },
             "modifiers": []
@@ -84,7 +84,7 @@
                 "def": 782
             },
             "ascension_stat": {
-                "stat": "dendro_dmg_bonus",
+                "stat": "dendro_dmg",
                 "value": 28.8
             },
             "modifiers": []
@@ -101,7 +101,7 @@
                 "def": 676
             },
             "ascension_stat": {
-                "stat": "cryo_dmg_bonus",
+                "stat": "cryo_dmg",
                 "value": 28.8
             },
             "modifiers": []
@@ -169,7 +169,7 @@
                 "def": 500
             },
             "ascension_stat": {
-                "stat": "max_hp_pct",
+                "stat": "hp_percent",
                 "value": 28.8
             },
             "modifiers": []
@@ -186,7 +186,7 @@
                 "def": 669
             },
             "ascension_stat": {
-                "stat": "max_hp_pct",
+                "stat": "hp_percent",
                 "value": 24
             },
             "modifiers": []
@@ -203,7 +203,7 @@
                 "def": 648
             },
             "ascension_stat": {
-                "stat": "electro_dmg_bonus",
+                "stat": "electro_dmg",
                 "value": 24
             },
             "modifiers": []
@@ -237,7 +237,7 @@
                 "def": 683
             },
             "ascension_stat": {
-                "stat": "max_hp_pct",
+                "stat": "hp_percent",
                 "value": 24
             },
             "modifiers": []
@@ -288,7 +288,7 @@
                 "def": 605
             },
             "ascension_stat": {
-                "stat": "max_hp_pct",
+                "stat": "hp_percent",
                 "value": 24
             },
             "modifiers": []
@@ -424,7 +424,7 @@
                 "def": 560
             },
             "ascension_stat": {
-                "stat": "max_hp_pct",
+                "stat": "hp_percent",
                 "value": 24
             },
             "modifiers": []
@@ -441,7 +441,7 @@
                 "def": 628
             },
             "ascension_stat": {
-                "stat": "max_hp_pct",
+                "stat": "hp_percent",
                 "value": 28.8
             },
             "modifiers": []
@@ -475,7 +475,7 @@
                 "def": 601
             },
             "ascension_stat": {
-                "stat": "cryo_dmg_bonus",
+                "stat": "cryo_dmg",
                 "value": 24
             },
             "modifiers": []
@@ -492,7 +492,7 @@
                 "def": 723
             },
             "ascension_stat": {
-                "stat": "max_hp_pct",
+                "stat": "hp_percent",
                 "value": 24
             },
             "modifiers": []
@@ -696,7 +696,7 @@
                 "def": 648
             },
             "ascension_stat": {
-                "stat": "geo_dmg_bonus",
+                "stat": "geo_dmg",
                 "value": 24
             },
             "modifiers": []
@@ -832,7 +832,7 @@
                 "def": 792
             },
             "ascension_stat": {
-                "stat": "geo_dmg_bonus",
+                "stat": "geo_dmg",
                 "value": 24
             },
             "modifiers": []
@@ -968,7 +968,7 @@
                 "def": 546
             },
             "ascension_stat": {
-                "stat": "max_hp_pct",
+                "stat": "hp_percent",
                 "value": 24
             },
             "modifiers": []
@@ -985,7 +985,7 @@
                 "def": 615
             },
             "ascension_stat": {
-                "stat": "pyro_dmg_bonus",
+                "stat": "pyro_dmg",
                 "value": 28.8
             },
             "modifiers": []
@@ -1019,7 +1019,7 @@
                 "def": 751
             },
             "ascension_stat": {
-                "stat": "max_hp_pct",
+                "stat": "hp_percent",
                 "value": 24
             },
             "modifiers": []
@@ -1070,7 +1070,7 @@
                 "def": 655
             },
             "ascension_stat": {
-                "stat": "max_hp_pct",
+                "stat": "hp_percent",
                 "value": 24
             },
             "modifiers": []
@@ -1155,7 +1155,7 @@
                 "def": 712
             },
             "ascension_stat": {
-                "stat": "anemo_dmg_bonus",
+                "stat": "anemo_dmg",
                 "value": 24
             },
             "modifiers": []
@@ -1240,7 +1240,7 @@
                 "def": 713
             },
             "ascension_stat": {
-                "stat": "max_hp_pct",
+                "stat": "hp_percent",
                 "value": 24
             },
             "modifiers": []
@@ -1376,7 +1376,7 @@
                 "def": 729
             },
             "ascension_stat": {
-                "stat": "max_hp_pct",
+                "stat": "hp_percent",
                 "value": 28.8
             },
             "modifiers": []
@@ -1393,7 +1393,7 @@
                 "def": 573
             },
             "ascension_stat": {
-                "stat": "geo_dmg_bonus",
+                "stat": "geo_dmg",
                 "value": 24
             },
             "modifiers": []
@@ -1410,7 +1410,7 @@
                 "def": 799
             },
             "ascension_stat": {
-                "stat": "def_pct",
+                "stat": "def_percent",
                 "value": 30
             },
             "modifiers": []
@@ -1495,7 +1495,7 @@
                 "def": 751
             },
             "ascension_stat": {
-                "stat": "physical_dmg_bonus",
+                "stat": "physical_dmg",
                 "value": 30
             },
             "modifiers": []
@@ -1529,7 +1529,7 @@
                 "def": 657
             },
             "ascension_stat": {
-                "stat": "hydro_dmg_bonus",
+                "stat": "hydro_dmg",
                 "value": 28.8
             },
             "modifiers": [
@@ -1613,7 +1613,7 @@
                 "def": 684
             },
             "ascension_stat": {
-                "stat": "anemo_dmg_bonus",
+                "stat": "anemo_dmg",
                 "value": 24
             },
             "modifiers": []
@@ -1630,7 +1630,7 @@
                 "def": 500
             },
             "ascension_stat": {
-                "stat": "max_hp_pct",
+                "stat": "hp_percent",
                 "value": 28.8
             },
             "modifiers": []
@@ -1664,7 +1664,7 @@
                 "def": 703
             },
             "ascension_stat": {
-                "stat": "anemo_dmg_bonus",
+                "stat": "anemo_dmg",
                 "value": 24
             },
             "modifiers": []
@@ -1681,7 +1681,7 @@
                 "def": 815
             },
             "ascension_stat": {
-                "stat": "hydro_dmg_bonus",
+                "stat": "hydro_dmg",
                 "value": 28.8
             },
             "modifiers": []
@@ -1715,7 +1715,7 @@
                 "def": 630
             },
             "ascension_stat": {
-                "stat": "dendro_dmg_bonus",
+                "stat": "dendro_dmg",
                 "value": 28.8
             },
             "modifiers": []
@@ -1868,7 +1868,7 @@
                 "def": 930
             },
             "ascension_stat": {
-                "stat": "def_pct",
+                "stat": "def_percent",
                 "value": 36
             },
             "modifiers": []
@@ -1936,7 +1936,7 @@
                 "def": 587
             },
             "ascension_stat": {
-                "stat": "pyro_dmg_bonus",
+                "stat": "pyro_dmg",
                 "value": 24
             },
             "modifiers": []
@@ -1953,7 +1953,7 @@
                 "def": 751
             },
             "ascension_stat": {
-                "stat": "max_hp_pct",
+                "stat": "hp_percent",
                 "value": 24
             },
             "modifiers": []
@@ -2038,7 +2038,7 @@
                 "def": 738
             },
             "ascension_stat": {
-                "stat": "geo_dmg_bonus",
+                "stat": "geo_dmg",
                 "value": 28.8
             },
             "modifiers": []
