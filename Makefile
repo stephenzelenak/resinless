@@ -14,4 +14,4 @@ install: release
 	cmake --install build/release
 
 clean:
-	rm -rf build/
+	rm -rf -v build/
