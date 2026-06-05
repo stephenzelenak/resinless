@@ -1,0 +1,2064 @@
+{
+    "schema_version": 1,
+    "metadata": {
+        "source": "theBowja/genshin-db",
+        "source_package": "genshin-db",
+        "source_package_version": "5.2.11",
+        "generated_at": "2026-06-05",
+        "character_count": 119,
+        "notes": [
+            "Percent values are stored as in-game display percentages, e.g. 38.4 means 38.4%.",
+            "base_stats are rounded level 90 base HP/ATK/DEF values.",
+            "ascension_stat.value is the level 90 ascension bonus value, not including global defaults such as 5.0 CRIT Rate, 50.0 CRIT DMG, or 100.0 Energy Recharge.",
+            "modifiers are intentionally left empty for manual curation."
+        ]
+    },
+    "defaults": {
+        "base_combat_stats": {
+            "crit_rate": 5,
+            "crit_dmg": 50,
+            "energy_recharge": 100
+        }
+    },
+    "characters": [
+        {
+            "id": "aether",
+            "name": "Aether",
+            "element": "none",
+            "weapon_type": "sword",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 10875,
+                "atk": 212,
+                "def": 683
+            },
+            "ascension_stat": {
+                "stat": "atk_percent",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "aino",
+            "name": "Aino",
+            "element": "hydro",
+            "weapon_type": "claymore",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 11201,
+                "atk": 242,
+                "def": 607
+            },
+            "ascension_stat": {
+                "stat": "elemental_mastery",
+                "value": 96
+            },
+            "modifiers": []
+        },
+        {
+            "id": "albedo",
+            "name": "Albedo",
+            "element": "geo",
+            "weapon_type": "sword",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 13226,
+                "atk": 251,
+                "def": 876
+            },
+            "ascension_stat": {
+                "stat": "geo_dmg_bonus",
+                "value": 28.8
+            },
+            "modifiers": []
+        },
+        {
+            "id": "alhaitham",
+            "name": "Alhaitham",
+            "element": "dendro",
+            "weapon_type": "sword",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 13348,
+                "atk": 313,
+                "def": 782
+            },
+            "ascension_stat": {
+                "stat": "dendro_dmg_bonus",
+                "value": 28.8
+            },
+            "modifiers": []
+        },
+        {
+            "id": "aloy",
+            "name": "Aloy",
+            "element": "cryo",
+            "weapon_type": "bow",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 10899,
+                "atk": 234,
+                "def": 676
+            },
+            "ascension_stat": {
+                "stat": "cryo_dmg_bonus",
+                "value": 28.8
+            },
+            "modifiers": []
+        },
+        {
+            "id": "amber",
+            "name": "Amber",
+            "element": "pyro",
+            "weapon_type": "bow",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 9461,
+                "atk": 223,
+                "def": 601
+            },
+            "ascension_stat": {
+                "stat": "atk_percent",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "arataki_itto",
+            "name": "Arataki Itto",
+            "element": "geo",
+            "weapon_type": "claymore",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 12858,
+                "atk": 227,
+                "def": 959
+            },
+            "ascension_stat": {
+                "stat": "crit_rate",
+                "value": 24.2
+            },
+            "modifiers": []
+        },
+        {
+            "id": "arlecchino",
+            "name": "Arlecchino",
+            "element": "pyro",
+            "weapon_type": "polearm",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 13103,
+                "atk": 342,
+                "def": 765
+            },
+            "ascension_stat": {
+                "stat": "crit_dmg",
+                "value": 38.4
+            },
+            "modifiers": []
+        },
+        {
+            "id": "baizhu",
+            "name": "Baizhu",
+            "element": "dendro",
+            "weapon_type": "catalyst",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 13348,
+                "atk": 193,
+                "def": 500
+            },
+            "ascension_stat": {
+                "stat": "max_hp_pct",
+                "value": 28.8
+            },
+            "modifiers": []
+        },
+        {
+            "id": "barbara",
+            "name": "Barbara",
+            "element": "hydro",
+            "weapon_type": "catalyst",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 9787,
+                "atk": 159,
+                "def": 669
+            },
+            "ascension_stat": {
+                "stat": "max_hp_pct",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "beidou",
+            "name": "Beidou",
+            "element": "electro",
+            "weapon_type": "claymore",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 13050,
+                "atk": 225,
+                "def": 648
+            },
+            "ascension_stat": {
+                "stat": "electro_dmg_bonus",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "bennett",
+            "name": "Bennett",
+            "element": "pyro",
+            "weapon_type": "sword",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 12397,
+                "atk": 191,
+                "def": 771
+            },
+            "ascension_stat": {
+                "stat": "energy_recharge",
+                "value": 26.7
+            },
+            "modifiers": []
+        },
+        {
+            "id": "candace",
+            "name": "Candace",
+            "element": "hydro",
+            "weapon_type": "polearm",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 10875,
+                "atk": 212,
+                "def": 683
+            },
+            "ascension_stat": {
+                "stat": "max_hp_pct",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "charlotte",
+            "name": "Charlotte",
+            "element": "cryo",
+            "weapon_type": "catalyst",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 10766,
+                "atk": 173,
+                "def": 546
+            },
+            "ascension_stat": {
+                "stat": "atk_percent",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "chasca",
+            "name": "Chasca",
+            "element": "anemo",
+            "weapon_type": "bow",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 9797,
+                "atk": 347,
+                "def": 615
+            },
+            "ascension_stat": {
+                "stat": "crit_rate",
+                "value": 24.2
+            },
+            "modifiers": []
+        },
+        {
+            "id": "chevreuse",
+            "name": "Chevreuse",
+            "element": "pyro",
+            "weapon_type": "polearm",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 11962,
+                "atk": 193,
+                "def": 605
+            },
+            "ascension_stat": {
+                "stat": "max_hp_pct",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "chiori",
+            "name": "Chiori",
+            "element": "geo",
+            "weapon_type": "sword",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 11438,
+                "atk": 323,
+                "def": 953
+            },
+            "ascension_stat": {
+                "stat": "crit_rate",
+                "value": 24.2
+            },
+            "modifiers": []
+        },
+        {
+            "id": "chongyun",
+            "name": "Chongyun",
+            "element": "cryo",
+            "weapon_type": "claymore",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 10984,
+                "atk": 223,
+                "def": 648
+            },
+            "ascension_stat": {
+                "stat": "atk_percent",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "citlali",
+            "name": "Citlali",
+            "element": "cryo",
+            "weapon_type": "catalyst",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 11634,
+                "atk": 127,
+                "def": 763
+            },
+            "ascension_stat": {
+                "stat": "elemental_mastery",
+                "value": 115.2
+            },
+            "modifiers": []
+        },
+        {
+            "id": "clorinde",
+            "name": "Clorinde",
+            "element": "electro",
+            "weapon_type": "sword",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 12956,
+                "atk": 337,
+                "def": 784
+            },
+            "ascension_stat": {
+                "stat": "crit_rate",
+                "value": 24.2
+            },
+            "modifiers": []
+        },
+        {
+            "id": "collei",
+            "name": "Collei",
+            "element": "dendro",
+            "weapon_type": "bow",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 9787,
+                "atk": 200,
+                "def": 601
+            },
+            "ascension_stat": {
+                "stat": "atk_percent",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "columbina",
+            "name": "Columbina",
+            "element": "hydro",
+            "weapon_type": "catalyst",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 14695,
+                "atk": 96,
+                "def": 515
+            },
+            "ascension_stat": {
+                "stat": "crit_rate",
+                "value": 24.2
+            },
+            "modifiers": []
+        },
+        {
+            "id": "cyno",
+            "name": "Cyno",
+            "element": "electro",
+            "weapon_type": "polearm",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 12491,
+                "atk": 318,
+                "def": 859
+            },
+            "ascension_stat": {
+                "stat": "crit_dmg",
+                "value": 38.4
+            },
+            "modifiers": []
+        },
+        {
+            "id": "dahlia",
+            "name": "Dahlia",
+            "element": "hydro",
+            "weapon_type": "sword",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 12506,
+                "atk": 189,
+                "def": 560
+            },
+            "ascension_stat": {
+                "stat": "max_hp_pct",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "dehya",
+            "name": "Dehya",
+            "element": "pyro",
+            "weapon_type": "claymore",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 15675,
+                "atk": 265,
+                "def": 628
+            },
+            "ascension_stat": {
+                "stat": "max_hp_pct",
+                "value": 28.8
+            },
+            "modifiers": []
+        },
+        {
+            "id": "diluc",
+            "name": "Diluc",
+            "element": "pyro",
+            "weapon_type": "claymore",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 12981,
+                "atk": 335,
+                "def": 784
+            },
+            "ascension_stat": {
+                "stat": "crit_rate",
+                "value": 24.2
+            },
+            "modifiers": []
+        },
+        {
+            "id": "diona",
+            "name": "Diona",
+            "element": "cryo",
+            "weapon_type": "bow",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 9570,
+                "atk": 212,
+                "def": 601
+            },
+            "ascension_stat": {
+                "stat": "cryo_dmg_bonus",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "dori",
+            "name": "Dori",
+            "element": "electro",
+            "weapon_type": "claymore",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 12397,
+                "atk": 223,
+                "def": 723
+            },
+            "ascension_stat": {
+                "stat": "max_hp_pct",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "durin",
+            "name": "Durin",
+            "element": "pyro",
+            "weapon_type": "sword",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 12430,
+                "atk": 347,
+                "def": 822
+            },
+            "ascension_stat": {
+                "stat": "crit_dmg",
+                "value": 38.4
+            },
+            "modifiers": []
+        },
+        {
+            "id": "emilie",
+            "name": "Emilie",
+            "element": "dendro",
+            "weapon_type": "polearm",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 13568,
+                "atk": 335,
+                "def": 730
+            },
+            "ascension_stat": {
+                "stat": "crit_dmg",
+                "value": 38.4
+            },
+            "modifiers": []
+        },
+        {
+            "id": "escoffier",
+            "name": "Escoffier",
+            "element": "cryo",
+            "weapon_type": "polearm",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 13348,
+                "atk": 347,
+                "def": 732
+            },
+            "ascension_stat": {
+                "stat": "crit_rate",
+                "value": 24.2
+            },
+            "modifiers": []
+        },
+        {
+            "id": "eula",
+            "name": "Eula",
+            "element": "cryo",
+            "weapon_type": "claymore",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 13226,
+                "atk": 342,
+                "def": 751
+            },
+            "ascension_stat": {
+                "stat": "crit_dmg",
+                "value": 38.4
+            },
+            "modifiers": []
+        },
+        {
+            "id": "faruzan",
+            "name": "Faruzan",
+            "element": "anemo",
+            "weapon_type": "bow",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 9570,
+                "atk": 196,
+                "def": 628
+            },
+            "ascension_stat": {
+                "stat": "atk_percent",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "fischl",
+            "name": "Fischl",
+            "element": "electro",
+            "weapon_type": "bow",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 9189,
+                "atk": 244,
+                "def": 594
+            },
+            "ascension_stat": {
+                "stat": "atk_percent",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "flins",
+            "name": "Flins",
+            "element": "electro",
+            "weapon_type": "polearm",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 12491,
+                "atk": 352,
+                "def": 809
+            },
+            "ascension_stat": {
+                "stat": "crit_dmg",
+                "value": 38.4
+            },
+            "modifiers": []
+        },
+        {
+            "id": "freminet",
+            "name": "Freminet",
+            "element": "cryo",
+            "weapon_type": "claymore",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 12071,
+                "atk": 255,
+                "def": 708
+            },
+            "ascension_stat": {
+                "stat": "atk_percent",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "furina",
+            "name": "Furina",
+            "element": "hydro",
+            "weapon_type": "sword",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 15307,
+                "atk": 244,
+                "def": 696
+            },
+            "ascension_stat": {
+                "stat": "crit_rate",
+                "value": 24.2
+            },
+            "modifiers": []
+        },
+        {
+            "id": "gaming",
+            "name": "Gaming",
+            "element": "pyro",
+            "weapon_type": "claymore",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 11419,
+                "atk": 302,
+                "def": 703
+            },
+            "ascension_stat": {
+                "stat": "atk_percent",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "ganyu",
+            "name": "Ganyu",
+            "element": "cryo",
+            "weapon_type": "bow",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 9797,
+                "atk": 335,
+                "def": 630
+            },
+            "ascension_stat": {
+                "stat": "crit_dmg",
+                "value": 38.4
+            },
+            "modifiers": []
+        },
+        {
+            "id": "gorou",
+            "name": "Gorou",
+            "element": "geo",
+            "weapon_type": "bow",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 9570,
+                "atk": 183,
+                "def": 648
+            },
+            "ascension_stat": {
+                "stat": "geo_dmg_bonus",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "hu_tao",
+            "name": "Hu Tao",
+            "element": "pyro",
+            "weapon_type": "polearm",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 15552,
+                "atk": 106,
+                "def": 876
+            },
+            "ascension_stat": {
+                "stat": "crit_dmg",
+                "value": 38.4
+            },
+            "modifiers": []
+        },
+        {
+            "id": "iansan",
+            "name": "Iansan",
+            "element": "electro",
+            "weapon_type": "polearm",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 10657,
+                "atk": 257,
+                "def": 638
+            },
+            "ascension_stat": {
+                "stat": "atk_percent",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "ifa",
+            "name": "Ifa",
+            "element": "anemo",
+            "weapon_type": "catalyst",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 10081,
+                "atk": 178,
+                "def": 605
+            },
+            "ascension_stat": {
+                "stat": "elemental_mastery",
+                "value": 96
+            },
+            "modifiers": []
+        },
+        {
+            "id": "illuga",
+            "name": "Illuga",
+            "element": "geo",
+            "weapon_type": "polearm",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 11962,
+                "atk": 191,
+                "def": 814
+            },
+            "ascension_stat": {
+                "stat": "elemental_mastery",
+                "value": 96
+            },
+            "modifiers": []
+        },
+        {
+            "id": "ineffa",
+            "name": "Ineffa",
+            "element": "electro",
+            "weapon_type": "polearm",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 12613,
+                "atk": 330,
+                "def": 828
+            },
+            "ascension_stat": {
+                "stat": "crit_rate",
+                "value": 24.2
+            },
+            "modifiers": []
+        },
+        {
+            "id": "jahoda",
+            "name": "Jahoda",
+            "element": "anemo",
+            "weapon_type": "bow",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 9646,
+                "atk": 223,
+                "def": 580
+            },
+            "ascension_stat": {
+                "stat": "healing_bonus",
+                "value": 18.5
+            },
+            "modifiers": []
+        },
+        {
+            "id": "jean",
+            "name": "Jean",
+            "element": "anemo",
+            "weapon_type": "sword",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 14695,
+                "atk": 239,
+                "def": 769
+            },
+            "ascension_stat": {
+                "stat": "healing_bonus",
+                "value": 22.2
+            },
+            "modifiers": []
+        },
+        {
+            "id": "kachina",
+            "name": "Kachina",
+            "element": "geo",
+            "weapon_type": "polearm",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 11799,
+                "atk": 217,
+                "def": 792
+            },
+            "ascension_stat": {
+                "stat": "geo_dmg_bonus",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "kaedehara_kazuha",
+            "name": "Kaedehara Kazuha",
+            "element": "anemo",
+            "weapon_type": "sword",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 13348,
+                "atk": 297,
+                "def": 807
+            },
+            "ascension_stat": {
+                "stat": "elemental_mastery",
+                "value": 115.2
+            },
+            "modifiers": []
+        },
+        {
+            "id": "kaeya",
+            "name": "Kaeya",
+            "element": "cryo",
+            "weapon_type": "sword",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 11636,
+                "atk": 223,
+                "def": 792
+            },
+            "ascension_stat": {
+                "stat": "energy_recharge",
+                "value": 26.7
+            },
+            "modifiers": []
+        },
+        {
+            "id": "kamisato_ayaka",
+            "name": "Kamisato Ayaka",
+            "element": "cryo",
+            "weapon_type": "sword",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 12858,
+                "atk": 342,
+                "def": 784
+            },
+            "ascension_stat": {
+                "stat": "crit_dmg",
+                "value": 38.4
+            },
+            "modifiers": []
+        },
+        {
+            "id": "kamisato_ayato",
+            "name": "Kamisato Ayato",
+            "element": "hydro",
+            "weapon_type": "sword",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 13715,
+                "atk": 299,
+                "def": 769
+            },
+            "ascension_stat": {
+                "stat": "crit_dmg",
+                "value": 38.4
+            },
+            "modifiers": []
+        },
+        {
+            "id": "kaveh",
+            "name": "Kaveh",
+            "element": "dendro",
+            "weapon_type": "claymore",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 11962,
+                "atk": 234,
+                "def": 751
+            },
+            "ascension_stat": {
+                "stat": "elemental_mastery",
+                "value": 96
+            },
+            "modifiers": []
+        },
+        {
+            "id": "keqing",
+            "name": "Keqing",
+            "element": "electro",
+            "weapon_type": "sword",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 13103,
+                "atk": 323,
+                "def": 799
+            },
+            "ascension_stat": {
+                "stat": "crit_dmg",
+                "value": 38.4
+            },
+            "modifiers": []
+        },
+        {
+            "id": "kinich",
+            "name": "Kinich",
+            "element": "dendro",
+            "weapon_type": "claymore",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 12858,
+                "atk": 332,
+                "def": 802
+            },
+            "ascension_stat": {
+                "stat": "crit_dmg",
+                "value": 38.4
+            },
+            "modifiers": []
+        },
+        {
+            "id": "kirara",
+            "name": "Kirara",
+            "element": "dendro",
+            "weapon_type": "sword",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 12180,
+                "atk": 223,
+                "def": 546
+            },
+            "ascension_stat": {
+                "stat": "max_hp_pct",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "klee",
+            "name": "Klee",
+            "element": "pyro",
+            "weapon_type": "catalyst",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 10287,
+                "atk": 311,
+                "def": 615
+            },
+            "ascension_stat": {
+                "stat": "pyro_dmg_bonus",
+                "value": 28.8
+            },
+            "modifiers": []
+        },
+        {
+            "id": "kujou_sara",
+            "name": "Kujou Sara",
+            "element": "electro",
+            "weapon_type": "bow",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 9570,
+                "atk": 195,
+                "def": 628
+            },
+            "ascension_stat": {
+                "stat": "atk_percent",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "kuki_shinobu",
+            "name": "Kuki Shinobu",
+            "element": "electro",
+            "weapon_type": "sword",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 12289,
+                "atk": 212,
+                "def": 751
+            },
+            "ascension_stat": {
+                "stat": "max_hp_pct",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "lan_yan",
+            "name": "Lan Yan",
+            "element": "anemo",
+            "weapon_type": "catalyst",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 9244,
+                "atk": 251,
+                "def": 580
+            },
+            "ascension_stat": {
+                "stat": "atk_percent",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "lauma",
+            "name": "Lauma",
+            "element": "dendro",
+            "weapon_type": "catalyst",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 10654,
+                "atk": 255,
+                "def": 669
+            },
+            "ascension_stat": {
+                "stat": "elemental_mastery",
+                "value": 115.2
+            },
+            "modifiers": []
+        },
+        {
+            "id": "layla",
+            "name": "Layla",
+            "element": "cryo",
+            "weapon_type": "sword",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 11092,
+                "atk": 217,
+                "def": 655
+            },
+            "ascension_stat": {
+                "stat": "max_hp_pct",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "linnea",
+            "name": "Linnea",
+            "element": "geo",
+            "weapon_type": "bow",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 9895,
+                "atk": 144,
+                "def": 907
+            },
+            "ascension_stat": {
+                "stat": "crit_rate",
+                "value": 24.2
+            },
+            "modifiers": []
+        },
+        {
+            "id": "lisa",
+            "name": "Lisa",
+            "element": "electro",
+            "weapon_type": "catalyst",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 9570,
+                "atk": 232,
+                "def": 573
+            },
+            "ascension_stat": {
+                "stat": "elemental_mastery",
+                "value": 96
+            },
+            "modifiers": []
+        },
+        {
+            "id": "lohen",
+            "name": "Lohen",
+            "element": "cryo",
+            "weapon_type": "polearm",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 12858,
+                "atk": 344,
+                "def": 784
+            },
+            "ascension_stat": {
+                "stat": "crit_dmg",
+                "value": 38.4
+            },
+            "modifiers": []
+        },
+        {
+            "id": "lumine",
+            "name": "Lumine",
+            "element": "none",
+            "weapon_type": "sword",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 10875,
+                "atk": 212,
+                "def": 683
+            },
+            "ascension_stat": {
+                "stat": "atk_percent",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "lynette",
+            "name": "Lynette",
+            "element": "anemo",
+            "weapon_type": "sword",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 12397,
+                "atk": 232,
+                "def": 712
+            },
+            "ascension_stat": {
+                "stat": "anemo_dmg_bonus",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "lyney",
+            "name": "Lyney",
+            "element": "pyro",
+            "weapon_type": "bow",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 11021,
+                "atk": 318,
+                "def": 538
+            },
+            "ascension_stat": {
+                "stat": "crit_rate",
+                "value": 24.2
+            },
+            "modifiers": []
+        },
+        {
+            "id": "manekin",
+            "name": "Manekin",
+            "element": "none",
+            "weapon_type": "sword",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 10875,
+                "atk": 212,
+                "def": 683
+            },
+            "ascension_stat": {
+                "stat": "atk_percent",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "manekina",
+            "name": "Manekina",
+            "element": "none",
+            "weapon_type": "sword",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 10875,
+                "atk": 212,
+                "def": 683
+            },
+            "ascension_stat": {
+                "stat": "atk_percent",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "mavuika",
+            "name": "Mavuika",
+            "element": "pyro",
+            "weapon_type": "claymore",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 12552,
+                "atk": 359,
+                "def": 792
+            },
+            "ascension_stat": {
+                "stat": "crit_dmg",
+                "value": 38.4
+            },
+            "modifiers": []
+        },
+        {
+            "id": "mika",
+            "name": "Mika",
+            "element": "cryo",
+            "weapon_type": "polearm",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 12506,
+                "atk": 223,
+                "def": 713
+            },
+            "ascension_stat": {
+                "stat": "max_hp_pct",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "mona",
+            "name": "Mona",
+            "element": "hydro",
+            "weapon_type": "catalyst",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 10409,
+                "atk": 287,
+                "def": 653
+            },
+            "ascension_stat": {
+                "stat": "energy_recharge",
+                "value": 32
+            },
+            "modifiers": []
+        },
+        {
+            "id": "mualani",
+            "name": "Mualani",
+            "element": "hydro",
+            "weapon_type": "catalyst",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 15185,
+                "atk": 182,
+                "def": 570
+            },
+            "ascension_stat": {
+                "stat": "crit_rate",
+                "value": 24.2
+            },
+            "modifiers": []
+        },
+        {
+            "id": "nahida",
+            "name": "Nahida",
+            "element": "dendro",
+            "weapon_type": "catalyst",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 10360,
+                "atk": 299,
+                "def": 630
+            },
+            "ascension_stat": {
+                "stat": "elemental_mastery",
+                "value": 115.2
+            },
+            "modifiers": []
+        },
+        {
+            "id": "navia",
+            "name": "Navia",
+            "element": "geo",
+            "weapon_type": "claymore",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 12650,
+                "atk": 352,
+                "def": 793
+            },
+            "ascension_stat": {
+                "stat": "crit_dmg",
+                "value": 38.4
+            },
+            "modifiers": []
+        },
+        {
+            "id": "nefer",
+            "name": "Nefer",
+            "element": "dendro",
+            "weapon_type": "catalyst",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 12704,
+                "atk": 344,
+                "def": 799
+            },
+            "ascension_stat": {
+                "stat": "crit_dmg",
+                "value": 38.4
+            },
+            "modifiers": []
+        },
+        {
+            "id": "neuvillette",
+            "name": "Neuvillette",
+            "element": "hydro",
+            "weapon_type": "catalyst",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 14695,
+                "atk": 208,
+                "def": 576
+            },
+            "ascension_stat": {
+                "stat": "crit_dmg",
+                "value": 38.4
+            },
+            "modifiers": []
+        },
+        {
+            "id": "nicole",
+            "name": "Nicole",
+            "element": "pyro",
+            "weapon_type": "catalyst",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 10409,
+                "atk": 342,
+                "def": 563
+            },
+            "ascension_stat": {
+                "stat": "atk_percent",
+                "value": 28.8
+            },
+            "modifiers": []
+        },
+        {
+            "id": "nilou",
+            "name": "Nilou",
+            "element": "hydro",
+            "weapon_type": "sword",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 15185,
+                "atk": 230,
+                "def": 729
+            },
+            "ascension_stat": {
+                "stat": "max_hp_pct",
+                "value": 28.8
+            },
+            "modifiers": []
+        },
+        {
+            "id": "ningguang",
+            "name": "Ningguang",
+            "element": "geo",
+            "weapon_type": "catalyst",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 9787,
+                "atk": 212,
+                "def": 573
+            },
+            "ascension_stat": {
+                "stat": "geo_dmg_bonus",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "noelle",
+            "name": "Noelle",
+            "element": "geo",
+            "weapon_type": "claymore",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 12071,
+                "atk": 191,
+                "def": 799
+            },
+            "ascension_stat": {
+                "stat": "def_pct",
+                "value": 30
+            },
+            "modifiers": []
+        },
+        {
+            "id": "ororon",
+            "name": "Ororon",
+            "element": "electro",
+            "weapon_type": "bow",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 9244,
+                "atk": 244,
+                "def": 587
+            },
+            "ascension_stat": {
+                "stat": "atk_percent",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "prune",
+            "name": "Prune",
+            "element": "anemo",
+            "weapon_type": "catalyst",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 9679,
+                "atk": 221,
+                "def": 580
+            },
+            "ascension_stat": {
+                "stat": "atk_percent",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "qiqi",
+            "name": "Qiqi",
+            "element": "cryo",
+            "weapon_type": "sword",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 12368,
+                "atk": 287,
+                "def": 922
+            },
+            "ascension_stat": {
+                "stat": "healing_bonus",
+                "value": 22.2
+            },
+            "modifiers": []
+        },
+        {
+            "id": "raiden_shogun",
+            "name": "Raiden Shogun",
+            "element": "electro",
+            "weapon_type": "polearm",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 12907,
+                "atk": 337,
+                "def": 789
+            },
+            "ascension_stat": {
+                "stat": "energy_recharge",
+                "value": 32
+            },
+            "modifiers": []
+        },
+        {
+            "id": "razor",
+            "name": "Razor",
+            "element": "electro",
+            "weapon_type": "claymore",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 11962,
+                "atk": 234,
+                "def": 751
+            },
+            "ascension_stat": {
+                "stat": "physical_dmg_bonus",
+                "value": 30
+            },
+            "modifiers": []
+        },
+        {
+            "id": "rosaria",
+            "name": "Rosaria",
+            "element": "cryo",
+            "weapon_type": "polearm",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 12289,
+                "atk": 240,
+                "def": 710
+            },
+            "ascension_stat": {
+                "stat": "atk_percent",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "sangonomiya_kokomi",
+            "name": "Sangonomiya Kokomi",
+            "element": "hydro",
+            "weapon_type": "catalyst",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 13471,
+                "atk": 234,
+                "def": 657
+            },
+            "ascension_stat": {
+                "stat": "hydro_dmg_bonus",
+                "value": 28.8
+            },
+            "modifiers": [
+                {
+                    "id": "flawless_strategy",
+                    "name": "Flawless Strategy",
+                    "enabled_by_default": true,
+                    "effects": [
+                        {
+                            "stat": "crit_rate",
+                            "value": -100.0
+                        },
+                        {
+                            "stat": "healing_bonus",
+                            "value": 25.0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "sayu",
+            "name": "Sayu",
+            "element": "anemo",
+            "weapon_type": "claymore",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 11854,
+                "atk": 244,
+                "def": 745
+            },
+            "ascension_stat": {
+                "stat": "elemental_mastery",
+                "value": 96
+            },
+            "modifiers": []
+        },
+        {
+            "id": "sethos",
+            "name": "Sethos",
+            "element": "electro",
+            "weapon_type": "bow",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 9787,
+                "atk": 227,
+                "def": 560
+            },
+            "ascension_stat": {
+                "stat": "elemental_mastery",
+                "value": 96
+            },
+            "modifiers": []
+        },
+        {
+            "id": "shenhe",
+            "name": "Shenhe",
+            "element": "cryo",
+            "weapon_type": "polearm",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 12993,
+                "atk": 304,
+                "def": 830
+            },
+            "ascension_stat": {
+                "stat": "atk_percent",
+                "value": 28.8
+            },
+            "modifiers": []
+        },
+        {
+            "id": "shikanoin_heizou",
+            "name": "Shikanoin Heizou",
+            "element": "anemo",
+            "weapon_type": "catalyst",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 10657,
+                "atk": 225,
+                "def": 684
+            },
+            "ascension_stat": {
+                "stat": "anemo_dmg_bonus",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "sigewinne",
+            "name": "Sigewinne",
+            "element": "hydro",
+            "weapon_type": "bow",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 13348,
+                "atk": 193,
+                "def": 500
+            },
+            "ascension_stat": {
+                "stat": "max_hp_pct",
+                "value": 28.8
+            },
+            "modifiers": []
+        },
+        {
+            "id": "skirk",
+            "name": "Skirk",
+            "element": "cryo",
+            "weapon_type": "sword",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 12417,
+                "atk": 359,
+                "def": 806
+            },
+            "ascension_stat": {
+                "stat": "crit_dmg",
+                "value": 38.4
+            },
+            "modifiers": []
+        },
+        {
+            "id": "sucrose",
+            "name": "Sucrose",
+            "element": "anemo",
+            "weapon_type": "catalyst",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 9244,
+                "atk": 170,
+                "def": 703
+            },
+            "ascension_stat": {
+                "stat": "anemo_dmg_bonus",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "tartaglia",
+            "name": "Tartaglia",
+            "element": "hydro",
+            "weapon_type": "bow",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 13103,
+                "atk": 301,
+                "def": 815
+            },
+            "ascension_stat": {
+                "stat": "hydro_dmg_bonus",
+                "value": 28.8
+            },
+            "modifiers": []
+        },
+        {
+            "id": "thoma",
+            "name": "Thoma",
+            "element": "pyro",
+            "weapon_type": "polearm",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 10331,
+                "atk": 202,
+                "def": 751
+            },
+            "ascension_stat": {
+                "stat": "atk_percent",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "tighnari",
+            "name": "Tighnari",
+            "element": "dendro",
+            "weapon_type": "bow",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 10850,
+                "atk": 268,
+                "def": 630
+            },
+            "ascension_stat": {
+                "stat": "dendro_dmg_bonus",
+                "value": 28.8
+            },
+            "modifiers": []
+        },
+        {
+            "id": "varesa",
+            "name": "Varesa",
+            "element": "electro",
+            "weapon_type": "catalyst",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 12699,
+                "atk": 356,
+                "def": 782
+            },
+            "ascension_stat": {
+                "stat": "crit_rate",
+                "value": 24.2
+            },
+            "modifiers": []
+        },
+        {
+            "id": "varka",
+            "name": "Varka",
+            "element": "anemo",
+            "weapon_type": "claymore",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 12613,
+                "atk": 353,
+                "def": 795
+            },
+            "ascension_stat": {
+                "stat": "crit_dmg",
+                "value": 38.4
+            },
+            "modifiers": []
+        },
+        {
+            "id": "venti",
+            "name": "Venti",
+            "element": "anemo",
+            "weapon_type": "bow",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 10531,
+                "atk": 263,
+                "def": 669
+            },
+            "ascension_stat": {
+                "stat": "energy_recharge",
+                "value": 32
+            },
+            "modifiers": []
+        },
+        {
+            "id": "wanderer",
+            "name": "Wanderer",
+            "element": "anemo",
+            "weapon_type": "catalyst",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 10164,
+                "atk": 328,
+                "def": 607
+            },
+            "ascension_stat": {
+                "stat": "crit_rate",
+                "value": 24.2
+            },
+            "modifiers": []
+        },
+        {
+            "id": "wriothesley",
+            "name": "Wriothesley",
+            "element": "cryo",
+            "weapon_type": "catalyst",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 13593,
+                "atk": 311,
+                "def": 763
+            },
+            "ascension_stat": {
+                "stat": "crit_dmg",
+                "value": 38.4
+            },
+            "modifiers": []
+        },
+        {
+            "id": "xiangling",
+            "name": "Xiangling",
+            "element": "pyro",
+            "weapon_type": "polearm",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 10875,
+                "atk": 225,
+                "def": 669
+            },
+            "ascension_stat": {
+                "stat": "elemental_mastery",
+                "value": 96
+            },
+            "modifiers": []
+        },
+        {
+            "id": "xianyun",
+            "name": "Xianyun",
+            "element": "anemo",
+            "weapon_type": "catalyst",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 10409,
+                "atk": 335,
+                "def": 573
+            },
+            "ascension_stat": {
+                "stat": "atk_percent",
+                "value": 28.8
+            },
+            "modifiers": []
+        },
+        {
+            "id": "xiao",
+            "name": "Xiao",
+            "element": "anemo",
+            "weapon_type": "polearm",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 12736,
+                "atk": 349,
+                "def": 799
+            },
+            "ascension_stat": {
+                "stat": "crit_rate",
+                "value": 24.2
+            },
+            "modifiers": []
+        },
+        {
+            "id": "xilonen",
+            "name": "Xilonen",
+            "element": "geo",
+            "weapon_type": "sword",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 12405,
+                "atk": 275,
+                "def": 930
+            },
+            "ascension_stat": {
+                "stat": "def_pct",
+                "value": 36
+            },
+            "modifiers": []
+        },
+        {
+            "id": "xingqiu",
+            "name": "Xingqiu",
+            "element": "hydro",
+            "weapon_type": "sword",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 10222,
+                "atk": 202,
+                "def": 758
+            },
+            "ascension_stat": {
+                "stat": "atk_percent",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "xinyan",
+            "name": "Xinyan",
+            "element": "pyro",
+            "weapon_type": "claymore",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 11201,
+                "atk": 249,
+                "def": 799
+            },
+            "ascension_stat": {
+                "stat": "atk_percent",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "yae_miko",
+            "name": "Yae Miko",
+            "element": "electro",
+            "weapon_type": "catalyst",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 10372,
+                "atk": 340,
+                "def": 569
+            },
+            "ascension_stat": {
+                "stat": "crit_rate",
+                "value": 24.2
+            },
+            "modifiers": []
+        },
+        {
+            "id": "yanfei",
+            "name": "Yanfei",
+            "element": "pyro",
+            "weapon_type": "catalyst",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 9352,
+                "atk": 240,
+                "def": 587
+            },
+            "ascension_stat": {
+                "stat": "pyro_dmg_bonus",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "yaoyao",
+            "name": "Yaoyao",
+            "element": "dendro",
+            "weapon_type": "polearm",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 12289,
+                "atk": 212,
+                "def": 751
+            },
+            "ascension_stat": {
+                "stat": "max_hp_pct",
+                "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "yelan",
+            "name": "Yelan",
+            "element": "hydro",
+            "weapon_type": "bow",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 14450,
+                "atk": 244,
+                "def": 548
+            },
+            "ascension_stat": {
+                "stat": "crit_rate",
+                "value": 24.2
+            },
+            "modifiers": []
+        },
+        {
+            "id": "yoimiya",
+            "name": "Yoimiya",
+            "element": "pyro",
+            "weapon_type": "bow",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 10164,
+                "atk": 323,
+                "def": 615
+            },
+            "ascension_stat": {
+                "stat": "crit_rate",
+                "value": 24.2
+            },
+            "modifiers": []
+        },
+        {
+            "id": "yumemizuki_mizuki",
+            "name": "Yumemizuki Mizuki",
+            "element": "anemo",
+            "weapon_type": "catalyst",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 12736,
+                "atk": 215,
+                "def": 757
+            },
+            "ascension_stat": {
+                "stat": "elemental_mastery",
+                "value": 115.2
+            },
+            "modifiers": []
+        },
+        {
+            "id": "yun_jin",
+            "name": "Yun Jin",
+            "element": "geo",
+            "weapon_type": "polearm",
+            "rarity": 4,
+            "base_stats": {
+                "max_hp": 10657,
+                "atk": 191,
+                "def": 734
+            },
+            "ascension_stat": {
+                "stat": "energy_recharge",
+                "value": 26.7
+            },
+            "modifiers": []
+        },
+        {
+            "id": "zhongli",
+            "name": "Zhongli",
+            "element": "geo",
+            "weapon_type": "polearm",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 14695,
+                "atk": 251,
+                "def": 738
+            },
+            "ascension_stat": {
+                "stat": "geo_dmg_bonus",
+                "value": 28.8
+            },
+            "modifiers": []
+        },
+        {
+            "id": "zibai",
+            "name": "Zibai",
+            "element": "geo",
+            "weapon_type": "sword",
+            "rarity": 5,
+            "base_stats": {
+                "max_hp": 12919,
+                "atk": 225,
+                "def": 957
+            },
+            "ascension_stat": {
+                "stat": "crit_dmg",
+                "value": 38.4
+            },
+            "modifiers": []
+        }
+    ]
+}

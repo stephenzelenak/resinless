@@ -33,77 +33,77 @@ static constexpr StatType substat_pool[] = {
 static constexpr double NA = -1.0;
 
 // clang-format off
-static constexpr double main_hp_flat[3][6] = {
+static constexpr double main_stat_hp_flat[3][6] = {
 //                +0      +4      +8     +12     +16     +20
     /* 3★ */ { 430.0,  918.0, 1405.0, 1893.0,   NA,     NA  },
     /* 4★ */ { 645.0, 1377.0, 2108.0, 2839.0, 3571.0,   NA  },
     /* 5★ */ { 717.0, 1530.0, 2342.0, 3155.0, 3967.0, 4780.0 }
 };
 
-static constexpr double main_atk_flat[3][6] = {
+static constexpr double main_stat_atk_flat[3][6] = {
 //               +0      +4      +8     +12     +16     +20
     /* 3★ */ { 28.0,   60.0,   91.0,  123.0,   NA,     NA  },
     /* 4★ */ { 42.0,   90.0,  137.0,  185.0,  232.0,   NA  },
     /* 5★ */ { 47.0,  100.0,  152.0,  205.0,  258.0,  311.0 }
 };
 
-static constexpr double main_hp_atk_percent[3][6] = {
+static constexpr double main_stat_hp_atk_percent[3][6] = {
 //              +0       +4      +8     +12     +16     +20
     /* 3★ */ { 5.2,    11.2,   17.1,   23.1,    NA,     NA  },
     /* 4★ */ { 6.3,    13.4,   20.6,   27.7,   34.8,    NA  },
     /* 5★ */ { 7.0,    14.9,   22.8,   30.8,   38.7,   46.6 }
 };
 
-static constexpr double main_def_percent[3][6] = {
+static constexpr double main_stat_def_percent[3][6] = {
 //              +0       +4      +8     +12     +16     +20
     /* 3★ */ { 6.6,    14.0,   21.4,   28.8,    NA,     NA  },
     /* 4★ */ { 7.9,    16.8,   25.7,   34.6,   43.5,    NA  },
     /* 5★ */ { 8.7,    18.6,   28.6,   38.5,   48.4,   58.3 }
 };
 
-static constexpr double main_elemental_mastery[3][6] = {
+static constexpr double main_stat_elemental_mastery[3][6] = {
 //               +0      +4      +8     +12     +16     +20
     /* 3★ */ { 21.0,   44.8,   68.5,   92.3,    NA,     NA  },
     /* 4★ */ { 25.2,   53.7,   82.2,  110.8,  139.3,    NA  },
     /* 5★ */ { 28.0,   59.7,   91.4,  123.1,  154.8,  186.5 }
 };
 
-static constexpr double main_energy_recharge[3][6] = {
+static constexpr double main_stat_energy_recharge[3][6] = {
 //              +0       +4      +8     +12     +16     +20
     /* 3★ */ { 5.8,    12.4,   19.0,   25.6,    NA,     NA  },
     /* 4★ */ { 7.0,    14.9,   22.8,   30.8,   38.7,    NA  },
     /* 5★ */ { 7.8,    16.6,   25.4,   34.2,   43.0,   51.8 }
 };
 
-static constexpr double main_dmg_bonus[3][6] = {
+static constexpr double main_stat_dmg_bonus[3][6] = {
 //              +0       +4      +8     +12     +16     +20
     /* 3★ */ { 5.2,    11.2,   17.1,   23.1,    NA,     NA  },
     /* 4★ */ { 6.3,    13.4,   20.6,   27.7,   34.8,    NA  },
     /* 5★ */ { 7.0,    14.9,   22.8,   30.8,   38.7,   46.6 }
 };
 
-static constexpr double main_phys_dmg[3][6] = {
+static constexpr double main_stat_phys_dmg[3][6] = {
 //              +0       +4      +8     +12     +16     +20
     /* 3★ */ { 6.6,    14.0,   21.4,   28.8,    NA,     NA  },
     /* 4★ */ { 7.9,    16.8,   25.7,   34.6,   43.5,    NA  },
     /* 5★ */ { 8.7,    18.6,   28.6,   38.5,   48.4,   58.3 }
 };
 
-static constexpr double main_crit_rate[3][6] = {
+static constexpr double main_stat_crit_rate[3][6] = {
 //              +0       +4      +8     +12     +16     +20
     /* 3★ */ { 3.5,     7.5,   11.4,   15.4,    NA,     NA  },
     /* 4★ */ { 4.2,     9.0,   13.7,   18.5,   23.2,    NA  },
     /* 5★ */ { 4.7,     9.9,   15.2,   20.5,   25.8,   31.1 }
 };
 
-static constexpr double main_crit_dmg[3][6] = {
+static constexpr double main_stat_crit_dmg[3][6] = {
 //              +0       +4      +8     +12     +16     +20
     /* 3★ */ { 7.0,    14.9,   22.8,   30.8,    NA,     NA  },
     /* 4★ */ { 8.4,    17.9,   27.4,   36.9,   46.4,    NA  },
     /* 5★ */ { 9.3,    19.9,   30.5,   41.0,   51.6,   62.2 }
 };
 
-static constexpr double main_healing_bonus[3][6] = {
+static constexpr double main_stat_healing_bonus[3][6] = {
 //              +0       +4      +8     +12     +16     +20
     /* 3★ */ { 4.0,     8.6,   13.2,   17.8,    NA,     NA  },
     /* 4★ */ { 4.8,    10.3,   15.8,   21.3,   26.8,    NA  },
@@ -188,25 +188,25 @@ double get_main_stat_value(Rarity r, StatType stat, uint8_t level)
     switch (stat)
     {
     case StatType::hp_flat:
-        table = main_hp_flat[ri];
+        table = main_stat_hp_flat[ri];
         break;
     case StatType::atk_flat:
-        table = main_atk_flat[ri];
+        table = main_stat_atk_flat[ri];
         break;
 
     case StatType::hp_percent:
     case StatType::atk_percent:
-        table = main_hp_atk_percent[ri];
+        table = main_stat_hp_atk_percent[ri];
         break;
 
     case StatType::def_percent:
-        table = main_def_percent[ri];
+        table = main_stat_def_percent[ri];
         break;
     case StatType::elemental_mastery:
-        table = main_elemental_mastery[ri];
+        table = main_stat_elemental_mastery[ri];
         break;
     case StatType::energy_recharge:
-        table = main_energy_recharge[ri];
+        table = main_stat_energy_recharge[ri];
         break;
 
     case StatType::pyro_dmg:
@@ -216,21 +216,21 @@ double get_main_stat_value(Rarity r, StatType stat, uint8_t level)
     case StatType::anemo_dmg:
     case StatType::geo_dmg:
     case StatType::dendro_dmg:
-        table = main_dmg_bonus[ri];
+        table = main_stat_dmg_bonus[ri];
         break;
 
     case StatType::physical_dmg:
-        table = main_phys_dmg[ri];
+        table = main_stat_phys_dmg[ri];
         break;
 
     case StatType::crit_rate:
-        table = main_crit_rate[ri];
+        table = main_stat_crit_rate[ri];
         break;
     case StatType::crit_dmg:
-        table = main_crit_dmg[ri];
+        table = main_stat_crit_dmg[ri];
         break;
     case StatType::healing_bonus:
-        table = main_healing_bonus[ri];
+        table = main_stat_healing_bonus[ri];
         break;
 
     default:
@@ -428,6 +428,8 @@ std::string to_string(StatType stat)
         return "Dendro DMG%";
     case StatType::physical_dmg:
         return "Physical DMG%";
+    default:
+        return "Unknown";
     }
 }
 
@@ -440,7 +442,7 @@ void print_artifact(const Artifact& a)
 
     for (size_t i = 0; i < a.substat_count; ++i)
     {
-        if (a.substats[i].stat == StatType::crit_dmg || a.substats[i].stat == StatType::crit_dmg)
+        if (a.substats[i].stat == StatType::crit_rate || a.substats[i].stat == StatType::crit_dmg)
         {
             double crit_value = calculate_crit_value(a);
             std::cout << "CRIT value: " << crit_value << '\n';

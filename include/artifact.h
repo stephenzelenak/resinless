@@ -1,5 +1,7 @@
 #pragma once
 
+#include "genshin_types.h"
+
 #include <array>
 #include <cstdint>
 #include <string>
@@ -17,6 +19,8 @@ enum class ArtifactSlot : uint8_t
 
 enum class StatType : uint8_t
 {
+    none,
+
     hp_flat,
     atk_flat,
     def_flat,
@@ -49,15 +53,6 @@ enum class RollQuality : uint8_t
     mid_low,
     mid_high,
     high
-};
-
-enum class Rarity : uint8_t
-{
-    one_star = 1,
-    two_star = 2,
-    three_star = 3,
-    four_star = 4,
-    five_star = 5
 };
 
 struct Affix
