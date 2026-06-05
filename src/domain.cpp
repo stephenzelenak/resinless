@@ -57,9 +57,7 @@ std::optional<Domain> find_domain_by_set_id(const std::vector<Domain>& domains, 
     for (const auto& domain : domains)
     {
         if (set_id == domain.drop_table[0] || set_id == domain.drop_table[1])
-        {
             return domain;
-        }
     }
 
     return std::nullopt;
