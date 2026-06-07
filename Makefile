@@ -3,15 +3,15 @@
 all: debug
 
 debug:
-	cmake --preset debug
-	cmake --build --preset debug
+	cmake --preset linux-debug
+	cmake --build --preset linux-debug
 
 release:
-	cmake --preset release
-	cmake --build --preset release
+	cmake --preset linux-release
+	cmake --build --preset linux-release
 
 install: release
-	cmake --install build/release
+	cmake --install build/linux-release
 
 clean:
 	rm -rf -v build/
