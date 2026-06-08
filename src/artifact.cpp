@@ -138,13 +138,13 @@ uint8_t get_number_of_starting_substats(Rarity r)
     case Rarity::one_star:
         return 0;
     case Rarity::two_star:
-        return roll_chance(0.20) ? 0 : 1;
+        return roll_chance(0.20) ? 1 : 0;
     case Rarity::three_star:
-        return roll_chance(0.20) ? 1 : 2;
+        return roll_chance(0.20) ? 2 : 1;
     case Rarity::four_star:
-        return roll_chance(0.20) ? 2 : 3;
+        return roll_chance(0.20) ? 3 : 2;
     case Rarity::five_star:
-        return roll_chance(0.20) ? 3 : 4;
+        return roll_chance(0.20) ? 4 : 3;
     }
 }
 
