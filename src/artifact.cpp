@@ -8,6 +8,7 @@
 #include <cstddef>
 #include <cstdint>
 #include <iostream>
+#include <iterator>
 #include <random>
 #include <string>
 
@@ -35,6 +36,12 @@ static constexpr StatType all_substats[] = {StatType::hp,
                                             StatType::energy_recharge,
                                             StatType::crit_rate,
                                             StatType::crit_dmg};
+
+// Each weights array must stay in the same order as its corresponding pool array
+static constexpr double sands_main_stat_weights[] = {26.68, 26.68, 26.68, 10.0, 10.0};
+static constexpr double goblet_main_stat_weights[] = {19.25, 19.25, 19.25, 2.5, 5, 5, 5, 5, 5, 5, 5, 5};
+static constexpr double circlet_main_stat_weights[] = {22, 22, 22, 4, 10, 10, 10};
+static constexpr int substat_weights[] = {6, 6, 6, 4, 4, 4, 4, 4, 3, 3};
 
 static constexpr double NA = -1.0;
 
@@ -288,16 +295,18 @@ Artifact generate_artifact(Rarity r)
     new_artifact.main_stat = generate_main_stat(new_artifact.slot);
     new_artifact.main_stat_value = get_main_stat_value(r, new_artifact.main_stat, 0);
 
-    size_t pool_size = 0;
-    std::array<StatType, 10> substat_pool = build_substat_pool(new_artifact, pool_size);
-    std::shuffle(substat_pool.begin(), substat_pool.begin() + pool_size, get_rng());
+    uint8_t starting_substats = get_number_of_starting_substats(new_artifact.rarity);
 
-    new_artifact.substat_count = get_number_of_starting_substats(new_artifact.rarity);
-
-    for (size_t i = 0; i < static_cast<size_t>(new_artifact.substat_count); ++i)
+    for (size_t i = 0; i < starting_substats; ++i)
     {
-        auto [value, quality] = roll_substat_value(substat_pool[i]);
-        new_artifact.substats[i] = {value, {quality}, substat_pool[i], 1};
+        size_t pool_size = 0;
+        std::array<StatType, 10> substat_pool = build_substat_pool(new_artifact, pool_size);
+        std::discrete_distribution<int> dist(std::begin(substat_weights), std::begin(substat_weights) + pool_size);
+        StatType picked = substat_pool[dist(get_rng())];
+
+        auto [value, quality] = roll_substat_value(picked);
+        new_artifact.substats[i] = {value, {quality}, picked, 1};
+        new_artifact.substat_count++;
     }
 
     SZ_DBG("Roll count: %d", (int)new_artifact.substats[0].roll_count);
@@ -317,17 +326,20 @@ StatType generate_main_stat(ArtifactSlot slot)
         return StatType::atk;
 
     case ArtifactSlot::sands: {
-        static std::discrete_distribution<int> dist({26.68, 26.68, 26.68, 10.0, 10.0});
+        static std::discrete_distribution<int> dist(std::begin(sands_main_stat_weights),
+                                                    std::end(sands_main_stat_weights));
         return sands_main_stat_pool[dist(get_rng())];
     }
 
     case ArtifactSlot::goblet: {
-        static std::discrete_distribution<int> dist({19.25, 19.25, 19.25, 2.5, 5, 5, 5, 5, 5, 5, 5, 5});
+        static std::discrete_distribution<int> dist(std::begin(goblet_main_stat_weights),
+                                                    std::end(goblet_main_stat_weights));
         return goblet_main_stat_pool[dist(get_rng())];
     }
 
     case ArtifactSlot::circlet: {
-        static std::discrete_distribution<int> dist({22, 22, 22, 4, 10, 10, 10});
+        static std::discrete_distribution<int> dist(std::begin(circlet_main_stat_weights),
+                                                    std::end(circlet_main_stat_weights));
         return circlet_main_stat_pool[dist(get_rng())];
     }
     default:
