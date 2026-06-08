@@ -25,7 +25,7 @@ static constexpr StatType circlet_main_stat_pool[] = {
     StatType::hp_percent, StatType::atk_percent, StatType::def_percent,  StatType::elemental_mastery,
     StatType::crit_rate,  StatType::crit_dmg,    StatType::healing_bonus};
 
-static constexpr StatType substat_pool[] = {StatType::hp,
+static constexpr StatType all_substats[] = {StatType::hp,
                                             StatType::atk,
                                             StatType::def,
                                             StatType::hp_percent,
@@ -122,7 +122,7 @@ std::array<StatType, 10> build_substat_pool(const Artifact& a, size_t& out_size)
     std::array<StatType, 10> pool;
     out_size = 0;
 
-    for (const StatType& stat : substat_pool)
+    for (const StatType& stat : all_substats)
     {
         if (stat == a.main_stat)
             continue;
@@ -151,6 +151,8 @@ uint8_t get_number_of_starting_substats(Rarity r)
         return roll_chance(0.20) ? 3 : 2;
     case Rarity::five_star:
         return roll_chance(0.20) ? 4 : 3;
+    default:
+        SZ_ASSERT(false);
     }
 }
 
@@ -167,6 +169,8 @@ uint8_t get_max_artifact_level(Rarity r)
         return 16;
     case Rarity::five_star:
         return 20;
+    default:
+        SZ_ASSERT(false);
     }
 }
 
@@ -326,6 +330,8 @@ StatType generate_main_stat(ArtifactSlot slot)
         static std::discrete_distribution<int> dist({22, 22, 22, 4, 10, 10, 10});
         return circlet_main_stat_pool[dist(get_rng())];
     }
+    default:
+        SZ_ASSERT(false);
     }
 }
 
@@ -346,7 +352,7 @@ void level_artifact_once(Artifact& a)
             std::array<StatType, 10> substat_pool = build_substat_pool(a, pool_size);
             SZ_ASSERT(pool_size > 0);
 
-            const size_t n = static_cast<size_t>(roll_int(0, pool_size - 1));
+            const size_t n = static_cast<size_t>(roll_int(0, static_cast<int>(pool_size) - 1));
             auto [value, quality] = roll_substat_value(substat_pool[n]);
 
             a.substats[a.substat_count] = Affix{value, {quality}, substat_pool[n], 1};
@@ -354,7 +360,7 @@ void level_artifact_once(Artifact& a)
         }
         else
         {
-            size_t n = static_cast<size_t>(roll_int(0, a.substat_count - 1));
+            size_t n = static_cast<size_t>(roll_int(0, static_cast<int>(a.substat_count) - 1));
             Affix& selected_affix = a.substats[n];
             SubstatRoll roll = roll_substat_value(selected_affix.stat);
 
@@ -389,6 +395,8 @@ std::string to_string(ArtifactSlot slot)
         return "Goblet";
     case ArtifactSlot::circlet:
         return "Circlet";
+    default:
+        SZ_ASSERT(false);
     }
 }
 
