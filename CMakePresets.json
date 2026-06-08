@@ -14,7 +14,7 @@
                 "lhs": "${hostSystemName}",
                 "rhs": "Windows"
             },
-            "generator": "Ninja",
+            "generator": "Unix Makefiles",
             "binaryDir": "${sourceDir}/build/linux-debug",
             "installDir": "$env{HOME}/.local",
             "cacheVariables": {
@@ -31,7 +31,7 @@
                 "lhs": "${hostSystemName}",
                 "rhs": "Windows"
             },
-            "generator": "Ninja",
+            "generator": "Unix Makefiles",
             "binaryDir": "${sourceDir}/build/linux-release",
             "installDir": "$env{HOME}/.local",
             "cacheVariables": {
