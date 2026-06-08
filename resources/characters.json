@@ -28,7 +28,7 @@
             "weapon_type": "sword",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 10875,
+                "hp": 10875,
                 "atk": 212,
                 "def": 683
             },
@@ -45,7 +45,7 @@
             "weapon_type": "claymore",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 11201,
+                "hp": 11201,
                 "atk": 242,
                 "def": 607
             },
@@ -62,7 +62,7 @@
             "weapon_type": "sword",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 13226,
+                "hp": 13226,
                 "atk": 251,
                 "def": 876
             },
@@ -79,7 +79,7 @@
             "weapon_type": "sword",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 13348,
+                "hp": 13348,
                 "atk": 313,
                 "def": 782
             },
@@ -96,7 +96,7 @@
             "weapon_type": "bow",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 10899,
+                "hp": 10899,
                 "atk": 234,
                 "def": 676
             },
@@ -113,7 +113,7 @@
             "weapon_type": "bow",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 9461,
+                "hp": 9461,
                 "atk": 223,
                 "def": 601
             },
@@ -130,7 +130,7 @@
             "weapon_type": "claymore",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 12858,
+                "hp": 12858,
                 "atk": 227,
                 "def": 959
             },
@@ -147,7 +147,7 @@
             "weapon_type": "polearm",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 13103,
+                "hp": 13103,
                 "atk": 342,
                 "def": 765
             },
@@ -164,7 +164,7 @@
             "weapon_type": "catalyst",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 13348,
+                "hp": 13348,
                 "atk": 193,
                 "def": 500
             },
@@ -181,7 +181,7 @@
             "weapon_type": "catalyst",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 9787,
+                "hp": 9787,
                 "atk": 159,
                 "def": 669
             },
@@ -198,7 +198,7 @@
             "weapon_type": "claymore",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 13050,
+                "hp": 13050,
                 "atk": 225,
                 "def": 648
             },
@@ -215,7 +215,7 @@
             "weapon_type": "sword",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 12397,
+                "hp": 12397,
                 "atk": 191,
                 "def": 771
             },
@@ -232,7 +232,7 @@
             "weapon_type": "polearm",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 10875,
+                "hp": 10875,
                 "atk": 212,
                 "def": 683
             },
@@ -249,7 +249,7 @@
             "weapon_type": "catalyst",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 10766,
+                "hp": 10766,
                 "atk": 173,
                 "def": 546
             },
@@ -266,7 +266,7 @@
             "weapon_type": "bow",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 9797,
+                "hp": 9797,
                 "atk": 347,
                 "def": 615
             },
@@ -283,7 +283,7 @@
             "weapon_type": "polearm",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 11962,
+                "hp": 11962,
                 "atk": 193,
                 "def": 605
             },
@@ -300,7 +300,7 @@
             "weapon_type": "sword",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 11438,
+                "hp": 11438,
                 "atk": 323,
                 "def": 953
             },
@@ -317,7 +317,7 @@
             "weapon_type": "claymore",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 10984,
+                "hp": 10984,
                 "atk": 223,
                 "def": 648
             },
@@ -334,7 +334,7 @@
             "weapon_type": "catalyst",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 11634,
+                "hp": 11634,
                 "atk": 127,
                 "def": 763
             },
@@ -351,7 +351,7 @@
             "weapon_type": "sword",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 12956,
+                "hp": 12956,
                 "atk": 337,
                 "def": 784
             },
@@ -368,7 +368,7 @@
             "weapon_type": "bow",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 9787,
+                "hp": 9787,
                 "atk": 200,
                 "def": 601
             },
@@ -385,7 +385,7 @@
             "weapon_type": "catalyst",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 14695,
+                "hp": 14695,
                 "atk": 96,
                 "def": 515
             },
@@ -402,7 +402,7 @@
             "weapon_type": "polearm",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 12491,
+                "hp": 12491,
                 "atk": 318,
                 "def": 859
             },
@@ -419,7 +419,7 @@
             "weapon_type": "sword",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 12506,
+                "hp": 12506,
                 "atk": 189,
                 "def": 560
             },
@@ -436,7 +436,7 @@
             "weapon_type": "claymore",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 15675,
+                "hp": 15675,
                 "atk": 265,
                 "def": 628
             },
@@ -453,7 +453,7 @@
             "weapon_type": "claymore",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 12981,
+                "hp": 12981,
                 "atk": 335,
                 "def": 784
             },
@@ -470,7 +470,7 @@
             "weapon_type": "bow",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 9570,
+                "hp": 9570,
                 "atk": 212,
                 "def": 601
             },
@@ -487,7 +487,7 @@
             "weapon_type": "claymore",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 12397,
+                "hp": 12397,
                 "atk": 223,
                 "def": 723
             },
@@ -504,7 +504,7 @@
             "weapon_type": "sword",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 12430,
+                "hp": 12430,
                 "atk": 347,
                 "def": 822
             },
@@ -521,7 +521,7 @@
             "weapon_type": "polearm",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 13568,
+                "hp": 13568,
                 "atk": 335,
                 "def": 730
             },
@@ -538,7 +538,7 @@
             "weapon_type": "polearm",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 13348,
+                "hp": 13348,
                 "atk": 347,
                 "def": 732
             },
@@ -555,7 +555,7 @@
             "weapon_type": "claymore",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 13226,
+                "hp": 13226,
                 "atk": 342,
                 "def": 751
             },
@@ -572,7 +572,7 @@
             "weapon_type": "bow",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 9570,
+                "hp": 9570,
                 "atk": 196,
                 "def": 628
             },
@@ -589,7 +589,7 @@
             "weapon_type": "bow",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 9189,
+                "hp": 9189,
                 "atk": 244,
                 "def": 594
             },
@@ -606,7 +606,7 @@
             "weapon_type": "polearm",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 12491,
+                "hp": 12491,
                 "atk": 352,
                 "def": 809
             },
@@ -623,7 +623,7 @@
             "weapon_type": "claymore",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 12071,
+                "hp": 12071,
                 "atk": 255,
                 "def": 708
             },
@@ -640,7 +640,7 @@
             "weapon_type": "sword",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 15307,
+                "hp": 15307,
                 "atk": 244,
                 "def": 696
             },
@@ -657,7 +657,7 @@
             "weapon_type": "claymore",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 11419,
+                "hp": 11419,
                 "atk": 302,
                 "def": 703
             },
@@ -674,7 +674,7 @@
             "weapon_type": "bow",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 9797,
+                "hp": 9797,
                 "atk": 335,
                 "def": 630
             },
@@ -691,7 +691,7 @@
             "weapon_type": "bow",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 9570,
+                "hp": 9570,
                 "atk": 183,
                 "def": 648
             },
@@ -708,7 +708,7 @@
             "weapon_type": "polearm",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 15552,
+                "hp": 15552,
                 "atk": 106,
                 "def": 876
             },
@@ -725,7 +725,7 @@
             "weapon_type": "polearm",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 10657,
+                "hp": 10657,
                 "atk": 257,
                 "def": 638
             },
@@ -742,7 +742,7 @@
             "weapon_type": "catalyst",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 10081,
+                "hp": 10081,
                 "atk": 178,
                 "def": 605
             },
@@ -759,7 +759,7 @@
             "weapon_type": "polearm",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 11962,
+                "hp": 11962,
                 "atk": 191,
                 "def": 814
             },
@@ -776,7 +776,7 @@
             "weapon_type": "polearm",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 12613,
+                "hp": 12613,
                 "atk": 330,
                 "def": 828
             },
@@ -793,7 +793,7 @@
             "weapon_type": "bow",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 9646,
+                "hp": 9646,
                 "atk": 223,
                 "def": 580
             },
@@ -810,7 +810,7 @@
             "weapon_type": "sword",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 14695,
+                "hp": 14695,
                 "atk": 239,
                 "def": 769
             },
@@ -827,7 +827,7 @@
             "weapon_type": "polearm",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 11799,
+                "hp": 11799,
                 "atk": 217,
                 "def": 792
             },
@@ -844,7 +844,7 @@
             "weapon_type": "sword",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 13348,
+                "hp": 13348,
                 "atk": 297,
                 "def": 807
             },
@@ -861,7 +861,7 @@
             "weapon_type": "sword",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 11636,
+                "hp": 11636,
                 "atk": 223,
                 "def": 792
             },
@@ -878,7 +878,7 @@
             "weapon_type": "sword",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 12858,
+                "hp": 12858,
                 "atk": 342,
                 "def": 784
             },
@@ -895,7 +895,7 @@
             "weapon_type": "sword",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 13715,
+                "hp": 13715,
                 "atk": 299,
                 "def": 769
             },
@@ -912,7 +912,7 @@
             "weapon_type": "claymore",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 11962,
+                "hp": 11962,
                 "atk": 234,
                 "def": 751
             },
@@ -929,7 +929,7 @@
             "weapon_type": "sword",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 13103,
+                "hp": 13103,
                 "atk": 323,
                 "def": 799
             },
@@ -946,7 +946,7 @@
             "weapon_type": "claymore",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 12858,
+                "hp": 12858,
                 "atk": 332,
                 "def": 802
             },
@@ -963,7 +963,7 @@
             "weapon_type": "sword",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 12180,
+                "hp": 12180,
                 "atk": 223,
                 "def": 546
             },
@@ -980,7 +980,7 @@
             "weapon_type": "catalyst",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 10287,
+                "hp": 10287,
                 "atk": 311,
                 "def": 615
             },
@@ -997,7 +997,7 @@
             "weapon_type": "bow",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 9570,
+                "hp": 9570,
                 "atk": 195,
                 "def": 628
             },
@@ -1014,7 +1014,7 @@
             "weapon_type": "sword",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 12289,
+                "hp": 12289,
                 "atk": 212,
                 "def": 751
             },
@@ -1031,7 +1031,7 @@
             "weapon_type": "catalyst",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 9244,
+                "hp": 9244,
                 "atk": 251,
                 "def": 580
             },
@@ -1048,7 +1048,7 @@
             "weapon_type": "catalyst",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 10654,
+                "hp": 10654,
                 "atk": 255,
                 "def": 669
             },
@@ -1065,7 +1065,7 @@
             "weapon_type": "sword",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 11092,
+                "hp": 11092,
                 "atk": 217,
                 "def": 655
             },
@@ -1082,7 +1082,7 @@
             "weapon_type": "bow",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 9895,
+                "hp": 9895,
                 "atk": 144,
                 "def": 907
             },
@@ -1099,7 +1099,7 @@
             "weapon_type": "catalyst",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 9570,
+                "hp": 9570,
                 "atk": 232,
                 "def": 573
             },
@@ -1116,7 +1116,7 @@
             "weapon_type": "polearm",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 12858,
+                "hp": 12858,
                 "atk": 344,
                 "def": 784
             },
@@ -1133,7 +1133,7 @@
             "weapon_type": "sword",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 10875,
+                "hp": 10875,
                 "atk": 212,
                 "def": 683
             },
@@ -1150,7 +1150,7 @@
             "weapon_type": "sword",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 12397,
+                "hp": 12397,
                 "atk": 232,
                 "def": 712
             },
@@ -1167,7 +1167,7 @@
             "weapon_type": "bow",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 11021,
+                "hp": 11021,
                 "atk": 318,
                 "def": 538
             },
@@ -1184,7 +1184,7 @@
             "weapon_type": "sword",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 10875,
+                "hp": 10875,
                 "atk": 212,
                 "def": 683
             },
@@ -1201,7 +1201,7 @@
             "weapon_type": "sword",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 10875,
+                "hp": 10875,
                 "atk": 212,
                 "def": 683
             },
@@ -1218,7 +1218,7 @@
             "weapon_type": "claymore",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 12552,
+                "hp": 12552,
                 "atk": 359,
                 "def": 792
             },
@@ -1235,7 +1235,7 @@
             "weapon_type": "polearm",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 12506,
+                "hp": 12506,
                 "atk": 223,
                 "def": 713
             },
@@ -1252,7 +1252,7 @@
             "weapon_type": "catalyst",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 10409,
+                "hp": 10409,
                 "atk": 287,
                 "def": 653
             },
@@ -1269,7 +1269,7 @@
             "weapon_type": "catalyst",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 15185,
+                "hp": 15185,
                 "atk": 182,
                 "def": 570
             },
@@ -1286,7 +1286,7 @@
             "weapon_type": "catalyst",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 10360,
+                "hp": 10360,
                 "atk": 299,
                 "def": 630
             },
@@ -1303,7 +1303,7 @@
             "weapon_type": "claymore",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 12650,
+                "hp": 12650,
                 "atk": 352,
                 "def": 793
             },
@@ -1320,7 +1320,7 @@
             "weapon_type": "catalyst",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 12704,
+                "hp": 12704,
                 "atk": 344,
                 "def": 799
             },
@@ -1337,7 +1337,7 @@
             "weapon_type": "catalyst",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 14695,
+                "hp": 14695,
                 "atk": 208,
                 "def": 576
             },
@@ -1354,7 +1354,7 @@
             "weapon_type": "catalyst",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 10409,
+                "hp": 10409,
                 "atk": 342,
                 "def": 563
             },
@@ -1371,7 +1371,7 @@
             "weapon_type": "sword",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 15185,
+                "hp": 15185,
                 "atk": 230,
                 "def": 729
             },
@@ -1388,7 +1388,7 @@
             "weapon_type": "catalyst",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 9787,
+                "hp": 9787,
                 "atk": 212,
                 "def": 573
             },
@@ -1405,7 +1405,7 @@
             "weapon_type": "claymore",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 12071,
+                "hp": 12071,
                 "atk": 191,
                 "def": 799
             },
@@ -1422,7 +1422,7 @@
             "weapon_type": "bow",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 9244,
+                "hp": 9244,
                 "atk": 244,
                 "def": 587
             },
@@ -1439,7 +1439,7 @@
             "weapon_type": "catalyst",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 9679,
+                "hp": 9679,
                 "atk": 221,
                 "def": 580
             },
@@ -1456,7 +1456,7 @@
             "weapon_type": "sword",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 12368,
+                "hp": 12368,
                 "atk": 287,
                 "def": 922
             },
@@ -1473,7 +1473,7 @@
             "weapon_type": "polearm",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 12907,
+                "hp": 12907,
                 "atk": 337,
                 "def": 789
             },
@@ -1490,7 +1490,7 @@
             "weapon_type": "claymore",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 11962,
+                "hp": 11962,
                 "atk": 234,
                 "def": 751
             },
@@ -1507,7 +1507,7 @@
             "weapon_type": "polearm",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 12289,
+                "hp": 12289,
                 "atk": 240,
                 "def": 710
             },
@@ -1524,7 +1524,7 @@
             "weapon_type": "catalyst",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 13471,
+                "hp": 13471,
                 "atk": 234,
                 "def": 657
             },
@@ -1557,7 +1557,7 @@
             "weapon_type": "claymore",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 11854,
+                "hp": 11854,
                 "atk": 244,
                 "def": 745
             },
@@ -1574,7 +1574,7 @@
             "weapon_type": "bow",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 9787,
+                "hp": 9787,
                 "atk": 227,
                 "def": 560
             },
@@ -1591,7 +1591,7 @@
             "weapon_type": "polearm",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 12993,
+                "hp": 12993,
                 "atk": 304,
                 "def": 830
             },
@@ -1608,7 +1608,7 @@
             "weapon_type": "catalyst",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 10657,
+                "hp": 10657,
                 "atk": 225,
                 "def": 684
             },
@@ -1625,7 +1625,7 @@
             "weapon_type": "bow",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 13348,
+                "hp": 13348,
                 "atk": 193,
                 "def": 500
             },
@@ -1642,7 +1642,7 @@
             "weapon_type": "sword",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 12417,
+                "hp": 12417,
                 "atk": 359,
                 "def": 806
             },
@@ -1659,7 +1659,7 @@
             "weapon_type": "catalyst",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 9244,
+                "hp": 9244,
                 "atk": 170,
                 "def": 703
             },
@@ -1676,7 +1676,7 @@
             "weapon_type": "bow",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 13103,
+                "hp": 13103,
                 "atk": 301,
                 "def": 815
             },
@@ -1693,7 +1693,7 @@
             "weapon_type": "polearm",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 10331,
+                "hp": 10331,
                 "atk": 202,
                 "def": 751
             },
@@ -1710,7 +1710,7 @@
             "weapon_type": "bow",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 10850,
+                "hp": 10850,
                 "atk": 268,
                 "def": 630
             },
@@ -1727,7 +1727,7 @@
             "weapon_type": "catalyst",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 12699,
+                "hp": 12699,
                 "atk": 356,
                 "def": 782
             },
@@ -1744,7 +1744,7 @@
             "weapon_type": "claymore",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 12613,
+                "hp": 12613,
                 "atk": 353,
                 "def": 795
             },
@@ -1761,7 +1761,7 @@
             "weapon_type": "bow",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 10531,
+                "hp": 10531,
                 "atk": 263,
                 "def": 669
             },
@@ -1778,7 +1778,7 @@
             "weapon_type": "catalyst",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 10164,
+                "hp": 10164,
                 "atk": 328,
                 "def": 607
             },
@@ -1795,7 +1795,7 @@
             "weapon_type": "catalyst",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 13593,
+                "hp": 13593,
                 "atk": 311,
                 "def": 763
             },
@@ -1812,7 +1812,7 @@
             "weapon_type": "polearm",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 10875,
+                "hp": 10875,
                 "atk": 225,
                 "def": 669
             },
@@ -1829,7 +1829,7 @@
             "weapon_type": "catalyst",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 10409,
+                "hp": 10409,
                 "atk": 335,
                 "def": 573
             },
@@ -1846,7 +1846,7 @@
             "weapon_type": "polearm",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 12736,
+                "hp": 12736,
                 "atk": 349,
                 "def": 799
             },
@@ -1863,7 +1863,7 @@
             "weapon_type": "sword",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 12405,
+                "hp": 12405,
                 "atk": 275,
                 "def": 930
             },
@@ -1880,7 +1880,7 @@
             "weapon_type": "sword",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 10222,
+                "hp": 10222,
                 "atk": 202,
                 "def": 758
             },
@@ -1897,7 +1897,7 @@
             "weapon_type": "claymore",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 11201,
+                "hp": 11201,
                 "atk": 249,
                 "def": 799
             },
@@ -1914,7 +1914,7 @@
             "weapon_type": "catalyst",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 10372,
+                "hp": 10372,
                 "atk": 340,
                 "def": 569
             },
@@ -1931,7 +1931,7 @@
             "weapon_type": "catalyst",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 9352,
+                "hp": 9352,
                 "atk": 240,
                 "def": 587
             },
@@ -1948,7 +1948,7 @@
             "weapon_type": "polearm",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 12289,
+                "hp": 12289,
                 "atk": 212,
                 "def": 751
             },
@@ -1965,7 +1965,7 @@
             "weapon_type": "bow",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 14450,
+                "hp": 14450,
                 "atk": 244,
                 "def": 548
             },
@@ -1982,7 +1982,7 @@
             "weapon_type": "bow",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 10164,
+                "hp": 10164,
                 "atk": 323,
                 "def": 615
             },
@@ -1999,7 +1999,7 @@
             "weapon_type": "catalyst",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 12736,
+                "hp": 12736,
                 "atk": 215,
                 "def": 757
             },
@@ -2016,7 +2016,7 @@
             "weapon_type": "polearm",
             "rarity": 4,
             "base_stats": {
-                "max_hp": 10657,
+                "hp": 10657,
                 "atk": 191,
                 "def": 734
             },
@@ -2033,7 +2033,7 @@
             "weapon_type": "polearm",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 14695,
+                "hp": 14695,
                 "atk": 251,
                 "def": 738
             },
@@ -2050,7 +2050,7 @@
             "weapon_type": "sword",
             "rarity": 5,
             "base_stats": {
-                "max_hp": 12919,
+                "hp": 12919,
                 "atk": 225,
                 "def": 957
             },

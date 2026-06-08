@@ -25,10 +25,16 @@ static constexpr StatType circlet_main_stat_pool[] = {
     StatType::hp_percent, StatType::atk_percent, StatType::def_percent,  StatType::elemental_mastery,
     StatType::crit_rate,  StatType::crit_dmg,    StatType::healing_bonus};
 
-static constexpr StatType substat_pool[] = {
-    StatType::hp_flat,     StatType::atk_flat,    StatType::def_flat,          StatType::hp_percent,
-    StatType::atk_percent, StatType::def_percent, StatType::elemental_mastery, StatType::energy_recharge,
-    StatType::crit_rate,   StatType::crit_dmg};
+static constexpr StatType substat_pool[] = {StatType::hp,
+                                            StatType::atk,
+                                            StatType::def,
+                                            StatType::hp_percent,
+                                            StatType::atk_percent,
+                                            StatType::def_percent,
+                                            StatType::elemental_mastery,
+                                            StatType::energy_recharge,
+                                            StatType::crit_rate,
+                                            StatType::crit_dmg};
 
 static constexpr double NA = -1.0;
 
@@ -187,10 +193,10 @@ double get_main_stat_value(Rarity r, StatType stat, uint8_t level)
     const double* table = nullptr;
     switch (stat)
     {
-    case StatType::hp_flat:
+    case StatType::hp:
         table = main_stat_hp_flat[ri];
         break;
-    case StatType::atk_flat:
+    case StatType::atk:
         table = main_stat_atk_flat[ri];
         break;
 
@@ -301,10 +307,10 @@ StatType generate_main_stat(ArtifactSlot slot)
     switch (slot)
     {
     case ArtifactSlot::flower:
-        return StatType::hp_flat;
+        return StatType::hp;
 
     case ArtifactSlot::feather:
-        return StatType::atk_flat;
+        return StatType::atk;
 
     case ArtifactSlot::sands: {
         static std::discrete_distribution<int> dist({26.68, 26.68, 26.68, 10.0, 10.0});
@@ -390,11 +396,11 @@ std::string to_string(StatType stat)
 {
     switch (stat)
     {
-    case StatType::hp_flat:
+    case StatType::hp:
         return "HP";
-    case StatType::atk_flat:
+    case StatType::atk:
         return "ATK";
-    case StatType::def_flat:
+    case StatType::def:
         return "DEF";
     case StatType::hp_percent:
         return "HP%";
@@ -466,13 +472,13 @@ std::array<double, 4> get_substat_values(StatType stat)
 {
     switch (stat)
     {
-    case StatType::hp_flat:
+    case StatType::hp:
         return {209.13, 239.00, 268.88, 298.75};
 
-    case StatType::atk_flat:
+    case StatType::atk:
         return {13.62, 15.56, 17.51, 19.45};
 
-    case StatType::def_flat:
+    case StatType::def:
         return {16.20, 18.52, 20.83, 23.15};
 
     case StatType::hp_percent:

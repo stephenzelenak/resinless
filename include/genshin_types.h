@@ -1,6 +1,8 @@
 #pragma once
 
+#include <array>
 #include <cstdint>
+#include <cstdlib>
 
 namespace genshin {
 
@@ -26,6 +28,50 @@ enum class Element : uint8_t
     physical
 };
 
+enum class StatType : uint8_t
+{
+    none,
+
+    hp,
+    atk,
+    def,
+
+    hp_percent,
+    atk_percent,
+    def_percent,
+
+    elemental_mastery,
+    energy_recharge,
+
+    crit_rate,
+    crit_dmg,
+
+    healing_bonus,
+
+    pyro_dmg,
+    hydro_dmg,
+    cryo_dmg,
+    electro_dmg,
+    anemo_dmg,
+    geo_dmg,
+    dendro_dmg,
+    physical_dmg
+};
+
+struct StatBlock
+{
+    std::array<double, static_cast<size_t>(StatType::physical_dmg) + 1> stats{};
+
+    double& operator[](StatType s)
+    {
+        return stats[static_cast<size_t>(s)];
+    }
+    double operator[](StatType s) const
+    {
+        return stats[static_cast<size_t>(s)];
+    }
+};
+
 enum class WeaponType : uint8_t
 {
     none,
@@ -37,3 +83,4 @@ enum class WeaponType : uint8_t
 };
 
 } // namespace genshin
+

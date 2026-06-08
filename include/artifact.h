@@ -17,36 +17,6 @@ enum class ArtifactSlot : uint8_t
     circlet
 };
 
-enum class StatType : uint8_t
-{
-    none,
-
-    hp_flat,
-    atk_flat,
-    def_flat,
-
-    hp_percent,
-    atk_percent,
-    def_percent,
-
-    elemental_mastery,
-    energy_recharge,
-
-    crit_rate,
-    crit_dmg,
-
-    healing_bonus,
-
-    pyro_dmg,
-    hydro_dmg,
-    cryo_dmg,
-    electro_dmg,
-    anemo_dmg,
-    geo_dmg,
-    dendro_dmg,
-    physical_dmg
-};
-
 enum class RollQuality : uint8_t
 {
     low,
@@ -59,7 +29,7 @@ struct Affix
 {
     double value = 0.0;
     std::array<RollQuality, 6> rolls{};
-    StatType stat = StatType::hp_flat;
+    StatType stat = StatType::hp;
     uint8_t roll_count = 0;
 };
 
@@ -70,7 +40,7 @@ struct Artifact
     std::string set_id;
     Rarity rarity = Rarity::five_star;
     ArtifactSlot slot = ArtifactSlot::flower;
-    StatType main_stat = StatType::hp_flat;
+    StatType main_stat = StatType::hp;
     uint8_t level = 0;
     uint8_t substat_count = 0;
 };
