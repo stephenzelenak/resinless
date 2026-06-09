@@ -1,6 +1,7 @@
 #include "artifact.h"
 
 #include "rng.h"
+#include "utils.h"
 #include "szlib.h"
 
 #include <algorithm>
@@ -393,78 +394,12 @@ void level_artifact_to_20(Artifact& a)
     }
 }
 
-std::string to_string(ArtifactSlot slot)
-{
-    switch (slot)
-    {
-    case ArtifactSlot::flower:
-        return "Flower";
-    case ArtifactSlot::feather:
-        return "Feather";
-    case ArtifactSlot::sands:
-        return "Sands";
-    case ArtifactSlot::goblet:
-        return "Goblet";
-    case ArtifactSlot::circlet:
-        return "Circlet";
-    default:
-        SZ_ASSERT(false);
-    }
-}
-
-std::string to_string(StatType stat)
-{
-    switch (stat)
-    {
-    case StatType::hp:
-        return "HP";
-    case StatType::atk:
-        return "ATK";
-    case StatType::def:
-        return "DEF";
-    case StatType::hp_percent:
-        return "HP%";
-    case StatType::atk_percent:
-        return "ATK%";
-    case StatType::def_percent:
-        return "DEF%";
-    case StatType::elemental_mastery:
-        return "EM";
-    case StatType::energy_recharge:
-        return "Energy Recharge%";
-    case StatType::crit_rate:
-        return "CRIT Rate%";
-    case StatType::crit_dmg:
-        return "CRIT DMG%";
-    case StatType::healing_bonus:
-        return "Healing Bonus%";
-    case StatType::pyro_dmg:
-        return "Pyro DMG%";
-    case StatType::hydro_dmg:
-        return "Hydro DMG%";
-    case StatType::cryo_dmg:
-        return "Cryo DMG%";
-    case StatType::electro_dmg:
-        return "Electro DMG%";
-    case StatType::anemo_dmg:
-        return "Anemo DMG%";
-    case StatType::geo_dmg:
-        return "Geo DMG%";
-    case StatType::dendro_dmg:
-        return "Dendro DMG%";
-    case StatType::physical_dmg:
-        return "Physical DMG%";
-    default:
-        return "Unknown";
-    }
-}
-
 void print_artifact(const Artifact& a)
 {
-    std::cout << "=== " << to_string(a.slot) << " ===\n";
+    std::cout << "=== " << artifact_slot_to_string(a.slot) << " ===\n";
     std::cout << "Rarity: " << (int)a.rarity << "*\n";
     std::cout << "Level: +" << (int)a.level << "\n";
-    std::cout << "Main Stat: " << to_string(a.main_stat) << " " << a.main_stat_value << '\n';
+    std::cout << "Main Stat: " << stat_type_to_string(a.main_stat) << " " << a.main_stat_value << '\n';
 
     for (size_t i = 0; i < a.substat_count; ++i)
     {
@@ -481,7 +416,7 @@ void print_artifact(const Artifact& a)
     for (size_t i = 0; i < a.substat_count; ++i)
     {
         const Affix& substat = a.substats[i];
-        std::cout << "  " << to_string(substat.stat) << " " << substat.value << " (" << (int)substat.roll_count
+        std::cout << "  " << stat_type_to_string(substat.stat) << " " << substat.value << " (" << (int)substat.roll_count
                   << " rolls)\n";
     }
 

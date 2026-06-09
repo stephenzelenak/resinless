@@ -4,91 +4,12 @@
 #include "constants.h"
 #include "genshin_types.h"
 #include "json_loader.h"
+#include "utils.h"
 
 #include <cstdint>
 #include <iostream>
 
 namespace genshin {
-
-static WeaponType weapon_type_from_string(const std::string& s)
-{
-    if (s == "sword")
-        return WeaponType::sword;
-    if (s == "polearm")
-        return WeaponType::polearm;
-    if (s == "catalyst")
-        return WeaponType::catalyst;
-    if (s == "claymore")
-        return WeaponType::claymore;
-    if (s == "bow")
-        return WeaponType::bow;
-
-    return WeaponType::none;
-}
-
-static Element element_from_string(const std::string& s)
-{
-    if (s == "pyro")
-        return Element::pyro;
-    if (s == "hydro")
-        return Element::hydro;
-    if (s == "cryo")
-        return Element::cryo;
-    if (s == "electro")
-        return Element::electro;
-    if (s == "anemo")
-        return Element::anemo;
-    if (s == "geo")
-        return Element::geo;
-    if (s == "dendro")
-        return Element::dendro;
-
-    return Element::none;
-}
-
-static StatType stat_type_from_string(const std::string& s)
-{
-    if (s == "hp")
-        return StatType::hp;
-    if (s == "atk")
-        return StatType::atk;
-    if (s == "def")
-        return StatType::def;
-    if (s == "atk_percent")
-        return StatType::atk_percent;
-    if (s == "hp_percent")
-        return StatType::hp_percent;
-    if (s == "def_percent")
-        return StatType::def_percent;
-    if (s == "energy_recharge")
-        return StatType::energy_recharge;
-    if (s == "elemental_mastery")
-        return StatType::elemental_mastery;
-    if (s == "crit_rate")
-        return StatType::crit_rate;
-    if (s == "crit_dmg")
-        return StatType::crit_dmg;
-    if (s == "healing_bonus")
-        return StatType::healing_bonus;
-    if (s == "pyro_dmg")
-        return StatType::pyro_dmg;
-    if (s == "hydro_dmg")
-        return StatType::hydro_dmg;
-    if (s == "cryo_dmg")
-        return StatType::cryo_dmg;
-    if (s == "electro_dmg")
-        return StatType::electro_dmg;
-    if (s == "anemo_dmg")
-        return StatType::anemo_dmg;
-    if (s == "geo_dmg")
-        return StatType::geo_dmg;
-    if (s == "dendro_dmg")
-        return StatType::dendro_dmg;
-    if (s == "physical_dmg")
-        return StatType::physical_dmg;
-
-    return StatType::none; // For now, just don't crash
-}
 
 auto load_characters() -> std::expected<std::vector<Character>, std::string>
 {
