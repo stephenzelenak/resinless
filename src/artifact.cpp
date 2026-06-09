@@ -472,6 +472,7 @@ void print_artifact(const Artifact& a)
         {
             double crit_value = calculate_crit_value(a);
             std::cout << "CRIT value: " << crit_value << '\n';
+            break;
         }
     }
 
