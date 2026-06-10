@@ -68,7 +68,7 @@ void test_max_main_stat_scores_exactly_main_stat_scale()
 }
 
 // TEST: Known game data for max 5* stat rolls
-void test_max_stat_rolls()
+void test_known_game_values()
 {
     assert(approx(get_main_stat_value(Rarity::five_star, StatType::electro_dmg, 20), 46.6));
     assert(approx(get_substat_values(StatType::hp)[3], 298.75));
@@ -81,6 +81,7 @@ void test_max_stat_rolls()
     assert(approx(get_substat_values(StatType::energy_recharge)[3], 6.48));
     assert(approx(get_substat_values(StatType::crit_rate)[3], 3.89));
     assert(approx(get_substat_values(StatType::crit_dmg)[3], 7.77));
+    assert(approx(MAIN_STAT_SCALE, 8.0));
 }
 
 // TEST: A max CRIT Rate roll and a max CRIT DMG roll score equally
@@ -154,7 +155,7 @@ int main()
     test_one_max_substat_scores_exactly_one();
     test_zero_weights_scores_zero();
     test_max_main_stat_scores_exactly_main_stat_scale();
-    test_max_stat_rolls();
+    test_known_game_values();
     test_crit_roll_score_equally();
     test_artifact_main_stat_preference();
     test_main_stats_rank_by_weight();

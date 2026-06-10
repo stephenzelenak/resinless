@@ -3,7 +3,7 @@
 #include "artifact.h"
 #include "genshin_types.h"
 
-// one main stat is worth approximately 8 substat rolls
+// A +20 main stat is worth ~8 max substat rolls of the same stat
 inline constexpr double MAIN_STAT_SCALE = 8.0;
 
 namespace genshin {
