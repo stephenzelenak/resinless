@@ -413,8 +413,8 @@ void print_artifact(const Artifact& a)
     for (size_t i = 0; i < a.substat_count; ++i)
     {
         const Affix& substat = a.substats[i];
-        std::cout << "  " << stat_type_to_string(substat.stat) << " " << substat.value << " (" << (int)substat.roll_count
-                  << " rolls)\n";
+        std::cout << "  " << stat_type_to_string(substat.stat) << " " << substat.value << " ("
+                  << (int)substat.roll_count << " rolls)\n";
     }
 
     std::cout << '\n';

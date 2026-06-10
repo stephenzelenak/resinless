@@ -17,4 +17,5 @@ struct Build
 
 auto load_builds() -> std::expected<std::vector<Build>, std::string>;
 
-}
+} // namespace genshin
+
