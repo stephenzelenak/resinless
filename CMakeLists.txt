@@ -7,6 +7,7 @@ include(GNUInstallDirs)
 add_executable(resinless
     src/main.cpp
     src/artifact.cpp
+    src/build.cpp
     src/character.cpp
     src/domain.cpp
     src/json_loader.cpp
