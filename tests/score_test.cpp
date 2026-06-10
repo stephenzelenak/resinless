@@ -70,7 +70,27 @@ void test_max_main_stat_scores_exactly_main_stat_scale()
 // TEST: Known game data for max 5* stat rolls
 void test_known_game_values()
 {
+    // 5* artifact main stats at +20
+    assert(approx(get_main_stat_value(Rarity::five_star, StatType::hp, 20), 4780.0));
+    assert(approx(get_main_stat_value(Rarity::five_star, StatType::atk, 20), 311.0));
+    assert(approx(get_main_stat_value(Rarity::five_star, StatType::hp_percent, 20), 46.6));
+    assert(approx(get_main_stat_value(Rarity::five_star, StatType::atk_percent, 20), 46.6));
+    assert(approx(get_main_stat_value(Rarity::five_star, StatType::def_percent, 20), 58.3));
+    assert(approx(get_main_stat_value(Rarity::five_star, StatType::elemental_mastery, 20), 186.5));
+    assert(approx(get_main_stat_value(Rarity::five_star, StatType::energy_recharge, 20), 51.8));
+    assert(approx(get_main_stat_value(Rarity::five_star, StatType::crit_rate, 20), 31.1));
+    assert(approx(get_main_stat_value(Rarity::five_star, StatType::crit_dmg, 20), 62.2));
+    assert(approx(get_main_stat_value(Rarity::five_star, StatType::healing_bonus, 20), 35.9));
+    assert(approx(get_main_stat_value(Rarity::five_star, StatType::pyro_dmg, 20), 46.6));
+    assert(approx(get_main_stat_value(Rarity::five_star, StatType::hydro_dmg, 20), 46.6));
+    assert(approx(get_main_stat_value(Rarity::five_star, StatType::cryo_dmg, 20), 46.6));
     assert(approx(get_main_stat_value(Rarity::five_star, StatType::electro_dmg, 20), 46.6));
+    assert(approx(get_main_stat_value(Rarity::five_star, StatType::anemo_dmg, 20), 46.6));
+    assert(approx(get_main_stat_value(Rarity::five_star, StatType::geo_dmg, 20), 46.6));
+    assert(approx(get_main_stat_value(Rarity::five_star, StatType::dendro_dmg, 20), 46.6));
+    assert(approx(get_main_stat_value(Rarity::five_star, StatType::physical_dmg, 20), 58.3));
+
+    // max substat rolls
     assert(approx(get_substat_values(StatType::hp)[3], 298.75));
     assert(approx(get_substat_values(StatType::atk)[3], 19.45));
     assert(approx(get_substat_values(StatType::def)[3], 23.15));
@@ -81,6 +101,7 @@ void test_known_game_values()
     assert(approx(get_substat_values(StatType::energy_recharge)[3], 6.48));
     assert(approx(get_substat_values(StatType::crit_rate)[3], 3.89));
     assert(approx(get_substat_values(StatType::crit_dmg)[3], 7.77));
+
     assert(approx(MAIN_STAT_SCALE, 8.0));
 }
 
