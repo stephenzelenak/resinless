@@ -5,9 +5,10 @@
             "character_id": "keqing",
             "name": "Aggravate",
             "stat_weights": {
-                "crit_rate": 2.0,
+                "crit_rate": 1.0,
                 "crit_dmg": 1.0,
                 "atk_percent": 0.8,
+                "electro_dmg": 1.0,
                 "elemental_mastery": 0.5
             }
         }

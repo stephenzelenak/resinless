@@ -2,6 +2,8 @@ cmake_minimum_required(VERSION 3.20)
 
 project(resinless VERSION 0.1.0 LANGUAGES CXX)
 
+enable_testing()
+
 include(GNUInstallDirs)
 
 add_library(resinless_core STATIC
@@ -11,6 +13,7 @@ add_library(resinless_core STATIC
     src/domain.cpp
     src/json_loader.cpp
     src/rng.cpp
+    src/score.cpp
     src/utils.cpp
 )
 
@@ -18,11 +21,19 @@ add_executable(resinless
     src/main.cpp
 )
 
+add_executable(resinless_tests
+    tests/score_test.cpp
+)
+
 target_link_libraries(resinless PRIVATE
     resinless_core
 )
 
-set_target_properties(resinless resinless_core PROPERTIES
+target_link_libraries(resinless_tests PRIVATE
+    resinless_core
+)
+
+set_target_properties(resinless resinless_core resinless_tests PROPERTIES
     CXX_STANDARD 23
     CXX_STANDARD_REQUIRED ON
     CXX_EXTENSIONS OFF
@@ -48,6 +59,9 @@ endif()
 
 target_compile_options(resinless_core PRIVATE ${RESINLESS_WARNINGS})
 target_compile_options(resinless PRIVATE ${RESINLESS_WARNINGS})
+target_compile_options(resinless_tests PRIVATE ${RESINLESS_WARNINGS})
+
+add_test(NAME score_tests COMMAND resinless_tests)
 
 install(TARGETS resinless
     RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR}

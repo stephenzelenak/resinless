@@ -1,4 +1,4 @@
-.PHONY: all debug release install clean
+.PHONY: all debug release install clean test
 
 all: debug
 
@@ -15,3 +15,6 @@ install: release
 
 clean:
 	rm -rf -v build/
+
+test: debug
+	ctest --test-dir build/linux-debug --output-on-failure
