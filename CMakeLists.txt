@@ -7,10 +7,11 @@ include(GNUInstallDirs)
 add_executable(resinless
     src/main.cpp
     src/artifact.cpp
-    src/domain.cpp
     src/character.cpp
+    src/domain.cpp
     src/json_loader.cpp
     src/rng.cpp
+    src/utils.cpp
 )
 
 set_target_properties(resinless PROPERTIES

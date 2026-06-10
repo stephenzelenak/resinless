@@ -46,6 +46,18 @@ auto load_characters() -> std::expected<std::vector<Character>, std::string>
         new_character.base_stats[StatType::crit_rate] = default_crit_rate;
         new_character.base_stats[StatType::crit_dmg] = default_crit_dmg;
 
+        SZ_DBG("Successfully loaded %s (%s)", new_character.name.c_str(), new_character.id.c_str());
+        SZ_DBG("  Rarity    : %s", (rarity_to_string(new_character.rarity)).c_str());
+        SZ_DBG("  Element   : %s", (element_to_string(new_character.element)).c_str());
+        SZ_DBG("  Weapon    : %s", (weapon_type_to_string(new_character.weapon_type)).c_str());
+        SZ_DBG("  Base HP   : %.0f", new_character.base_stats[StatType::hp]);
+        SZ_DBG("  Base ATK  : %.0f", new_character.base_stats[StatType::atk]);
+        SZ_DBG("  Base DEF  : %.0f", new_character.base_stats[StatType::def]);
+        SZ_DBG("  Base ER   : %.0f", new_character.base_stats[StatType::energy_recharge]);
+        SZ_DBG("  Base EM   : %.0f", new_character.base_stats[StatType::elemental_mastery]);
+        SZ_DBG("  CRIT Rate : %.1f", new_character.base_stats[StatType::crit_rate]);
+        SZ_DBG("  CRIT DMG  : %.1f", new_character.base_stats[StatType::crit_dmg]);
+
         characters.push_back(std::move(new_character));
     }
 
@@ -122,16 +134,16 @@ void print_character_stats(const Character& c)
                       computed.base_stats[StatType::anemo_dmg] + computed.base_stats[StatType::geo_dmg] +
                       computed.base_stats[StatType::dendro_dmg] + computed.base_stats[StatType::physical_dmg];
 
-    std::cout << "===" << computed.name << "===" << std::endl;
-    std::cout << "Max HP: " << computed.base_stats[StatType::hp] << std::endl;
-    std::cout << "ATK: " << computed.base_stats[StatType::atk] << std::endl;
-    std::cout << "DEF: " << computed.base_stats[StatType::def] << std::endl;
-    std::cout << "Elemental Mastery: " << computed.base_stats[StatType::elemental_mastery] << std::endl;
-    std::cout << "Crit RATE% : " << computed.base_stats[StatType::crit_rate] << std::endl;
-    std::cout << "Crit DMG% : " << computed.base_stats[StatType::crit_dmg] << std::endl;
-    std::cout << "Energy Recharge% : " << computed.base_stats[StatType::energy_recharge] << std::endl;
-    std::cout << "Elemental DMG Bonus% : " << elem_dmg << std::endl;
-    std::cout << "Healing Bonus% : " << computed.base_stats[StatType::healing_bonus] << std::endl;
+    std::cout << "===" << computed.name << "===" << '\n';
+    std::cout << "Max HP: " << computed.base_stats[StatType::hp] << '\n';
+    std::cout << "ATK: " << computed.base_stats[StatType::atk] << '\n';
+    std::cout << "DEF: " << computed.base_stats[StatType::def] << '\n';
+    std::cout << "Elemental Mastery: " << computed.base_stats[StatType::elemental_mastery] << '\n';
+    std::cout << "Crit RATE% : " << computed.base_stats[StatType::crit_rate] << '\n';
+    std::cout << "Crit DMG% : " << computed.base_stats[StatType::crit_dmg] << '\n';
+    std::cout << "Energy Recharge% : " << computed.base_stats[StatType::energy_recharge] << '\n';
+    std::cout << "Elemental DMG Bonus% : " << elem_dmg << '\n';
+    std::cout << "Healing Bonus% : " << computed.base_stats[StatType::healing_bonus] << '\n';
 }
 
 } // namespace genshin

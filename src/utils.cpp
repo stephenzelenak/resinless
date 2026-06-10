@@ -1,5 +1,6 @@
 #include "utils.h"
 
+#include "artifact.h"
 #include "genshin_types.h"
 #include "szlib.h"
 
@@ -22,6 +23,27 @@ WeaponType weapon_type_from_string(const std::string& s)
     return WeaponType::none;
 }
 
+std::string weapon_type_to_string(const WeaponType w)
+{
+    switch (w)
+    {
+    case WeaponType::sword:
+        return "sword";
+    case WeaponType::polearm:
+        return "polearm";
+    case WeaponType::catalyst:
+        return "catalyst";
+    case WeaponType::claymore:
+        return "claymore";
+    case WeaponType::bow:
+        return "bow";
+    case WeaponType::none:
+        return "none";
+    default:
+        return "unknown weapon type";
+    }
+}
+
 Element element_from_string(const std::string& s)
 {
     if (s == "pyro")
@@ -38,9 +60,38 @@ Element element_from_string(const std::string& s)
         return Element::geo;
     if (s == "dendro")
         return Element::dendro;
+    if (s == "none")
+        return Element::none;
 
     SZ_ASSERT(false);
     return Element::none;
+}
+
+std::string element_to_string(const Element e)
+{
+    switch (e)
+    {
+    case Element::pyro:
+        return "pyro";
+    case Element::hydro:
+        return "hydro";
+    case Element::cryo:
+        return "cryo";
+    case Element::electro:
+        return "electro";
+    case Element::anemo:
+        return "anemo";
+    case Element::geo:
+        return "geo";
+    case Element::dendro:
+        return "dendro";
+    case Element::physical:
+        return "physical";
+    case Element::none:
+        return "none";
+    default:
+        return "unknown element";
+    }
 }
 
 StatType stat_type_from_string(const std::string& s)
@@ -88,9 +139,9 @@ StatType stat_type_from_string(const std::string& s)
     return StatType::none;
 }
 
-std::string stat_type_to_string(StatType stat)
+std::string stat_type_to_string(StatType s)
 {
-    switch (stat)
+    switch (s)
     {
     case StatType::hp:
         return "HP";
@@ -131,7 +182,7 @@ std::string stat_type_to_string(StatType stat)
     case StatType::physical_dmg:
         return "Physical DMG%";
     default:
-        return "Unknown";
+        return "unknown stat type";
     }
 }
 
@@ -150,7 +201,26 @@ std::string artifact_slot_to_string(ArtifactSlot slot)
     case ArtifactSlot::circlet:
         return "Circlet";
     default:
-        SZ_ASSERT(false);
+        return "unknown artifact slot";
+    }
+}
+
+std::string rarity_to_string(Rarity r)
+{
+    switch (r)
+    {
+    case Rarity::one_star:
+        return "1-star";
+    case Rarity::two_star:
+        return "2-star";
+    case Rarity::three_star:
+        return "3-star";
+    case Rarity::four_star:
+        return "4-star";
+    case Rarity::five_star:
+        return "5-star";
+    default:
+        return "unknown rarity";
     }
 }
 

@@ -310,9 +310,6 @@ Artifact generate_artifact(Rarity r)
         new_artifact.substat_count++;
     }
 
-    SZ_DBG("Roll count: %d", (int)new_artifact.substats[0].roll_count);
-    SZ_DBG("# of starting substats: %d", (int)new_artifact.substat_count);
-
     return new_artifact;
 }
 

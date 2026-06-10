@@ -57,8 +57,6 @@ void roll_substat(Artifact& artifact);
 void level_artifact_once(Artifact& artifact);
 void level_artifact_to_20(Artifact& artifact);
 
-std::string to_string(ArtifactSlot slot);
-std::string to_string(StatType stat);
 void print_artifact(const Artifact& artifact);
 
 std::array<double, 4> get_substat_values(StatType stat);
