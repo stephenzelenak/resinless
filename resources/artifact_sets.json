@@ -57,7 +57,8 @@
             "name": "Tiny Miracle",
             "id": "tiny_miracle",
             "rarity": [
-                3
+                3,
+                4
             ],
             "2pc_bonus": "All Elemental RES increased by 20%.",
             "4pc_bonus": "Incoming Elemental DMG increases corresponding Elemental RES by 30% for 10s. Can only occur once every 10s."
