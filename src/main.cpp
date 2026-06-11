@@ -1,4 +1,5 @@
 #include "artifact.h"
+#include "artifact_set.h"
 #include "build.h"
 #include "character.h"
 #include "constants.h"
@@ -8,6 +9,7 @@
 #include "szlib.h"
 #include "utils.h"
 
+#include <cstdint>
 #include <cstdlib>
 #include <cstring>
 #include <iostream>
@@ -29,6 +31,37 @@ int main(int argc, char* argv[])
     {
         std::cerr << "Usage: " << argv[0] << " [character_id] [artifact_set_id] [number of runs]" << '\n';
         return EXIT_FAILURE;
+    }
+
+    std::expected<std::vector<ArtifactSet>, std::string> artifact_sets = load_artifact_sets();
+    if (!artifact_sets)
+    {
+        std::cerr << "Error: could not load artifact sets: " << artifact_sets.error() << '\n';
+        return EXIT_FAILURE;
+    }
+
+    // NOTE: Debug output for sets
+    for (const auto& set : *artifact_sets)
+    {
+        SZ_DBG("Set name: %s", set.name.c_str());
+        SZ_DBG("Set id: %s", set.id.c_str());
+        for (const auto& rarity : set.rarities)
+        {
+            std::string rarity_str = rarity_to_string(rarity);
+            SZ_DBG("Rarity: %s", rarity_str.c_str());
+        }
+        if (set.one_pc_bonus)
+            SZ_DBG("1pc bonus: %s", set.one_pc_bonus->c_str());
+        else
+            SZ_DBG("1pc bonus: (none)");
+        if (set.two_pc_bonus)
+            SZ_DBG("2pc bonus: %s", set.two_pc_bonus->c_str());
+        else
+            SZ_DBG("2pc bonus: (none)");
+        if (set.four_pc_bonus)
+            SZ_DBG("4pc bonus: %s", set.four_pc_bonus->c_str());
+        else
+            SZ_DBG("4pc bonus: (none)");
     }
 
     std::expected<std::vector<Build>, std::string> builds = load_builds();
@@ -75,17 +108,25 @@ int main(int argc, char* argv[])
     }
 
     std::string selected_artifact_set = argv[2];
+    std::expected<uint16_t, std::string> selected_artifact_set_index =
+        find_set_index(*artifact_sets, selected_artifact_set);
+    if (!selected_artifact_set_index)
+    {
+        std::cerr << selected_artifact_set_index.error() << '\n';
+        return EXIT_FAILURE;
+    }
+
     size_t number_of_runs = std::stoul(argv[3]);
     ResinPool resin_pool;
 
-    std::expected<std::vector<Domain>, std::string> domains = load_domains();
+    std::expected<std::vector<Domain>, std::string> domains = load_domains(*artifact_sets);
     if (!domains)
     {
         std::cerr << "Error: could not load domains" << '\n';
         return EXIT_FAILURE;
     }
 
-    std::optional<Domain> domain_to_run = find_domain_by_set_id(domains.value(), selected_artifact_set);
+    std::optional<Domain> domain_to_run = find_domain_by_set_id(domains.value(), *selected_artifact_set_index);
     if (!domain_to_run)
     {
         std::cerr << "Error: could not find domain" << '\n';
