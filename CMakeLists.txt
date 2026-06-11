@@ -8,6 +8,7 @@ include(GNUInstallDirs)
 
 add_library(resinless_core STATIC
     src/artifact.cpp
+    src/artifact_set.cpp
     src/build.cpp
     src/character.cpp
     src/domain.cpp
