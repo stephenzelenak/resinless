@@ -53,13 +53,11 @@ struct SubstatRoll
 
 Artifact generate_artifact(Rarity r);
 StatType generate_main_stat(ArtifactSlot slot);
-void roll_substat(Artifact& artifact);
 void level_artifact_once(Artifact& artifact);
 void level_artifact_to_20(Artifact& artifact);
 void print_artifact(const Artifact& artifact);
 
 double get_main_stat_value(Rarity r, StatType stat, uint8_t level);
-std::array<double, 4> get_substat_values(StatType stat);
 
 std::array<double, 4> get_substat_values(StatType stat);
 SubstatRoll roll_substat_value(StatType stat);

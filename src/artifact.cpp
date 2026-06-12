@@ -1,5 +1,6 @@
 #include "artifact.h"
 
+#include "genshin_types.h"
 #include "rng.h"
 #include "utils.h"
 #include "szlib.h"
@@ -42,7 +43,6 @@ static constexpr StatType all_substats[] = {StatType::hp,
 static constexpr double sands_main_stat_weights[] = {26.68, 26.68, 26.68, 10.0, 10.0};
 static constexpr double goblet_main_stat_weights[] = {19.25, 19.25, 19.25, 2.5, 5, 5, 5, 5, 5, 5, 5, 5};
 static constexpr double circlet_main_stat_weights[] = {22, 22, 22, 4, 10, 10, 10};
-static constexpr int substat_weights[] = {6, 6, 6, 4, 4, 4, 4, 4, 3, 3};
 
 static constexpr double NA = -1.0;
 
@@ -124,6 +124,41 @@ static constexpr double main_stat_healing_bonus[3][6] = {
     /* 5★ */ { 5.4,    11.5,   17.6,   23.7,   29.8,   35.9 }
 };
 // clang-format on
+
+static int get_substat_weight(StatType stat)
+{
+    switch (stat)
+    {
+    case StatType::hp:
+    case StatType::atk:
+    case StatType::def:
+        return 6;
+
+    case StatType::hp_percent:
+    case StatType::atk_percent:
+    case StatType::def_percent:
+    case StatType::elemental_mastery:
+    case StatType::energy_recharge:
+        return 4;
+
+    case StatType::crit_rate:
+    case StatType::crit_dmg:
+        return 3;
+
+    case StatType::pyro_dmg:
+    case StatType::hydro_dmg:
+    case StatType::cryo_dmg:
+    case StatType::electro_dmg:
+    case StatType::anemo_dmg:
+    case StatType::geo_dmg:
+    case StatType::dendro_dmg:
+    case StatType::physical_dmg:
+    case StatType::healing_bonus:
+    case StatType::none:
+        break;
+    }
+    throw std::runtime_error("Invalid substat type.");
+}
 
 std::array<StatType, 10> build_substat_pool(const Artifact& a, size_t& out_size)
 {
@@ -287,6 +322,24 @@ double calculate_crit_value(const Artifact& a)
     return (crit_rate * 2) + crit_dmg;
 }
 
+static StatType pick_new_substat(const Artifact& a)
+{
+    size_t pool_size = 0;
+    std::array<StatType, 10> substat_pool = build_substat_pool(a, pool_size);
+    SZ_ASSERT(pool_size > 0);
+
+    std::array<int, substat_pool.size()> weights;
+    for (size_t i = 0; i < pool_size; ++i)
+    {
+        weights[i] = get_substat_weight(substat_pool[i]);
+    }
+
+    // PERF: discrete_distribution allocates internally on every construction
+    // might replace with a cumulative-weight walk
+    std::discrete_distribution<int> dist(std::begin(weights), std::begin(weights) + pool_size);
+    return substat_pool[dist(get_rng())];
+}
+
 Artifact generate_artifact(Rarity r)
 {
     Artifact new_artifact;
@@ -300,11 +353,7 @@ Artifact generate_artifact(Rarity r)
 
     for (size_t i = 0; i < starting_substats; ++i)
     {
-        size_t pool_size = 0;
-        std::array<StatType, 10> substat_pool = build_substat_pool(new_artifact, pool_size);
-        std::discrete_distribution<int> dist(std::begin(substat_weights), std::begin(substat_weights) + pool_size);
-        StatType picked = substat_pool[dist(get_rng())];
-
+        StatType picked = pick_new_substat(new_artifact);
         auto [value, quality] = roll_substat_value(picked);
         new_artifact.substats[i] = {value, {quality}, picked, 1};
         new_artifact.substat_count++;
@@ -358,14 +407,10 @@ void level_artifact_once(Artifact& a)
     {
         if (a.substat_count < 4)
         {
-            size_t pool_size = 0;
-            std::array<StatType, 10> substat_pool = build_substat_pool(a, pool_size);
-            SZ_ASSERT(pool_size > 0);
+            StatType picked = pick_new_substat(a);
+            auto [value, quality] = roll_substat_value(picked);
 
-            const size_t n = static_cast<size_t>(roll_int(0, static_cast<int>(pool_size) - 1));
-            auto [value, quality] = roll_substat_value(substat_pool[n]);
-
-            a.substats[a.substat_count] = Affix{value, {quality}, substat_pool[n], 1};
+            a.substats[a.substat_count] = Affix{value, {quality}, picked, 1};
             ++a.substat_count;
         }
         else
@@ -385,7 +430,8 @@ void level_artifact_to_20(Artifact& a)
 {
     SZ_ASSERT(a.level < get_max_artifact_level(a.rarity));
 
-    while (a.level < get_max_artifact_level(a.rarity))
+    uint8_t max_artifact_level = get_max_artifact_level(a.rarity);
+    while (a.level < max_artifact_level)
     {
         level_artifact_once(a);
     }
@@ -453,9 +499,19 @@ std::array<double, 4> get_substat_values(StatType stat)
     case StatType::crit_dmg:
         return {5.44, 6.22, 6.99, 7.77};
 
-    default:
-        throw std::runtime_error("Invalid substat type.");
+    case StatType::pyro_dmg:
+    case StatType::hydro_dmg:
+    case StatType::cryo_dmg:
+    case StatType::electro_dmg:
+    case StatType::anemo_dmg:
+    case StatType::geo_dmg:
+    case StatType::dendro_dmg:
+    case StatType::physical_dmg:
+    case StatType::healing_bonus:
+    case StatType::none:
+        break;
     }
+    throw std::runtime_error("Invalid substat type.");
 }
 
 SubstatRoll roll_substat_value(StatType stat)
