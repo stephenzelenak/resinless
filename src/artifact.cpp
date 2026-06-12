@@ -160,7 +160,7 @@ static int get_substat_weight(StatType stat)
     throw std::runtime_error("Invalid substat type.");
 }
 
-std::array<StatType, 10> build_substat_pool(const Artifact& a, size_t& out_size)
+static std::array<StatType, 10> build_substat_pool(const Artifact& a, size_t& out_size)
 {
     std::array<StatType, 10> pool;
     out_size = 0;
@@ -180,7 +180,7 @@ std::array<StatType, 10> build_substat_pool(const Artifact& a, size_t& out_size)
     return pool;
 }
 
-uint8_t get_number_of_starting_substats(Rarity r)
+static uint8_t get_number_of_starting_substats(Rarity r)
 {
     switch (r)
     {
@@ -199,7 +199,7 @@ uint8_t get_number_of_starting_substats(Rarity r)
     }
 }
 
-uint8_t get_max_artifact_level(Rarity r)
+static uint8_t get_max_artifact_level(Rarity r)
 {
     switch (r)
     {
@@ -217,16 +217,9 @@ uint8_t get_max_artifact_level(Rarity r)
     }
 }
 
-// Returns the index of the last valid column in the main stat lookup tables for this rarity.
-// e.g. 5★ max level is 20, so max index is 20 / 4 = 5
-uint8_t get_max_level_index(Rarity r)
-{
-    return get_max_artifact_level(r) / 4;
-}
-
 // Converts a Rarity enum to a row index for the main stat lookup tables.
 // three_star (3) → 0, four_star (4) → 1, five_star (5) → 2
-uint8_t rarity_to_index(Rarity r)
+static uint8_t rarity_to_index(Rarity r)
 {
     return static_cast<uint8_t>(r) - 3;
 }
@@ -302,7 +295,7 @@ double get_main_stat_value(Rarity r, StatType stat, uint8_t level)
     return lower + (upper - lower) * (remainder / 4.0);
 }
 
-double calculate_crit_value(const Artifact& a)
+static double calculate_crit_value(const Artifact& a)
 {
     double crit_rate = 0;
     double crit_dmg = 0;
