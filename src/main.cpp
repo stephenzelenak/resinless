@@ -6,6 +6,7 @@
 #include "domain.h"
 #include "resin.h"
 
+#include "score.h"
 #include "szlib.h"
 #include "utils.h"
 
@@ -40,30 +41,6 @@ int main(int argc, char* argv[])
         return EXIT_FAILURE;
     }
 
-    // NOTE: Debug output for sets
-    for (const auto& set : *artifact_sets)
-    {
-        SZ_DBG("Set name: %s", set.name.c_str());
-        SZ_DBG("Set id: %s", set.id.c_str());
-        for (const auto& rarity : set.rarities)
-        {
-            std::string rarity_str = rarity_to_string(rarity);
-            SZ_DBG("Rarity: %s", rarity_str.c_str());
-        }
-        if (set.one_pc_bonus)
-            SZ_DBG("1pc bonus: %s", set.one_pc_bonus->c_str());
-        else
-            SZ_DBG("1pc bonus: (none)");
-        if (set.two_pc_bonus)
-            SZ_DBG("2pc bonus: %s", set.two_pc_bonus->c_str());
-        else
-            SZ_DBG("2pc bonus: (none)");
-        if (set.four_pc_bonus)
-            SZ_DBG("4pc bonus: %s", set.four_pc_bonus->c_str());
-        else
-            SZ_DBG("4pc bonus: (none)");
-    }
-
     std::expected<std::vector<Build>, std::string> builds = load_builds();
     if (!builds)
     {
@@ -96,7 +73,7 @@ int main(int argc, char* argv[])
     std::expected<std::vector<Character>, std::string> characters = load_characters();
     if (!characters)
     {
-        std::cerr << "Error: could not load characters" << '\n';
+        std::cerr << "Error: could not load characters: " << characters.error() << '\n';
         return EXIT_FAILURE;
     }
 
@@ -133,16 +110,45 @@ int main(int argc, char* argv[])
         return EXIT_FAILURE;
     }
 
+    std::cout << "Starting simulation for character " << character->name << '\n';
     print_character_stats(*character);
 
+    std::optional<Build> character_build = find_build_by_character_id(*builds, character_id);
+
+    if (!character_build)
+    {
+        std::cerr << "Error: could not find build for character: " << character_id << '\n';
+        return EXIT_FAILURE;
+    }
+
+    // main farming loop
     for (size_t i = 0; i < number_of_runs; ++i)
     {
         std::array<std::optional<Artifact>, 2> artifact_drops = run_domain(*domain_to_run, resin_pool);
-        for (const auto& drops : artifact_drops)
+
+        for (std::optional<Artifact>& drop : artifact_drops)
         {
-            if (drops.has_value())
+            if (!drop)
+                continue;
+
+            double equipped_artifact_score = 0.0;
+            ArtifactSlot drop_slot = drop.value().slot;
+            size_t slot_index = static_cast<size_t>(drop_slot);
+
+            if (character->artifact_slots[slot_index])
             {
-                equip_artifact(*character, *drops);
+                equipped_artifact_score =
+                    score_artifact(*character->artifact_slots[slot_index], character_build->stat_weights);
+            }
+
+            level_artifact_to_20(*drop);
+
+            double drop_score = score_artifact(*drop, character_build->stat_weights);
+            if (drop_score > equipped_artifact_score)
+            {
+                SZ_DBG("[Run %zu] Upgrade: %s (%.2f -> %.2f)", i, artifact_slot_to_string(drop_slot).c_str(),
+                       equipped_artifact_score, drop_score);
+                equip_artifact(*character, std::move(*drop));
             }
         }
     }

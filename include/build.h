@@ -3,6 +3,7 @@
 #include "genshin_types.h"
 
 #include <expected>
+#include <optional>
 #include <string>
 #include <vector>
 
@@ -16,6 +17,7 @@ struct Build
 };
 
 auto load_builds() -> std::expected<std::vector<Build>, std::string>;
+std::optional<Build> find_build_by_character_id(const std::vector<Build>& builds, const std::string& character_id);
 
 } // namespace genshin
 

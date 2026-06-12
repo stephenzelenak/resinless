@@ -33,5 +33,16 @@ auto load_builds() -> std::expected<std::vector<Build>, std::string>
     return builds;
 }
 
+std::optional<Build> find_build_by_character_id(const std::vector<Build>& builds, const std::string& character_id)
+{
+    for (const auto& build : builds)
+    {
+        if (build.character_id == character_id)
+            return build;
+    }
+
+    return std::nullopt;
+}
+
 } // namespace genshin
 
