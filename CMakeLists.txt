@@ -22,19 +22,11 @@ add_executable(resinless
     src/main.cpp
 )
 
-add_executable(resinless_tests
-    tests/score_test.cpp
-)
-
 target_link_libraries(resinless PRIVATE
     resinless_core
 )
 
-target_link_libraries(resinless_tests PRIVATE
-    resinless_core
-)
-
-set_target_properties(resinless resinless_core resinless_tests PROPERTIES
+set_target_properties(resinless resinless_core PROPERTIES
     CXX_STANDARD 23
     CXX_STANDARD_REQUIRED ON
     CXX_EXTENSIONS OFF
@@ -60,9 +52,21 @@ endif()
 
 target_compile_options(resinless_core PRIVATE ${RESINLESS_WARNINGS})
 target_compile_options(resinless PRIVATE ${RESINLESS_WARNINGS})
-target_compile_options(resinless_tests PRIVATE ${RESINLESS_WARNINGS})
 
-add_test(NAME score_tests COMMAND resinless_tests)
+function(add_test_executable target)
+    add_executable(${target} tests/${target}.cpp)
+    target_link_libraries(${target} PRIVATE resinless_core)
+    set_target_properties(${target} PROPERTIES
+        CXX_STANDARD 23
+        CXX_STANDARD_REQUIRED ON
+        CXX_EXTENSIONS OFF
+    )
+    target_compile_options(${target} PRIVATE ${RESINLESS_WARNINGS})
+    add_test(NAME ${target} COMMAND ${target})
+endfunction()
+
+add_test_executable(score_test)
+add_test_executable(substat_distribution_test)
 
 install(TARGETS resinless
     RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR}
