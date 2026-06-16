@@ -13,11 +13,14 @@ struct Build
 {
     std::string character_id;
     std::string name;
+    std::string weapon;
+    std::string farm_set;
     StatBlock stat_weights;
 };
 
 auto load_builds() -> std::expected<std::vector<Build>, std::string>;
-std::optional<Build> find_build_by_character_id(const std::vector<Build>& builds, const std::string& character_id);
+std::optional<Build> find_build(const std::vector<Build>& builds, const std::string& character_id,
+                                const std::string& name);
 
 } // namespace genshin
 

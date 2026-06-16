@@ -3,7 +3,9 @@
     "builds": [
         {
             "character_id": "keqing",
-            "name": "Aggravate",
+            "name": "aggravate",
+            "weapon": "primordial_jade_cutter",
+            "farm_set": "thundering_fury",
             "stat_weights": {
                 "crit_rate": 1.0,
                 "crit_dmg": 1.0,

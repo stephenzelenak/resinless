@@ -9,6 +9,7 @@
 #include "score.h"
 #include "szlib.h"
 #include "utils.h"
+#include "weapon.h"
 
 #include <cstdint>
 #include <cstdlib>
@@ -28,9 +29,9 @@ int main(int argc, char* argv[])
         return EXIT_SUCCESS;
     }
 
-    if (argc != 4)
+    if (argc < 4)
     {
-        std::cerr << "Usage: " << argv[0] << " [character_id] [artifact_set_id] [number of runs]" << '\n';
+        std::cerr << "Usage: " << argv[0] << " [character_id] [team_archetype] [number of runs]" << '\n';
         return EXIT_FAILURE;
     }
 
@@ -48,27 +49,16 @@ int main(int argc, char* argv[])
         return EXIT_FAILURE;
     }
 
-    // NOTE:
-    // DEBUG OUTPUT: BUILDS
-    for (const auto& build : *builds)
+    std::expected<std::vector<Weapon>, std::string> weapons = load_weapons();
+    if (!weapons)
     {
-        SZ_DBG("Character: %s", build.character_id.c_str());
-        SZ_DBG("Team: %s", build.name.c_str());
-        SZ_DBG("Stat weights: ");
-        for (size_t i = 1; i < build.stat_weights.stats.size(); ++i)
-        {
-            std::ostringstream output_stream;
-            output_stream << "  " << stat_type_to_string(static_cast<StatType>(i)) << " "
-                          << build.stat_weights.stats[i];
-            std::string output = output_stream.str();
-            SZ_DBG("%s", output.c_str());
-        }
+        std::cerr << "Error: could not load weapons: " << weapons.error() << '\n';
+        return EXIT_FAILURE;
     }
 
     // TEST:
     // Run a user-specified domain a user-specified number of times
     // Equip the artifacts on Keqing and print her artifacts at the end
-
     std::string character_id(argv[1]);
     std::expected<std::vector<Character>, std::string> characters = load_characters();
     if (!characters)
@@ -84,9 +74,46 @@ int main(int argc, char* argv[])
         return EXIT_FAILURE;
     }
 
-    std::string selected_artifact_set = argv[2];
+    std::string selected_build_name = argv[2];
+    std::optional<Build> character_build = find_build(builds.value(), character->id, selected_build_name);
+    if (!character_build)
+    {
+        std::cerr << "Error: could not find build for character: " << character_id << '\n';
+        return EXIT_FAILURE;
+    }
+
+    // Check for weapon override
+    std::string weapon_override = "";
+    for (int i = 1; i < argc; ++i)
+    {
+        if (i + 1 < argc)
+        {
+            if (strcmp(argv[i], "--weapon") == 0)
+                weapon_override = argv[(i + 1)];
+        }
+    }
+
+    if (!weapon_override.empty())
+    {
+        character_build->weapon = weapon_override;
+    }
+
+    std::optional<Weapon> weapon = find_weapon_by_id(weapons.value(), character_build->weapon);
+    if (!weapon)
+    {
+        std::cerr << "Error: could not find weapon: " << character_build->weapon << '\n';
+        return EXIT_FAILURE;
+    }
+
+    if (weapon->type != character->weapon_type)
+    {
+        std::cerr << "Error: weapon type mismatch: " << character->name << " cannot wield " << weapon->name << " ("
+                  << weapon_type_to_string(weapon->type) << ")" << '\n';
+        return EXIT_FAILURE;
+    }
+
     std::expected<uint16_t, std::string> selected_artifact_set_index =
-        find_set_index(*artifact_sets, selected_artifact_set);
+        find_set_index(*artifact_sets, character_build.value().farm_set);
     if (!selected_artifact_set_index)
     {
         std::cerr << selected_artifact_set_index.error() << '\n';
@@ -112,14 +139,6 @@ int main(int argc, char* argv[])
 
     std::cout << "Starting simulation for character " << character->name << '\n';
     print_character_stats(*character);
-
-    std::optional<Build> character_build = find_build_by_character_id(*builds, character_id);
-
-    if (!character_build)
-    {
-        std::cerr << "Error: could not find build for character: " << character_id << '\n';
-        return EXIT_FAILURE;
-    }
 
     // main farming loop
     for (size_t i = 0; i < number_of_runs; ++i)

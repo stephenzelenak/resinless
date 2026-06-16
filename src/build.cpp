@@ -22,7 +22,11 @@ auto load_builds() -> std::expected<std::vector<Build>, std::string>
     std::vector<Build> builds;
     for (const auto& build : builds_json.value()["builds"])
     {
-        Build new_build = {.character_id = build["character_id"], .name = build["name"], .stat_weights = {}};
+        Build new_build = {.character_id = build["character_id"],
+                           .name = build["name"],
+                           .weapon = build["weapon"],
+                           .farm_set = build["farm_set"],
+                           .stat_weights = {}};
         for (const auto& [key, value] : build["stat_weights"].items())
         {
             new_build.stat_weights[stat_type_from_string(key)] = value;
@@ -33,11 +37,12 @@ auto load_builds() -> std::expected<std::vector<Build>, std::string>
     return builds;
 }
 
-std::optional<Build> find_build_by_character_id(const std::vector<Build>& builds, const std::string& character_id)
+std::optional<Build> find_build(const std::vector<Build>& builds, const std::string& character_id,
+                                const std::string& name)
 {
     for (const auto& build : builds)
     {
-        if (build.character_id == character_id)
+        if (character_id == build.character_id && name == build.name)
             return build;
     }
 
