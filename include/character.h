@@ -2,6 +2,7 @@
 
 #include "artifact.h"
 #include "genshin_types.h"
+#include "weapon.h"
 
 #include <array>
 #include <expected>
@@ -24,6 +25,7 @@ struct Character
     Element element = Element::none;
     WeaponType weapon_type = WeaponType::none;
     Rarity rarity = Rarity::five_star;
+    std::optional<Weapon> weapon;
     StatBlock base_stats{};
     AscensionStat ascension_stat;
     std::array<std::optional<Artifact>, 5> artifact_slots;

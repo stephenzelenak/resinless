@@ -35,6 +35,7 @@ auto load_characters() -> std::expected<std::vector<Character>, std::string>
             .element = element_from_string(character["element"]),
             .weapon_type = weapon_type_from_string(character["weapon_type"]),
             .rarity = character["rarity"],
+            .weapon = {},
             .ascension_stat = {.stat = stat_type_from_string(character["ascension_stat"]["stat"]),
                                .value = character["ascension_stat"]["value"]},
             .artifact_slots = {}};
@@ -69,47 +70,47 @@ void equip_artifact(Character& c, Artifact a)
     c.artifact_slots[static_cast<uint8_t>(a.slot)] = std::move(a);
 }
 
+static void apply_stat(Character& computed, const Character& c, double atk_base, StatType stat, double value)
+{
+    if (stat == StatType::hp_percent)
+        computed.base_stats[StatType::hp] += c.base_stats[StatType::hp] * (value / 100.0);
+    else if (stat == StatType::atk_percent)
+        computed.base_stats[StatType::atk] += atk_base * (value / 100.0);
+    else if (stat == StatType::def_percent)
+        computed.base_stats[StatType::def] += c.base_stats[StatType::def] * (value / 100.0);
+    else
+        computed.base_stats[stat] += value; // EM, CRIT Rate/DMG, ER, elem DMG — all additive
+}
+
 Character calculate_total_stats(const Character& c)
 {
     Character computed = c;
+
+    double base_atk = c.base_stats[StatType::atk];
+    if (c.weapon)
+    {
+        base_atk += c.weapon->base_atk;
+        computed.base_stats[StatType::atk] += c.weapon->base_atk;
+        apply_stat(computed, c, base_atk, c.weapon->secondary_stat, c.weapon->secondary_stat_value);
+    }
+
     for (const auto& artifact : c.artifact_slots)
     {
         if (artifact.has_value())
         {
             // Main stat
-            if (artifact->main_stat == StatType::hp_percent)
-                computed.base_stats[StatType::hp] += c.base_stats[StatType::hp] * (artifact->main_stat_value / 100.0);
-            else if (artifact->main_stat == StatType::atk_percent)
-                computed.base_stats[StatType::atk] += c.base_stats[StatType::atk] * (artifact->main_stat_value / 100.0);
-            else if (artifact->main_stat == StatType::def_percent)
-                computed.base_stats[StatType::def] += c.base_stats[StatType::def] * (artifact->main_stat_value / 100.0);
-            else
-                computed.base_stats[artifact->main_stat] += artifact->main_stat_value;
+            apply_stat(computed, c, base_atk, artifact->main_stat, artifact->main_stat_value);
 
             // Substats
             for (uint8_t i = 0; i < artifact->substat_count; ++i)
             {
                 const auto& substat = artifact->substats[i];
-                if (substat.stat == StatType::hp_percent)
-                    computed.base_stats[StatType::hp] += c.base_stats[StatType::hp] * (substat.value / 100.0);
-                else if (substat.stat == StatType::atk_percent)
-                    computed.base_stats[StatType::atk] += c.base_stats[StatType::atk] * (substat.value / 100.0);
-                else if (substat.stat == StatType::def_percent)
-                    computed.base_stats[StatType::def] += c.base_stats[StatType::def] * (substat.value / 100.0);
-                else
-                    computed.base_stats[substat.stat] += substat.value;
+                apply_stat(computed, c, base_atk, substat.stat, substat.value);
             }
         }
     }
 
-    if (c.ascension_stat.stat == StatType::hp_percent)
-        computed.base_stats[StatType::hp] += c.base_stats[StatType::hp] * (c.ascension_stat.value / 100.0);
-    else if (c.ascension_stat.stat == StatType::atk_percent)
-        computed.base_stats[StatType::atk] += c.base_stats[StatType::atk] * (c.ascension_stat.value / 100.0);
-    else if (c.ascension_stat.stat == StatType::def_percent)
-        computed.base_stats[StatType::def] += c.base_stats[StatType::def] * (c.ascension_stat.value / 100.0);
-    else
-        computed.base_stats[c.ascension_stat.stat] += c.ascension_stat.value;
+    apply_stat(computed, c, base_atk, c.ascension_stat.stat, c.ascension_stat.value);
 
     return computed;
 }
@@ -135,6 +136,10 @@ void print_character_stats(const Character& c)
                       computed.base_stats[StatType::dendro_dmg] + computed.base_stats[StatType::physical_dmg];
 
     std::cout << "===" << computed.name << "===" << '\n';
+    if (c.weapon)
+    {
+        std::cout << "Weapon: " << c.weapon->name << '\n';
+    }
     std::cout << "Max HP: " << computed.base_stats[StatType::hp] << '\n';
     std::cout << "ATK: " << computed.base_stats[StatType::atk] << '\n';
     std::cout << "DEF: " << computed.base_stats[StatType::def] << '\n';

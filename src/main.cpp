@@ -112,6 +112,8 @@ int main(int argc, char* argv[])
         return EXIT_FAILURE;
     }
 
+    character->weapon = *weapon;
+
     std::expected<uint16_t, std::string> selected_artifact_set_index =
         find_set_index(*artifact_sets, character_build.value().farm_set);
     if (!selected_artifact_set_index)
