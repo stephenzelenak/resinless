@@ -16,6 +16,7 @@ add_library(resinless_core STATIC
     src/rng.cpp
     src/score.cpp
     src/utils.cpp
+    src/weapon.cpp
 )
 
 add_executable(resinless
@@ -62,7 +63,7 @@ function(add_test_executable target)
         CXX_EXTENSIONS OFF
     )
     target_compile_options(${target} PRIVATE ${RESINLESS_WARNINGS})
-    add_test(NAME ${target} COMMAND ${target})
+    add_test(NAME ${target} COMMAND ${target} WORKING_DIRECTORY ${CMAKE_SOURCE_DIR})
 endfunction()
 
 add_test_executable(score_test)

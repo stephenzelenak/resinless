@@ -1,0 +1,41 @@
+{
+    "schema_version": 1,
+    "weapons": [
+        {
+            "name": "Primordial Jade Cutter",
+            "id": "primordial_jade_cutter",
+            "type": "sword",
+            "rarity": 5,
+            "base_atk": 542,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 44.1
+        },
+        {
+            "name": "Mistsplitter Reforged",
+            "id": "mistsplitter_reforged",
+            "type": "sword",
+            "rarity": 5,
+            "base_atk": 674,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 44.1
+        },
+        {
+            "name": "Lion's Roar",
+            "id": "lions_roar",
+            "type": "sword",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 41.3
+        },
+        {
+            "name": "Rust",
+            "id": "rust",
+            "type": "bow",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 41.3
+        }
+    ]
+}
