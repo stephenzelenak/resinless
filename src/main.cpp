@@ -11,6 +11,8 @@
 #include "utils.h"
 #include "weapon.h"
 
+#include <array>
+#include <charconv>
 #include <cstdint>
 #include <cstdlib>
 #include <cstring>
@@ -31,7 +33,7 @@ int main(int argc, char* argv[])
 
     if (argc < 4)
     {
-        std::cerr << "Usage: " << argv[0] << " [character_id] [team_archetype] [number of runs]" << '\n';
+        std::cerr << "Usage: " << argv[0] << " [character_id] [build] [number of runs]" << '\n';
         return EXIT_FAILURE;
     }
 
@@ -78,12 +80,13 @@ int main(int argc, char* argv[])
     std::optional<Build> character_build = find_build(builds.value(), character->id, selected_build_name);
     if (!character_build)
     {
-        std::cerr << "Error: could not find build for character: " << character_id << '\n';
+        std::cerr << "Error: could not find build: \"" << selected_build_name << "\" for character: " << character_id
+                  << '\n';
         return EXIT_FAILURE;
     }
 
     // Check for weapon override
-    std::string weapon_override = "";
+    std::string weapon_override;
     for (int i = 1; i < argc; ++i)
     {
         if (i + 1 < argc)
@@ -122,7 +125,15 @@ int main(int argc, char* argv[])
         return EXIT_FAILURE;
     }
 
-    size_t number_of_runs = std::stoul(argv[3]);
+    size_t number_of_runs = 0;
+    const char* runs_arg = argv[3];
+    auto [ptr, ec] = std::from_chars(runs_arg, runs_arg + std::strlen(runs_arg), number_of_runs);
+    if (ec != std::errc{} || *ptr != '\0')
+    {
+        std::cerr << "Error: number of runs must be a positive integer, got: " << runs_arg << '\n';
+        return EXIT_FAILURE;
+    }
+
     ResinPool resin_pool;
 
     std::expected<std::vector<Domain>, std::string> domains = load_domains(*artifact_sets);
@@ -146,30 +157,30 @@ int main(int argc, char* argv[])
     for (size_t i = 0; i < number_of_runs; ++i)
     {
         std::array<std::optional<Artifact>, 2> artifact_drops = run_domain(*domain_to_run, resin_pool);
-
         for (std::optional<Artifact>& drop : artifact_drops)
         {
             if (!drop)
                 continue;
 
-            double equipped_artifact_score = 0.0;
-            ArtifactSlot drop_slot = drop.value().slot;
+            ArtifactSlot drop_slot = drop->slot;
             size_t slot_index = static_cast<size_t>(drop_slot);
-
-            if (character->artifact_slots[slot_index])
-            {
-                equipped_artifact_score =
-                    score_artifact(*character->artifact_slots[slot_index], character_build->stat_weights);
-            }
+            std::optional<Artifact> saved_artifact = character->artifact_slots[slot_index];
 
             level_artifact_to_20(*drop);
 
-            double drop_score = score_artifact(*drop, character_build->stat_weights);
-            if (drop_score > equipped_artifact_score)
+            double current_score = score_build(*character, character_build->stat_weights);
+            character->artifact_slots[slot_index] = *drop;
+            double new_score = score_build(*character, character_build->stat_weights);
+
+            if (new_score > current_score)
             {
-                SZ_DBG("[Run %zu] Upgrade: %s (%.2f -> %.2f)", i, artifact_slot_to_string(drop_slot).c_str(),
-                       equipped_artifact_score, drop_score);
                 equip_artifact(*character, std::move(*drop));
+                SZ_DBG("[Run %zu] Upgrade: %s (%.2f -> %.2f)", i, artifact_slot_to_string(drop_slot).c_str(),
+                       current_score, new_score);
+            }
+            else
+            {
+                character->artifact_slots[slot_index] = saved_artifact;
             }
         }
     }
