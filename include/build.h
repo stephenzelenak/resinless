@@ -13,6 +13,7 @@ struct Build
 {
     std::string character_id;
     std::string name;
+    std::vector<std::string> aliases;
     std::string weapon;
     std::string farm_set;
     StatBlock stat_weights;

@@ -5,6 +5,7 @@
 #include "json_loader.h"
 #include "utils.h"
 
+#include <algorithm>
 #include <filesystem>
 
 namespace genshin {
@@ -24,12 +25,23 @@ auto load_builds() -> std::expected<std::vector<Build>, std::string>
     {
         Build new_build = {.character_id = build["character_id"],
                            .name = build["name"],
+                           .aliases = {},
                            .weapon = build["weapon"],
                            .farm_set = build["farm_set"],
                            .stat_weights = {}};
         for (const auto& [key, value] : build["stat_weights"].items())
         {
             new_build.stat_weights[stat_type_from_string(key)] = value;
+        }
+        if (build.contains("aliases"))
+        {
+            for (const auto& alias : build["aliases"].items())
+            {
+                if (!alias.value().empty())
+                {
+                    new_build.aliases.push_back(alias.value());
+                }
+            }
         }
         builds.push_back(std::move(new_build));
     }
@@ -42,7 +54,10 @@ std::optional<Build> find_build(const std::vector<Build>& builds, const std::str
 {
     for (const auto& build : builds)
     {
-        if (character_id == build.character_id && name == build.name)
+        if (character_id != build.character_id)
+            continue;
+
+        if (name == build.name || std::ranges::find(build.aliases, name) != build.aliases.end())
             return build;
     }
 
