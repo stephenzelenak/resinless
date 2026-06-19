@@ -67,7 +67,7 @@ auto load_characters() -> std::expected<std::vector<Character>, std::string>
 
 void equip_artifact(Character& c, Artifact a)
 {
-    c.artifact_slots[static_cast<uint8_t>(a.slot)] = std::move(a);
+    c.artifact_slots[static_cast<uint8_t>(a.slot)] = a;
 }
 
 static void apply_stat(Character& computed, const Character& c, double atk_base, StatType stat, double value)

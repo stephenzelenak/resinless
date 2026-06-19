@@ -1,0 +1,25 @@
+# Disabled checks and why:
+#   modernize-use-trailing-return-type  - style preference
+#   readability-magic-numbers           - too noisy while prototyping
+#   readability-identifier-length       - allow short names like i, x
+#   modernize-avoid-c-arrays            - C arrays are fine here
+#   bugprone-easily-swappable-parameters - fires constantly, low payoff
+Checks: >
+    clang-diagnostic-*,
+    clang-analyzer-*,
+    bugprone-*,
+    modernize-*,
+    performance-*,
+    readability-*,
+    -modernize-use-trailing-return-type,
+    -readability-magic-numbers,
+    -readability-identifier-length,
+    -modernize-avoid-c-arrays,
+    -bugprone-easily-swappable-parameters
+
+WarningsAsErrors: ''
+# Lint our own headers (flat in include/), but not include/third_party/**.
+# Single-regex form so it parses on clang-tidy 18 (WSL) and 22 (Windows);
+# ExcludeHeaderFilterRegex requires clang-tidy 19+.
+HeaderFilterRegex: 'include/[^/]*\.h$'
+FormatStyle: file

@@ -168,11 +168,15 @@ static std::array<StatType, 10> build_substat_pool(const Artifact& a, size_t& ou
     for (const StatType& stat : all_substats)
     {
         if (stat == a.main_stat)
+        {
             continue;
-        auto match = std::find_if(a.substats.begin(), a.substats.begin() + a.substat_count,
-                                  [&stat](const Affix& affix) { return affix.stat == stat; });
+        }
+        const auto* match = std::find_if(a.substats.begin(), a.substats.begin() + a.substat_count,
+                                         [&stat](const Affix& affix) { return affix.stat == stat; });
         if (match != a.substats.begin() + a.substat_count)
+        {
             continue;
+        }
 
         pool[out_size++] = stat;
     }
@@ -292,7 +296,7 @@ double get_main_stat_value(Rarity r, StatType stat, uint8_t level)
     double lower = table[lower_index];
     double upper = table[lower_index + 1];
 
-    return lower + (upper - lower) * (remainder / 4.0);
+    return lower + ((upper - lower) * (remainder / 4.0));
 }
 
 static double calculate_crit_value(const Artifact& a)
@@ -348,7 +352,7 @@ Artifact generate_artifact(Rarity r)
     {
         StatType picked = pick_new_substat(new_artifact);
         auto [value, quality] = roll_substat_value(picked);
-        new_artifact.substats[i] = {value, {quality}, picked, 1};
+        new_artifact.substats[i] = {.value = value, .rolls = {quality}, .stat = picked, .roll_count = 1};
         new_artifact.substat_count++;
     }
 
@@ -403,7 +407,7 @@ void level_artifact_once(Artifact& a)
             StatType picked = pick_new_substat(a);
             auto [value, quality] = roll_substat_value(picked);
 
-            a.substats[a.substat_count] = Affix{value, {quality}, picked, 1};
+            a.substats[a.substat_count] = Affix{.value = value, .rolls = {quality}, .stat = picked, .roll_count = 1};
             ++a.substat_count;
         }
         else
@@ -512,7 +516,7 @@ SubstatRoll roll_substat_value(StatType stat)
     const std::array<double, 4> values = get_substat_values(stat);
     const int index = roll_int(0, 3);
 
-    return SubstatRoll{values[index], static_cast<RollQuality>(index)};
+    return SubstatRoll{.value = values[index], .quality = static_cast<RollQuality>(index)};
 }
 
 } // namespace genshin
