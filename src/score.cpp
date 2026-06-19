@@ -3,6 +3,8 @@
 #include "character.h"
 #include "genshin_types.h"
 
+#include <algorithm>
+
 namespace genshin {
 
 static constexpr double CRIT_RATE_CAP = 100.0;
@@ -31,6 +33,7 @@ double score_artifact(const Artifact& artifact, const StatBlock& weights)
 double score_build(const Character& character, const StatBlock& weights)
 {
     double score = 0.0;
+    double artifact_crit_rate = 0.0;
     Character totals = calculate_total_stats(character);
 
     for (const auto& artifact : character.artifact_slots)
@@ -38,15 +41,24 @@ double score_build(const Character& character, const StatBlock& weights)
         if (artifact.has_value())
         {
             score += score_artifact(*artifact, weights);
+
+            if (artifact->main_stat == StatType::crit_rate)
+                artifact_crit_rate += artifact->main_stat_value;
+            for (size_t i = 0; i < artifact->substat_count; ++i)
+            {
+                if (artifact->substats[i].stat == StatType::crit_rate)
+                    artifact_crit_rate += artifact->substats[i].value;
+            }
         }
     }
 
-    // Remove value of CRIT Rate over cap
-    double total_crit_rate = totals.base_stats[StatType::crit_rate];
-    double over_cap = total_crit_rate - CRIT_RATE_CAP;
-    if (over_cap > 0.0)
+    // Remove value of CRIT Rate over cap, but only the portion the artifacts
+    // contributed — CRIT from the character/weapon was never added to score.
+    double over_cap = totals.base_stats[StatType::crit_rate] - CRIT_RATE_CAP;
+    double wasted_crit_rate = std::min(over_cap, artifact_crit_rate);
+    if (wasted_crit_rate > 0.0)
     {
-        score -= weights[StatType::crit_rate] * (over_cap / get_substat_values(StatType::crit_rate)[3]);
+        score -= weights[StatType::crit_rate] * (wasted_crit_rate / get_substat_values(StatType::crit_rate)[3]);
     }
 
     return score;
