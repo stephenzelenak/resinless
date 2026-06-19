@@ -2,17 +2,4358 @@
     "schema_version": 1,
     "builds": [
         {
+            "character_id": "aether",
+            "name": "anemo_support",
+            "weapon": "favonius_sword",
+            "farm_set": "viridescent_venerer",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 1,
+                "energy_recharge": 0.8,
+                "crit_rate": 0.25,
+                "crit_dmg": 0,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0.25,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "aliases": [
+                "anemo"
+            ],
+            "tags": [
+                "support"
+            ]
+        },
+        {
+            "character_id": "aether",
+            "name": "dendro_support",
+            "weapon": "sapwood_blade",
+            "farm_set": "deepwood_memories",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0,
+                "atk_percent": 0.2,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.65,
+                "energy_recharge": 1,
+                "crit_rate": 0.25,
+                "crit_dmg": 0,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0.3,
+                "physical_dmg": 0
+            },
+            "aliases": [
+                "dendro"
+            ],
+            "tags": [
+                "support"
+            ]
+        },
+        {
+            "character_id": "aino",
+            "name": "lunar_reaction_support",
+            "weapon": "master_key",
+            "farm_set": "silken_moons_serenade",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0,
+                "atk_percent": 0.2,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 1,
+                "energy_recharge": 0.95,
+                "crit_rate": 0.25,
+                "crit_dmg": 0.2,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0.25,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "support",
+                "off_field"
+            ]
+        },
+        {
+            "character_id": "albedo",
+            "name": "off_field_geo",
+            "weapon": "cinnabar_spindle",
+            "farm_set": "golden_troupe",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0.15,
+                "def_percent": 0.9,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.1,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 1,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "off_field",
+                "sub_dps",
+                "support"
+            ]
+        },
+        {
+            "character_id": "alhaitham",
+            "name": "spread",
+            "weapon": "light_of_foliar_incision",
+            "farm_set": "gilded_dreams",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.1,
+                "atk_percent": 0.4,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.85,
+                "energy_recharge": 0.3,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 1,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field"
+            ]
+        },
+        {
+            "character_id": "aloy",
+            "name": "freeze_burst_dps",
+            "weapon": "polar_star",
+            "farm_set": "blizzard_strayer",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.75,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.35,
+                "crit_rate": 0.45,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 1,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "aliases": [
+                "freeze"
+            ],
+            "tags": [
+                "carry",
+                "on_field",
+                "burst_dps"
+            ]
+        },
+        {
+            "character_id": "amber",
+            "name": "charged_melt",
+            "weapon": "amos_bow",
+            "farm_set": "wanderers_troupe",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.7,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.55,
+                "energy_recharge": 0.05,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 1,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "carry",
+                "on_field",
+                "charged_attack"
+            ]
+        },
+        {
+            "character_id": "arataki_itto",
+            "name": "geo_hypercarry",
+            "weapon": "redhorn_stonethresher",
+            "farm_set": "husk_of_opulent_dreams",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0,
+                "atk_percent": 0.2,
+                "def": 0.15,
+                "def_percent": 0.9,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.4,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 1,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "aliases": [
+                "geo_carry"
+            ],
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field"
+            ]
+        },
+        {
+            "character_id": "arlecchino",
+            "name": "vaporize",
+            "weapon": "crimson_moon_s_semblance",
+            "farm_set": "fragment_of_harmonic_whimsy",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.75,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.35,
+                "energy_recharge": 0,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 1,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "aliases": [
+                "vape"
+            ],
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field"
+            ]
+        },
+        {
+            "character_id": "arlecchino",
+            "name": "melt",
+            "weapon": "crimson_moon_s_semblance",
+            "farm_set": "fragment_of_harmonic_whimsy",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.75,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.35,
+                "energy_recharge": 0,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 1,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "aliases": [
+                "citlali"
+            ],
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field"
+            ]
+        },
+        {
+            "character_id": "arlecchino",
+            "name": "overload",
+            "weapon": "crimson_moon_s_semblance",
+            "farm_set": "fragment_of_harmonic_whimsy",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.75,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.35,
+                "energy_recharge": 0,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 1,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "aliases": [
+                "chevreuse"
+            ],
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field"
+            ]
+        },
+        {
+            "character_id": "baizhu",
+            "name": "dendro_healer",
+            "weapon": "jadefall_s_splendor",
+            "farm_set": "deepwood_memories",
+            "stat_weights": {
+                "hp": 0.2,
+                "hp_percent": 1,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.2,
+                "energy_recharge": 0.95,
+                "crit_rate": 0.1,
+                "crit_dmg": 0,
+                "healing_bonus": 0.8,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "healer",
+                "support"
+            ]
+        },
+        {
+            "character_id": "barbara",
+            "name": "healer_driver",
+            "weapon": "everlasting_moonglow",
+            "farm_set": "ocean_hued_clam",
+            "stat_weights": {
+                "hp": 0.2,
+                "hp_percent": 0.9,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.25,
+                "energy_recharge": 0.45,
+                "crit_rate": 0,
+                "crit_dmg": 0,
+                "healing_bonus": 1,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0.45,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "healer",
+                "driver",
+                "on_field"
+            ]
+        },
+        {
+            "character_id": "barbara",
+            "name": "nilou_bloom_driver",
+            "weapon": "sacrificial_fragments",
+            "farm_set": "flower_of_paradise_lost",
+            "stat_weights": {
+                "hp": 0.15,
+                "hp_percent": 0.55,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 1,
+                "energy_recharge": 0.2,
+                "crit_rate": 0,
+                "crit_dmg": 0,
+                "healing_bonus": 0.55,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "aliases": [
+                "bountiful_bloom_driver"
+            ],
+            "tags": [
+                "driver",
+                "on_field",
+                "bloom"
+            ]
+        },
+        {
+            "character_id": "beidou",
+            "name": "electro_charged",
+            "weapon": "serpent_spine",
+            "farm_set": "emblem_of_severed_fate",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.7,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.15,
+                "energy_recharge": 0.8,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 1,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "aliases": [
+                "taser"
+            ],
+            "tags": [
+                "off_field",
+                "sub_dps",
+                "taser"
+            ]
+        },
+        {
+            "character_id": "bennett",
+            "name": "burst_support",
+            "weapon": "skyward_blade",
+            "farm_set": "noblesse_oblige",
+            "stat_weights": {
+                "hp": 0.15,
+                "hp_percent": 0.65,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 1,
+                "crit_rate": 0.2,
+                "crit_dmg": 0,
+                "healing_bonus": 0.75,
+                "pyro_dmg": 0.15,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "support",
+                "healer",
+                "buffer"
+            ]
+        },
+        {
+            "character_id": "candace",
+            "name": "normal_attack_support",
+            "weapon": "favonius_lance",
+            "farm_set": "noblesse_oblige",
+            "stat_weights": {
+                "hp": 0.2,
+                "hp_percent": 0.9,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 1,
+                "crit_rate": 0.35,
+                "crit_dmg": 0,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0.25,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "support",
+                "buffer"
+            ]
+        },
+        {
+            "character_id": "charlotte",
+            "name": "team_healer",
+            "weapon": "oathsworn_eye",
+            "farm_set": "song_of_days_past",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.85,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 1,
+                "crit_rate": 0.2,
+                "crit_dmg": 0,
+                "healing_bonus": 1,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "healer",
+                "support"
+            ]
+        },
+        {
+            "character_id": "chasca",
+            "name": "rainbow_hypercarry",
+            "weapon": "astral_vulture_s_crimson_plumage",
+            "farm_set": "obsidian_codex",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 1,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.2,
+                "energy_recharge": 0.1,
+                "crit_rate": 0.55,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "aliases": [
+                "rainbow_carry"
+            ],
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field"
+            ]
+        },
+        {
+            "character_id": "chevreuse",
+            "name": "overload_support",
+            "weapon": "rightful_reward",
+            "farm_set": "song_of_days_past",
+            "stat_weights": {
+                "hp": 0.2,
+                "hp_percent": 1,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.75,
+                "crit_rate": 0.2,
+                "crit_dmg": 0,
+                "healing_bonus": 0.75,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "support",
+                "healer",
+                "buffer"
+            ]
+        },
+        {
+            "character_id": "chiori",
+            "name": "off_field_geo",
+            "weapon": "uraku_misugiri",
+            "farm_set": "golden_troupe",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0,
+                "atk_percent": 0.3,
+                "def": 0.15,
+                "def_percent": 0.85,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.1,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 1,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "off_field",
+                "sub_dps"
+            ]
+        },
+        {
+            "character_id": "chongyun",
+            "name": "reverse_melt_burst",
+            "weapon": "wolfs_gravestone",
+            "farm_set": "noblesse_oblige",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.7,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.45,
+                "energy_recharge": 0.4,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 1,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "aliases": [
+                "melt_burst"
+            ],
+            "tags": [
+                "off_field",
+                "sub_dps",
+                "burst_dps"
+            ]
+        },
+        {
+            "character_id": "citlali",
+            "name": "melt_freeze_support",
+            "weapon": "starcaller_s_watch",
+            "farm_set": "scroll_of_the_hero_of_cinder_city",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 1,
+                "energy_recharge": 0.85,
+                "crit_rate": 0.2,
+                "crit_dmg": 0,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0.2,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "support",
+                "shield",
+                "buffer"
+            ]
+        },
+        {
+            "character_id": "clorinde",
+            "name": "aggravate",
+            "weapon": "absolution",
+            "farm_set": "fragment_of_harmonic_whimsy",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.7,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.45,
+                "energy_recharge": 0.1,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 1,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field"
+            ]
+        },
+        {
+            "character_id": "collei",
+            "name": "dendro_enabler",
+            "weapon": "elegy_for_the_end",
+            "farm_set": "deepwood_memories",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0,
+                "atk_percent": 0.25,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.55,
+                "energy_recharge": 0.9,
+                "crit_rate": 0.45,
+                "crit_dmg": 0.4,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0.45,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "support",
+                "off_field",
+                "enabler"
+            ]
+        },
+        {
+            "character_id": "columbina",
+            "name": "lunar_reaction_support",
+            "weapon": "nocturnes_curtain_call",
+            "farm_set": "silken_moons_serenade",
+            "stat_weights": {
+                "hp": 0.15,
+                "hp_percent": 0.8,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.45,
+                "energy_recharge": 0.75,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0.35,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "support",
+                "off_field"
+            ]
+        },
+        {
+            "character_id": "cyno",
+            "name": "quickbloom",
+            "weapon": "staff_of_the_scarlet_sands",
+            "farm_set": "gilded_dreams",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.1,
+                "atk_percent": 0.35,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.8,
+                "energy_recharge": 0.55,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 1,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field"
+            ]
+        },
+        {
+            "character_id": "dahlia",
+            "name": "shield_support",
+            "weapon": "favonius_sword",
+            "farm_set": "noblesse_oblige",
+            "stat_weights": {
+                "hp": 0.2,
+                "hp_percent": 0.9,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 1,
+                "crit_rate": 0.4,
+                "crit_dmg": 0,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0.15,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "shield",
+                "support"
+            ]
+        },
+        {
+            "character_id": "dehya",
+            "name": "burgeon",
+            "weapon": "mailed_flower",
+            "farm_set": "flower_of_paradise_lost",
+            "stat_weights": {
+                "hp": 0.1,
+                "hp_percent": 0.3,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 1,
+                "energy_recharge": 0.25,
+                "crit_rate": 0,
+                "crit_dmg": 0,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "trigger",
+                "off_field"
+            ]
+        },
+        {
+            "character_id": "dehya",
+            "name": "off_field_burning",
+            "weapon": "beacon_of_the_reed_sea",
+            "farm_set": "vourukashas_glow",
+            "stat_weights": {
+                "hp": 0.1,
+                "hp_percent": 0.6,
+                "atk": 0.1,
+                "atk_percent": 0.55,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.75,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 1,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "off_field",
+                "sub_dps"
+            ]
+        },
+        {
+            "character_id": "diluc",
+            "name": "plunge_vaporize",
+            "weapon": "wolfs_gravestone",
+            "farm_set": "crimson_witch_of_flames",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.7,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.5,
+                "energy_recharge": 0.1,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 1,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "aliases": [
+                "plunge_vape"
+            ],
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field",
+                "plunge"
+            ]
+        },
+        {
+            "character_id": "diona",
+            "name": "shield_healer",
+            "weapon": "sacrificial_bow",
+            "farm_set": "noblesse_oblige",
+            "stat_weights": {
+                "hp": 0.2,
+                "hp_percent": 1,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.85,
+                "crit_rate": 0.15,
+                "crit_dmg": 0,
+                "healing_bonus": 0.75,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "shield",
+                "healer",
+                "support"
+            ]
+        },
+        {
+            "character_id": "dori",
+            "name": "burst_healer",
+            "weapon": "favonius_greatsword",
+            "farm_set": "ocean_hued_clam",
+            "stat_weights": {
+                "hp": 0.15,
+                "hp_percent": 0.8,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 1,
+                "crit_rate": 0.35,
+                "crit_dmg": 0,
+                "healing_bonus": 1,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "healer",
+                "support"
+            ]
+        },
+        {
+            "character_id": "durin",
+            "name": "off_field_hexerei",
+            "weapon": "athame_artis",
+            "farm_set": "a_day_carved_from_rising_winds",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.8,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.2,
+                "energy_recharge": 0.6,
+                "crit_rate": 0.75,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 1,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "off_field",
+                "sub_dps"
+            ]
+        },
+        {
+            "character_id": "emilie",
+            "name": "burning_off_field",
+            "weapon": "lumidouce_elegy",
+            "farm_set": "unfinished_reverie",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.75,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.25,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 1,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "off_field",
+                "sub_dps"
+            ]
+        },
+        {
+            "character_id": "escoffier",
+            "name": "freeze_off_field",
+            "weapon": "symphonist_of_scents",
+            "farm_set": "golden_troupe",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.75,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.75,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0.35,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 1,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "off_field",
+                "sub_dps",
+                "support",
+                "healer"
+            ]
+        },
+        {
+            "character_id": "eula",
+            "name": "physical_hypercarry",
+            "weapon": "song_of_broken_pines",
+            "farm_set": "pale_flame",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.75,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.55,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 1
+            },
+            "aliases": [
+                "physical_carry"
+            ],
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field",
+                "physical"
+            ]
+        },
+        {
+            "character_id": "faruzan",
+            "name": "anemo_support",
+            "weapon": "elegy_for_the_end",
+            "farm_set": "emblem_of_severed_fate",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0,
+                "atk_percent": 0.25,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 1,
+                "crit_rate": 0.4,
+                "crit_dmg": 0,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0.3,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "support",
+                "buffer"
+            ]
+        },
+        {
+            "character_id": "fischl",
+            "name": "aggravate_off_field",
+            "weapon": "aqua_simulacra",
+            "farm_set": "golden_troupe",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.65,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.45,
+                "energy_recharge": 0.1,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 1,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "off_field",
+                "sub_dps"
+            ]
+        },
+        {
+            "character_id": "flins",
+            "name": "lunar_charged_carry",
+            "weapon": "bloodsoaked_ruins",
+            "farm_set": "night_of_the_skys_unveiling",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.7,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.55,
+                "energy_recharge": 0.35,
+                "crit_rate": 0.65,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0.9,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field"
+            ]
+        },
+        {
+            "character_id": "freminet",
+            "name": "physical_shatter",
+            "weapon": "song_of_broken_pines",
+            "farm_set": "pale_flame",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.7,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.4,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 1
+            },
+            "tags": [
+                "carry",
+                "on_field",
+                "physical"
+            ]
+        },
+        {
+            "character_id": "furina",
+            "name": "off_field_support",
+            "weapon": "splendor_of_tranquil_waters",
+            "farm_set": "golden_troupe",
+            "stat_weights": {
+                "hp": 0.15,
+                "hp_percent": 0.85,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.7,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 1,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "off_field",
+                "sub_dps",
+                "support",
+                "buffer"
+            ]
+        },
+        {
+            "character_id": "gaming",
+            "name": "plunge_vaporize",
+            "weapon": "serpent_spine",
+            "farm_set": "marechaussee_hunter",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.7,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.5,
+                "energy_recharge": 0.2,
+                "crit_rate": 0.55,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 1,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field",
+                "plunge"
+            ]
+        },
+        {
+            "character_id": "ganyu",
+            "name": "freeze",
+            "weapon": "amos_bow",
+            "farm_set": "blizzard_strayer",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.75,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.2,
+                "crit_rate": 0.4,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 1,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field",
+                "charged_attack"
+            ]
+        },
+        {
+            "character_id": "ganyu",
+            "name": "melt",
+            "weapon": "hunters_path",
+            "farm_set": "wanderers_troupe",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.65,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.7,
+                "energy_recharge": 0,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 1,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field",
+                "charged_attack"
+            ]
+        },
+        {
+            "character_id": "gorou",
+            "name": "geo_def_support",
+            "weapon": "favonius_warbow",
+            "farm_set": "the_exile",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0.15,
+                "def_percent": 0.75,
+                "elemental_mastery": 0,
+                "energy_recharge": 1,
+                "crit_rate": 0.45,
+                "crit_dmg": 0,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0.15,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "support",
+                "buffer"
+            ]
+        },
+        {
+            "character_id": "hu_tao",
+            "name": "vaporize",
+            "weapon": "staff_of_homa",
+            "farm_set": "crimson_witch_of_flames",
+            "stat_weights": {
+                "hp": 0.15,
+                "hp_percent": 0.75,
+                "atk": 0,
+                "atk_percent": 0.15,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.6,
+                "energy_recharge": 0,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 1,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field"
+            ]
+        },
+        {
+            "character_id": "hu_tao",
+            "name": "furina",
+            "weapon": "staff_of_homa",
+            "farm_set": "marechaussee_hunter",
+            "stat_weights": {
+                "hp": 0.15,
+                "hp_percent": 0.75,
+                "atk": 0,
+                "atk_percent": 0.15,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.6,
+                "energy_recharge": 0,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 1,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field"
+            ]
+        },
+        {
+            "character_id": "iansan",
+            "name": "attack_buffer",
+            "weapon": "favonius_lance",
+            "farm_set": "scroll_of_the_hero_of_cinder_city",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.85,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 1,
+                "crit_rate": 0.35,
+                "crit_dmg": 0,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0.15,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "support",
+                "buffer"
+            ]
+        },
+        {
+            "character_id": "ifa",
+            "name": "electro_charged_driver",
+            "weapon": "vivid_notions",
+            "farm_set": "viridescent_venerer",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0,
+                "atk_percent": 0.45,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.85,
+                "energy_recharge": 0.5,
+                "crit_rate": 0.8,
+                "crit_dmg": 0.8,
+                "healing_bonus": 0.3,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0.65,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "aliases": [
+                "taser_driver"
+            ],
+            "tags": [
+                "driver",
+                "on_field",
+                "healer",
+                "taser"
+            ]
+        },
+        {
+            "character_id": "illuga",
+            "name": "lunar_crystallize_support",
+            "weapon": "favonius_lance",
+            "farm_set": "silken_moons_serenade",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0.15,
+                "def_percent": 0.75,
+                "elemental_mastery": 0.65,
+                "energy_recharge": 1,
+                "crit_rate": 0.35,
+                "crit_dmg": 0,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0.15,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "support",
+                "buffer"
+            ]
+        },
+        {
+            "character_id": "ineffa",
+            "name": "lunar_charged_off_field",
+            "weapon": "fractured_halo",
+            "farm_set": "aubade_of_morningstar_and_moon",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.7,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.55,
+                "energy_recharge": 0.35,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0.85,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "off_field",
+                "sub_dps"
+            ]
+        },
+        {
+            "character_id": "jahoda",
+            "name": "anemo_healer_support",
+            "weapon": "favonius_warbow",
+            "farm_set": "viridescent_venerer",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.7,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.65,
+                "energy_recharge": 1,
+                "crit_rate": 0.35,
+                "crit_dmg": 0,
+                "healing_bonus": 0.65,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0.2,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "healer",
+                "support"
+            ]
+        },
+        {
+            "character_id": "jean",
+            "name": "viridescent_healer",
+            "weapon": "favonius_sword",
+            "farm_set": "viridescent_venerer",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.8,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.85,
+                "crit_rate": 0.35,
+                "crit_dmg": 0,
+                "healing_bonus": 0.85,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0.3,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "aliases": [
+                "vv_healer"
+            ],
+            "tags": [
+                "healer",
+                "support"
+            ]
+        },
+        {
+            "character_id": "kachina",
+            "name": "geo_scroll_support",
+            "weapon": "favonius_lance",
+            "farm_set": "scroll_of_the_hero_of_cinder_city",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0.15,
+                "def_percent": 0.8,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.8,
+                "crit_rate": 0.35,
+                "crit_dmg": 0,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0.25,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "support",
+                "buffer",
+                "off_field"
+            ]
+        },
+        {
+            "character_id": "kaedehara_kazuha",
+            "name": "swirl_support",
+            "weapon": "freedom_sworn",
+            "farm_set": "viridescent_venerer",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 1,
+                "energy_recharge": 0.85,
+                "crit_rate": 0.1,
+                "crit_dmg": 0,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0.1,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "support",
+                "buffer"
+            ]
+        },
+        {
+            "character_id": "kaeya",
+            "name": "freeze_off_field",
+            "weapon": "mistsplitter_reforged",
+            "farm_set": "blizzard_strayer",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.7,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.45,
+                "crit_rate": 0.4,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 1,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "off_field",
+                "sub_dps"
+            ]
+        },
+        {
+            "character_id": "kamisato_ayaka",
+            "name": "freeze",
+            "weapon": "mistsplitter_reforged",
+            "farm_set": "blizzard_strayer",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.75,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.45,
+                "crit_rate": 0.4,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 1,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field"
+            ]
+        },
+        {
+            "character_id": "kamisato_ayato",
+            "name": "electro_charged_driver",
+            "weapon": "haran_geppaku_futsu",
+            "farm_set": "echoes_of_an_offering",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.7,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.15,
+                "energy_recharge": 0.3,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 1,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "aliases": [
+                "taser_driver"
+            ],
+            "tags": [
+                "driver",
+                "carry",
+                "on_field",
+                "taser"
+            ]
+        },
+        {
+            "character_id": "kaveh",
+            "name": "bloom_driver",
+            "weapon": "mailed_flower",
+            "farm_set": "flower_of_paradise_lost",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0,
+                "atk_percent": 0.15,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 1,
+                "energy_recharge": 0.85,
+                "crit_rate": 0,
+                "crit_dmg": 0,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0.25,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "driver",
+                "on_field",
+                "bloom"
+            ]
+        },
+        {
             "character_id": "keqing",
             "name": "aggravate",
             "weapon": "primordial_jade_cutter",
             "farm_set": "thundering_fury",
             "stat_weights": {
-                "crit_rate": 1.0,
-                "crit_dmg": 1.0,
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
                 "atk_percent": 0.8,
-                "electro_dmg": 1.0,
-                "elemental_mastery": 0.5
-            }
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.65,
+                "energy_recharge": 0.1,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 1,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field"
+            ]
+        },
+        {
+            "character_id": "keqing",
+            "name": "quickbloom",
+            "weapon": "freedom_sworn",
+            "farm_set": "thundering_fury",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.1,
+                "atk_percent": 0.45,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.9,
+                "energy_recharge": 0.1,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0.8,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "carry",
+                "on_field",
+                "quickswap"
+            ]
+        },
+        {
+            "character_id": "kinich",
+            "name": "burning_carry",
+            "weapon": "fang_of_the_mountain_king",
+            "farm_set": "obsidian_codex",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.8,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.25,
+                "crit_rate": 0.55,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 1,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field"
+            ]
+        },
+        {
+            "character_id": "kirara",
+            "name": "dendro_shield_support",
+            "weapon": "key_of_khaj_nisut",
+            "farm_set": "deepwood_memories",
+            "stat_weights": {
+                "hp": 0.2,
+                "hp_percent": 1,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.2,
+                "energy_recharge": 0.45,
+                "crit_rate": 0.2,
+                "crit_dmg": 0,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0.1,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "shield",
+                "support"
+            ]
+        },
+        {
+            "character_id": "klee",
+            "name": "mono_pyro",
+            "weapon": "lost_prayer_to_the_sacred_winds",
+            "farm_set": "crimson_witch_of_flames",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.75,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.15,
+                "energy_recharge": 0.1,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 1,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field"
+            ]
+        },
+        {
+            "character_id": "kujou_sara",
+            "name": "electro_burst_support",
+            "weapon": "skyward_harp",
+            "farm_set": "emblem_of_severed_fate",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.7,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.9,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0.85,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "support",
+                "buffer"
+            ]
+        },
+        {
+            "character_id": "kuki_shinobu",
+            "name": "aggravate_healer",
+            "weapon": "key_of_khaj_nisut",
+            "farm_set": "tenacity_of_the_millelith",
+            "stat_weights": {
+                "hp": 0.15,
+                "hp_percent": 0.8,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.6,
+                "energy_recharge": 0.2,
+                "crit_rate": 0.35,
+                "crit_dmg": 0.3,
+                "healing_bonus": 0.65,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0.3,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "healer",
+                "support"
+            ]
+        },
+        {
+            "character_id": "kuki_shinobu",
+            "name": "hyperbloom",
+            "weapon": "freedom_sworn",
+            "farm_set": "flower_of_paradise_lost",
+            "stat_weights": {
+                "hp": 0.1,
+                "hp_percent": 0.3,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 1,
+                "energy_recharge": 0.1,
+                "crit_rate": 0,
+                "crit_dmg": 0,
+                "healing_bonus": 0.2,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "trigger",
+                "healer",
+                "off_field"
+            ]
+        },
+        {
+            "character_id": "lan_yan",
+            "name": "anemo_shield_support",
+            "weapon": "favonius_codex",
+            "farm_set": "viridescent_venerer",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.85,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.45,
+                "energy_recharge": 0.65,
+                "crit_rate": 0.3,
+                "crit_dmg": 0,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0.2,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "shield",
+                "support"
+            ]
+        },
+        {
+            "character_id": "lauma",
+            "name": "lunar_bloom_support",
+            "weapon": "nightweavers_looking_glass",
+            "farm_set": "deepwood_memories",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 1,
+                "energy_recharge": 0.85,
+                "crit_rate": 0.5,
+                "crit_dmg": 0.45,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0.35,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "support",
+                "off_field"
+            ]
+        },
+        {
+            "character_id": "layla",
+            "name": "cryo_shield_support",
+            "weapon": "key_of_khaj_nisut",
+            "farm_set": "tenacity_of_the_millelith",
+            "stat_weights": {
+                "hp": 0.2,
+                "hp_percent": 1,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.55,
+                "crit_rate": 0.3,
+                "crit_dmg": 0.25,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0.2,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "shield",
+                "support"
+            ]
+        },
+        {
+            "character_id": "linnea",
+            "name": "lunar_crystallize_support",
+            "weapon": "golden_frostbound_oath",
+            "farm_set": "aubade_of_morningstar_and_moon",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0.2,
+                "def_percent": 1,
+                "elemental_mastery": 0.55,
+                "energy_recharge": 0.5,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0.35,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0.35,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "support",
+                "off_field"
+            ]
+        },
+        {
+            "character_id": "lisa",
+            "name": "aggravate",
+            "weapon": "kaguras_verity",
+            "farm_set": "gilded_dreams",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.6,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.55,
+                "energy_recharge": 0.55,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 1,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "off_field",
+                "sub_dps",
+                "support"
+            ]
+        },
+        {
+            "character_id": "lohen",
+            "name": "hexerei_cryo_carry",
+            "weapon": "disaster_and_remorse",
+            "farm_set": "a_day_carved_from_rising_winds",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.8,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.35,
+                "energy_recharge": 0.1,
+                "crit_rate": 0.75,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 1,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field"
+            ]
+        },
+        {
+            "character_id": "lumine",
+            "name": "anemo_support",
+            "weapon": "favonius_sword",
+            "farm_set": "viridescent_venerer",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 1,
+                "energy_recharge": 0.8,
+                "crit_rate": 0.25,
+                "crit_dmg": 0,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0.25,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "aliases": [
+                "anemo"
+            ],
+            "tags": [
+                "support"
+            ]
+        },
+        {
+            "character_id": "lumine",
+            "name": "dendro_support",
+            "weapon": "sapwood_blade",
+            "farm_set": "deepwood_memories",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0,
+                "atk_percent": 0.2,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.65,
+                "energy_recharge": 1,
+                "crit_rate": 0.25,
+                "crit_dmg": 0,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0.3,
+                "physical_dmg": 0
+            },
+            "aliases": [
+                "dendro"
+            ],
+            "tags": [
+                "support"
+            ]
+        },
+        {
+            "character_id": "lynette",
+            "name": "anemo_support",
+            "weapon": "favonius_sword",
+            "farm_set": "viridescent_venerer",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0,
+                "atk_percent": 0.4,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.75,
+                "energy_recharge": 0.9,
+                "crit_rate": 0.4,
+                "crit_dmg": 0.3,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0.35,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "support",
+                "off_field"
+            ]
+        },
+        {
+            "character_id": "lyney",
+            "name": "mono_pyro",
+            "weapon": "the_first_great_magic",
+            "farm_set": "marechaussee_hunter",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.8,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.1,
+                "crit_rate": 0.55,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 1,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field",
+                "charged_attack"
+            ]
+        },
+        {
+            "character_id": "manekin",
+            "name": "elemental_driver",
+            "weapon": "iron_sting",
+            "farm_set": "gladiators_finale",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.65,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.65,
+                "energy_recharge": 0.3,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "driver",
+                "on_field"
+            ]
+        },
+        {
+            "character_id": "manekina",
+            "name": "elemental_driver",
+            "weapon": "iron_sting",
+            "farm_set": "gladiators_finale",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.65,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.65,
+                "energy_recharge": 0.3,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "driver",
+                "on_field"
+            ]
+        },
+        {
+            "character_id": "mavuika",
+            "name": "vaporize_carry",
+            "weapon": "a_thousand_blazing_suns",
+            "farm_set": "obsidian_codex",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.75,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.4,
+                "energy_recharge": 0,
+                "crit_rate": 0.55,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 1,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "aliases": [
+                "vape",
+                "vape_carry"
+            ],
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field"
+            ]
+        },
+        {
+            "character_id": "mavuika",
+            "name": "overload",
+            "weapon": "a_thousand_blazing_suns",
+            "farm_set": "obsidian_codex",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.75,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.0,
+                "energy_recharge": 0,
+                "crit_rate": 0.55,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 1,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "aliases": [
+                "chevreuse",
+                "mono_pyro"
+            ],
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field"
+            ]
+        },
+        {
+            "character_id": "mika",
+            "name": "physical_support_healer",
+            "weapon": "favonius_lance",
+            "farm_set": "song_of_days_past",
+            "stat_weights": {
+                "hp": 0.15,
+                "hp_percent": 0.75,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 1,
+                "crit_rate": 0.35,
+                "crit_dmg": 0,
+                "healing_bonus": 1,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "healer",
+                "support",
+                "buffer"
+            ]
+        },
+        {
+            "character_id": "mona",
+            "name": "omen_support",
+            "weapon": "thrilling_tales_of_dragon_slayers",
+            "farm_set": "noblesse_oblige",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0,
+                "atk_percent": 0.25,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.15,
+                "energy_recharge": 1,
+                "crit_rate": 0.3,
+                "crit_dmg": 0.25,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0.35,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "support",
+                "buffer"
+            ]
+        },
+        {
+            "character_id": "mona",
+            "name": "vaporize_nuke",
+            "weapon": "the_widsith",
+            "farm_set": "emblem_of_severed_fate",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.65,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.55,
+                "energy_recharge": 0.6,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 1,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "burst_dps",
+                "nuke"
+            ]
+        },
+        {
+            "character_id": "mualani",
+            "name": "vaporize_carry",
+            "weapon": "surfs_up",
+            "farm_set": "obsidian_codex",
+            "stat_weights": {
+                "hp": 0.15,
+                "hp_percent": 0.8,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.65,
+                "energy_recharge": 0,
+                "crit_rate": 0.55,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 1,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "aliases": [
+                "vape",
+                "vape_carry"
+            ],
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field"
+            ]
+        },
+        {
+            "character_id": "nahida",
+            "name": "dendro_reaction_support",
+            "weapon": "a_thousand_floating_dreams",
+            "farm_set": "deepwood_memories",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0,
+                "atk_percent": 0.15,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 1,
+                "energy_recharge": 0.2,
+                "crit_rate": 0.7,
+                "crit_dmg": 0.65,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0.75,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "support",
+                "off_field",
+                "enabler"
+            ]
+        },
+        {
+            "character_id": "navia",
+            "name": "crystallize_carry",
+            "weapon": "verdict",
+            "farm_set": "nighttime_whispers_in_the_echoing_woods",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.8,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.35,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 1,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field"
+            ]
+        },
+        {
+            "character_id": "nefer",
+            "name": "lunar_bloom_carry",
+            "weapon": "reliquary_of_truth",
+            "farm_set": "night_of_the_skys_unveiling",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0,
+                "atk_percent": 0.1,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 1,
+                "energy_recharge": 0.1,
+                "crit_rate": 0.65,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0.35,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field"
+            ]
+        },
+        {
+            "character_id": "neuvillette",
+            "name": "charged_attack_carry",
+            "weapon": "tome_of_the_eternal_flow",
+            "farm_set": "marechaussee_hunter",
+            "stat_weights": {
+                "hp": 0.15,
+                "hp_percent": 0.85,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.2,
+                "crit_rate": 0.55,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 1,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field",
+                "charged_attack"
+            ]
+        },
+        {
+            "character_id": "nicole",
+            "name": "hexerei_shield_buffer",
+            "weapon": "angelos_heptades",
+            "farm_set": "celestial_gift",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.2,
+                "atk_percent": 1,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.95,
+                "crit_rate": 0.25,
+                "crit_dmg": 0,
+                "healing_bonus": 0,
+                "pyro_dmg": 0.2,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "shield",
+                "support",
+                "buffer"
+            ]
+        },
+        {
+            "character_id": "nilou",
+            "name": "bountiful_bloom",
+            "weapon": "key_of_khaj_nisut",
+            "farm_set": "vourukashas_glow",
+            "stat_weights": {
+                "hp": 0.2,
+                "hp_percent": 1,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.45,
+                "energy_recharge": 0.1,
+                "crit_rate": 0,
+                "crit_dmg": 0,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "aliases": [
+                "nilou_bloom"
+            ],
+            "tags": [
+                "support",
+                "enabler",
+                "bloom"
+            ]
+        },
+        {
+            "character_id": "ningguang",
+            "name": "geo_carry",
+            "weapon": "lost_prayer_to_the_sacred_winds",
+            "farm_set": "nighttime_whispers_in_the_echoing_woods",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.75,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.25,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 1,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "carry",
+                "on_field"
+            ]
+        },
+        {
+            "character_id": "noelle",
+            "name": "geo_carry_healer",
+            "weapon": "redhorn_stonethresher",
+            "farm_set": "husk_of_opulent_dreams",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0.15,
+                "def_percent": 0.9,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.55,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0.15,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 1,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "carry",
+                "on_field",
+                "healer"
+            ]
+        },
+        {
+            "character_id": "ororon",
+            "name": "electro_charged_support",
+            "weapon": "elegy_for_the_end",
+            "farm_set": "scroll_of_the_hero_of_cinder_city",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.55,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.25,
+                "energy_recharge": 0.7,
+                "crit_rate": 0.8,
+                "crit_dmg": 0.8,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0.75,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "aliases": [
+                "taser_support"
+            ],
+            "tags": [
+                "support",
+                "off_field",
+                "taser"
+            ]
+        },
+        {
+            "character_id": "prune",
+            "name": "hexerei_sub_dps",
+            "weapon": "nocturnes_curtain_call",
+            "farm_set": "a_day_carved_from_rising_winds",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.8,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.25,
+                "energy_recharge": 0.5,
+                "crit_rate": 0.75,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 1,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "off_field",
+                "sub_dps"
+            ]
+        },
+        {
+            "character_id": "qiqi",
+            "name": "clam_healer",
+            "weapon": "sacrificial_sword",
+            "farm_set": "ocean_hued_clam",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.2,
+                "atk_percent": 1,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.75,
+                "crit_rate": 0,
+                "crit_dmg": 0,
+                "healing_bonus": 1,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0.2
+            },
+            "tags": [
+                "healer",
+                "support"
+            ]
+        },
+        {
+            "character_id": "raiden_shogun",
+            "name": "burst_hypercarry",
+            "weapon": "engulfing_lightning",
+            "farm_set": "emblem_of_severed_fate",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.65,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 1,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0.9,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "aliases": [
+                "raiden_hypercarry"
+            ],
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field",
+                "burst_dps"
+            ]
+        },
+        {
+            "character_id": "raiden_shogun",
+            "name": "hyperbloom",
+            "weapon": "dragons_bane",
+            "farm_set": "flower_of_paradise_lost",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 1,
+                "energy_recharge": 0,
+                "crit_rate": 0,
+                "crit_dmg": 0,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "trigger",
+                "off_field"
+            ]
+        },
+        {
+            "character_id": "razor",
+            "name": "physical_hypercarry",
+            "weapon": "song_of_broken_pines",
+            "farm_set": "disenchantment_in_deep_shadow",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.75,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.15,
+                "energy_recharge": 0.25,
+                "crit_rate": 0.8,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 1
+            },
+            "aliases": [
+                "physical_carry"
+            ],
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field",
+                "physical"
+            ]
+        },
+        {
+            "character_id": "rosaria",
+            "name": "reverse_melt",
+            "weapon": "staff_of_the_scarlet_sands",
+            "farm_set": "gilded_dreams",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.55,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.65,
+                "energy_recharge": 0.45,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 1,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "aliases": [
+                "melt"
+            ],
+            "tags": [
+                "off_field",
+                "sub_dps",
+                "burst_dps"
+            ]
+        },
+        {
+            "character_id": "sangonomiya_kokomi",
+            "name": "hydro_driver_healer",
+            "weapon": "everlasting_moonglow",
+            "farm_set": "ocean_hued_clam",
+            "stat_weights": {
+                "hp": 0.15,
+                "hp_percent": 0.85,
+                "atk": 0,
+                "atk_percent": 0.2,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.55,
+                "crit_rate": 0,
+                "crit_dmg": 0,
+                "healing_bonus": 1,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0.8,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "aliases": [
+                "driver_healer"
+            ],
+            "tags": [
+                "driver",
+                "on_field",
+                "healer"
+            ]
+        },
+        {
+            "character_id": "sayu",
+            "name": "swirl_healer",
+            "weapon": "favonius_greatsword",
+            "farm_set": "viridescent_venerer",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.65,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.75,
+                "energy_recharge": 0.85,
+                "crit_rate": 0.25,
+                "crit_dmg": 0,
+                "healing_bonus": 0.75,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "healer",
+                "support"
+            ]
+        },
+        {
+            "character_id": "sethos",
+            "name": "aggravate_carry",
+            "weapon": "hunters_path",
+            "farm_set": "gilded_dreams",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0,
+                "atk_percent": 0.35,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.8,
+                "energy_recharge": 0.35,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 1,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "carry",
+                "on_field",
+                "charged_attack"
+            ]
+        },
+        {
+            "character_id": "shenhe",
+            "name": "cryo_buffer",
+            "weapon": "calamity_queller",
+            "farm_set": "noblesse_oblige",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.2,
+                "atk_percent": 1,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.85,
+                "crit_rate": 0.2,
+                "crit_dmg": 0,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0.2,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "support",
+                "buffer"
+            ]
+        },
+        {
+            "character_id": "shikanoin_heizou",
+            "name": "anemo_driver",
+            "weapon": "lost_prayer_to_the_sacred_winds",
+            "farm_set": "viridescent_venerer",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.6,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.5,
+                "energy_recharge": 0.2,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0.9,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "driver",
+                "on_field"
+            ]
+        },
+        {
+            "character_id": "sigewinne",
+            "name": "team_healer",
+            "weapon": "silvershower_heartstrings",
+            "farm_set": "song_of_days_past",
+            "stat_weights": {
+                "hp": 0.2,
+                "hp_percent": 1,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.5,
+                "crit_rate": 0,
+                "crit_dmg": 0,
+                "healing_bonus": 1,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "healer",
+                "support"
+            ]
+        },
+        {
+            "character_id": "skirk",
+            "name": "freeze",
+            "weapon": "azurelight",
+            "farm_set": "finale_of_the_deep_galleries",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.8,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 1,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field",
+                "normal_attack"
+            ]
+        },
+        {
+            "character_id": "sucrose",
+            "name": "swirl_driver",
+            "weapon": "sacrificial_fragments",
+            "farm_set": "viridescent_venerer",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 1,
+                "energy_recharge": 0.55,
+                "crit_rate": 0.1,
+                "crit_dmg": 0,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0.1,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "driver",
+                "on_field",
+                "support"
+            ]
+        },
+        {
+            "character_id": "tartaglia",
+            "name": "international_driver",
+            "weapon": "polar_star",
+            "farm_set": "nymphs_dream",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.7,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.4,
+                "energy_recharge": 0.2,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 1,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "aliases": [
+                "international",
+                "childe_international"
+            ],
+            "tags": [
+                "driver",
+                "carry",
+                "on_field"
+            ]
+        },
+        {
+            "character_id": "thoma",
+            "name": "burgeon",
+            "weapon": "kitain_cross_spear",
+            "farm_set": "flower_of_paradise_lost",
+            "stat_weights": {
+                "hp": 0.1,
+                "hp_percent": 0.3,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 1,
+                "energy_recharge": 0.85,
+                "crit_rate": 0,
+                "crit_dmg": 0,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "trigger",
+                "off_field"
+            ]
+        },
+        {
+            "character_id": "thoma",
+            "name": "shield_support",
+            "weapon": "favonius_lance",
+            "farm_set": "tenacity_of_the_millelith",
+            "stat_weights": {
+                "hp": 0.2,
+                "hp_percent": 1,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 1,
+                "crit_rate": 0.35,
+                "crit_dmg": 0,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "shield",
+                "support"
+            ]
+        },
+        {
+            "character_id": "tighnari",
+            "name": "spread",
+            "weapon": "hunters_path",
+            "farm_set": "wanderers_troupe",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.1,
+                "atk_percent": 0.4,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.8,
+                "energy_recharge": 0.1,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 1,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "carry",
+                "on_field",
+                "quickswap"
+            ]
+        },
+        {
+            "character_id": "varesa",
+            "name": "plunge_carry",
+            "weapon": "vivid_notions",
+            "farm_set": "long_nights_oath",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.75,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.25,
+                "energy_recharge": 0.2,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 1,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field",
+                "plunge"
+            ]
+        },
+        {
+            "character_id": "varka",
+            "name": "hexerei_on_field_carry",
+            "weapon": "gest_of_the_mighty_wolf",
+            "farm_set": "a_day_carved_from_rising_winds",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.8,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.2,
+                "energy_recharge": 0.2,
+                "crit_rate": 0.75,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0.8,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field"
+            ]
+        },
+        {
+            "character_id": "venti",
+            "name": "swirl_support",
+            "weapon": "elegy_for_the_end",
+            "farm_set": "viridescent_venerer",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 1,
+                "energy_recharge": 0.65,
+                "crit_rate": 0.15,
+                "crit_dmg": 0,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0.2,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "support",
+                "off_field"
+            ]
+        },
+        {
+            "character_id": "venti",
+            "name": "hexerei_on_field_carry",
+            "weapon": "the_daybreak_chronicles",
+            "farm_set": "a_day_carved_from_rising_winds",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 1,
+                "energy_recharge": 0.65,
+                "crit_rate": 0.15,
+                "crit_dmg": 0,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0.2,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "support",
+                "off_field"
+            ]
+        },
+        {
+            "character_id": "wanderer",
+            "name": "anemo_hypercarry",
+            "weapon": "tulaytullahs_remembrance",
+            "farm_set": "desert_pavilion_chronicle",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.75,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.1,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 1,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "aliases": [
+                "anemo_carry"
+            ],
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field"
+            ]
+        },
+        {
+            "character_id": "wriothesley",
+            "name": "melt_carry",
+            "weapon": "cashflow_supervision",
+            "farm_set": "marechaussee_hunter",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.7,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.45,
+                "energy_recharge": 0.1,
+                "crit_rate": 0.55,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 1,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field"
+            ]
+        },
+        {
+            "character_id": "xiangling",
+            "name": "vaporize_off_field",
+            "weapon": "the_catch",
+            "farm_set": "emblem_of_severed_fate",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.6,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.5,
+                "energy_recharge": 1,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 1,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "aliases": [
+                "vape_off_field"
+            ],
+            "tags": [
+                "off_field",
+                "sub_dps"
+            ]
+        },
+        {
+            "character_id": "xianyun",
+            "name": "plunge_support_healer",
+            "weapon": "cranes_echoing_call",
+            "farm_set": "viridescent_venerer",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.2,
+                "atk_percent": 1,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.85,
+                "crit_rate": 0.15,
+                "crit_dmg": 0,
+                "healing_bonus": 0.75,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "healer",
+                "support",
+                "buffer",
+                "plunge"
+            ]
+        },
+        {
+            "character_id": "xiao",
+            "name": "plunge_hypercarry",
+            "weapon": "primordial_jade_winged_spear",
+            "farm_set": "vermillion_hereafter",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.75,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.5,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 1,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "aliases": [
+                "plunge_carry"
+            ],
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field",
+                "plunge"
+            ]
+        },
+        {
+            "character_id": "xilonen",
+            "name": "geo_support_healer",
+            "weapon": "peak_patrol_song",
+            "farm_set": "scroll_of_the_hero_of_cinder_city",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0.2,
+                "def_percent": 1,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.75,
+                "crit_rate": 0.2,
+                "crit_dmg": 0,
+                "healing_bonus": 0.65,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0.15,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "healer",
+                "support",
+                "buffer"
+            ]
+        },
+        {
+            "character_id": "xingqiu",
+            "name": "vaporize_off_field",
+            "weapon": "favonius_sword",
+            "farm_set": "emblem_of_severed_fate",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.65,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.9,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 1,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "aliases": [
+                "vape_off_field"
+            ],
+            "tags": [
+                "off_field",
+                "sub_dps",
+                "support"
+            ]
+        },
+        {
+            "character_id": "xinyan",
+            "name": "physical_carry",
+            "weapon": "redhorn_stonethresher",
+            "farm_set": "pale_flame",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.6,
+                "def": 0,
+                "def_percent": 0.3,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.4,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 1
+            },
+            "tags": [
+                "carry",
+                "on_field",
+                "physical"
+            ]
+        },
+        {
+            "character_id": "yae_miko",
+            "name": "aggravate_off_field",
+            "weapon": "kaguras_verity",
+            "farm_set": "golden_troupe",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.6,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.5,
+                "energy_recharge": 0.25,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 1,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "off_field",
+                "sub_dps"
+            ]
+        },
+        {
+            "character_id": "yanfei",
+            "name": "vaporize_carry",
+            "weapon": "lost_prayer_to_the_sacred_winds",
+            "farm_set": "crimson_witch_of_flames",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.65,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.5,
+                "energy_recharge": 0.25,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 1,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "aliases": [
+                "vape",
+                "vape_carry"
+            ],
+            "tags": [
+                "carry",
+                "on_field"
+            ]
+        },
+        {
+            "character_id": "yaoyao",
+            "name": "dendro_healer",
+            "weapon": "favonius_lance",
+            "farm_set": "deepwood_memories",
+            "stat_weights": {
+                "hp": 0.15,
+                "hp_percent": 0.8,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.3,
+                "energy_recharge": 0.75,
+                "crit_rate": 0.3,
+                "crit_dmg": 0,
+                "healing_bonus": 0.85,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "healer",
+                "support"
+            ]
+        },
+        {
+            "character_id": "yelan",
+            "name": "off_field_hydro",
+            "weapon": "aqua_simulacra",
+            "farm_set": "emblem_of_severed_fate",
+            "stat_weights": {
+                "hp": 0.15,
+                "hp_percent": 0.85,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.8,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 1,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "off_field",
+                "sub_dps",
+                "support"
+            ]
+        },
+        {
+            "character_id": "yoimiya",
+            "name": "vaporize_carry",
+            "weapon": "thundering_pulse",
+            "farm_set": "shimenawas_reminiscence",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.7,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.4,
+                "energy_recharge": 0,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 1,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "aliases": [
+                "vape",
+                "vape_carry"
+            ],
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field",
+                "normal_attack"
+            ]
+        },
+        {
+            "character_id": "yumemizuki_mizuki",
+            "name": "swirl_driver_healer",
+            "weapon": "sunny_morning_sleep_in",
+            "farm_set": "viridescent_venerer",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 1,
+                "energy_recharge": 0.45,
+                "crit_rate": 0.1,
+                "crit_dmg": 0,
+                "healing_bonus": 0.45,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0.1,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "driver",
+                "on_field",
+                "healer"
+            ]
+        },
+        {
+            "character_id": "yun_jin",
+            "name": "normal_attack_buffer",
+            "weapon": "favonius_lance",
+            "farm_set": "husk_of_opulent_dreams",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0.2,
+                "def_percent": 1,
+                "elemental_mastery": 0,
+                "energy_recharge": 1,
+                "crit_rate": 0.35,
+                "crit_dmg": 0,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0.1,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "support",
+                "buffer"
+            ]
+        },
+        {
+            "character_id": "zhongli",
+            "name": "shield_support",
+            "weapon": "black_tassel",
+            "farm_set": "tenacity_of_the_millelith",
+            "stat_weights": {
+                "hp": 0.2,
+                "hp_percent": 1,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.15,
+                "crit_rate": 0.15,
+                "crit_dmg": 0,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0.15,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "shield",
+                "support"
+            ]
+        },
+        {
+            "character_id": "zibai",
+            "name": "lunar_crystallize_carry",
+            "weapon": "lightbearing_moonshard",
+            "farm_set": "night_of_the_skys_unveiling",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0.2,
+                "def_percent": 0.95,
+                "elemental_mastery": 0.45,
+                "energy_recharge": 0.1,
+                "crit_rate": 0.65,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0.2,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field"
+            ]
         }
     ]
 }

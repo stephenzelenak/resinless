@@ -2,27 +2,279 @@
     "schema_version": 1,
     "weapons": [
         {
-            "name": "Primordial Jade Cutter",
-            "id": "primordial_jade_cutter",
-            "type": "sword",
+            "name": "Amos' Bow",
+            "id": "amos_bow",
+            "type": "bow",
+            "rarity": 5,
+            "base_atk": 608,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 49.6
+        },
+        {
+            "name": "Aqua Simulacra",
+            "id": "aqua_simulacra",
+            "type": "bow",
+            "rarity": 5,
+            "base_atk": 542,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 88.2
+        },
+        {
+            "name": "Astral Vulture's Crimson Plumage",
+            "id": "astral_vulture_s_crimson_plumage",
+            "type": "bow",
+            "rarity": 5,
+            "base_atk": 608,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 66.2
+        },
+        {
+            "name": "Elegy for the End",
+            "id": "elegy_for_the_end",
+            "type": "bow",
+            "rarity": 5,
+            "base_atk": 608,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 55.1
+        },
+        {
+            "name": "Golden Frostbound Oath",
+            "id": "golden_frostbound_oath",
+            "type": "bow",
+            "rarity": 5,
+            "base_atk": 542,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 88.2
+        },
+        {
+            "name": "Hunter's Path",
+            "id": "hunters_path",
+            "type": "bow",
             "rarity": 5,
             "base_atk": 542,
             "secondary_stat": "crit_rate",
             "secondary_stat_value": 44.1
         },
         {
-            "name": "Mistsplitter Reforged",
-            "id": "mistsplitter_reforged",
-            "type": "sword",
+            "name": "Polar Star",
+            "id": "polar_star",
+            "type": "bow",
+            "rarity": 5,
+            "base_atk": 608,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 33.1
+        },
+        {
+            "name": "Silvershower Heartstrings",
+            "id": "silvershower_heartstrings",
+            "type": "bow",
+            "rarity": 5,
+            "base_atk": 542,
+            "secondary_stat": "hp_percent",
+            "secondary_stat_value": 66.2
+        },
+        {
+            "name": "Skyward Harp",
+            "id": "skyward_harp",
+            "type": "bow",
+            "rarity": 5,
+            "base_atk": 674,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 22.1
+        },
+        {
+            "name": "The Daybreak Chronicles",
+            "id": "the_daybreak_chronicles",
+            "type": "bow",
             "rarity": 5,
             "base_atk": 674,
             "secondary_stat": "crit_dmg",
             "secondary_stat_value": 44.1
         },
         {
-            "name": "Lion's Roar",
-            "id": "lions_roar",
-            "type": "sword",
+            "name": "The First Great Magic",
+            "id": "the_first_great_magic",
+            "type": "bow",
+            "rarity": 5,
+            "base_atk": 608,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 66.2
+        },
+        {
+            "name": "Thundering Pulse",
+            "id": "thundering_pulse",
+            "type": "bow",
+            "rarity": 5,
+            "base_atk": 608,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 66.2
+        },
+        {
+            "name": "Alley Hunter",
+            "id": "alley_hunter",
+            "type": "bow",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 27.6
+        },
+        {
+            "name": "Blackcliff Warbow",
+            "id": "blackcliff_warbow",
+            "type": "bow",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 36.8
+        },
+        {
+            "name": "Chain Breaker",
+            "id": "chain_breaker",
+            "type": "bow",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 27.6
+        },
+        {
+            "name": "Cloudforged",
+            "id": "cloudforged",
+            "type": "bow",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "elemental_mastery",
+            "secondary_stat_value": 165.38400000000001
+        },
+        {
+            "name": "Compound Bow",
+            "id": "compound_bow",
+            "type": "bow",
+            "rarity": 4,
+            "base_atk": 454,
+            "secondary_stat": "physical_dmg",
+            "secondary_stat_value": 69
+        },
+        {
+            "name": "End of the Line",
+            "id": "end_of_the_line",
+            "type": "bow",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 45.9
+        },
+        {
+            "name": "Fading Twilight",
+            "id": "fading_twilight",
+            "type": "bow",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 30.6
+        },
+        {
+            "name": "Favonius Warbow",
+            "id": "favonius_warbow",
+            "type": "bow",
+            "rarity": 4,
+            "base_atk": 454,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 61.3
+        },
+        {
+            "name": "Flower-Wreathed Feathers",
+            "id": "flower_wreathed_feathers",
+            "type": "bow",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 41.3
+        },
+        {
+            "name": "Hamayumi",
+            "id": "hamayumi",
+            "type": "bow",
+            "rarity": 4,
+            "base_atk": 454,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 55.1
+        },
+        {
+            "name": "Ibis Piercer",
+            "id": "ibis_piercer",
+            "type": "bow",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 27.6
+        },
+        {
+            "name": "King's Squire",
+            "id": "king_s_squire",
+            "type": "bow",
+            "rarity": 4,
+            "base_atk": 454,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 55.1
+        },
+        {
+            "name": "Mitternachts Waltz",
+            "id": "mitternachts_waltz",
+            "type": "bow",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "physical_dmg",
+            "secondary_stat_value": 51.7
+        },
+        {
+            "name": "Mouun's Moon",
+            "id": "mouun_s_moon",
+            "type": "bow",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 27.6
+        },
+        {
+            "name": "Predator",
+            "id": "predator",
+            "type": "bow",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 41.3
+        },
+        {
+            "name": "Prototype Crescent",
+            "id": "prototype_crescent",
+            "type": "bow",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 41.3
+        },
+        {
+            "name": "Rainbow Serpent's Rain Bow",
+            "id": "rainbow_serpent_s_rain_bow",
+            "type": "bow",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 45.9
+        },
+        {
+            "name": "Range Gauge",
+            "id": "range_gauge",
+            "type": "bow",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 27.6
+        },
+        {
+            "name": "Royal Bow",
+            "id": "royal_bow",
+            "type": "bow",
             "rarity": 4,
             "base_atk": 510,
             "secondary_stat": "atk_percent",
@@ -36,6 +288,1815 @@
             "base_atk": 510,
             "secondary_stat": "atk_percent",
             "secondary_stat_value": 41.3
+        },
+        {
+            "name": "Sacrificial Bow",
+            "id": "sacrificial_bow",
+            "type": "bow",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 30.6
+        },
+        {
+            "name": "Scion of the Blazing Sun",
+            "id": "scion_of_the_blazing_sun",
+            "type": "bow",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 18.4
+        },
+        {
+            "name": "Sequence of Solitude",
+            "id": "sequence_of_solitude",
+            "type": "bow",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "hp_percent",
+            "secondary_stat_value": 41.3
+        },
+        {
+            "name": "Snare Hook",
+            "id": "snare_hook",
+            "type": "bow",
+            "rarity": 4,
+            "base_atk": 454,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 61.3
+        },
+        {
+            "name": "Song of Stillness",
+            "id": "song_of_stillness",
+            "type": "bow",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 41.3
+        },
+        {
+            "name": "The Stringless",
+            "id": "the_stringless",
+            "type": "bow",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "elemental_mastery",
+            "secondary_stat_value": 165.38400000000001
+        },
+        {
+            "name": "The Viridescent Hunt",
+            "id": "the_viridescent_hunt",
+            "type": "bow",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 27.6
+        },
+        {
+            "name": "Windblume Ode",
+            "id": "windblume_ode",
+            "type": "bow",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "elemental_mastery",
+            "secondary_stat_value": 165.38400000000001
+        },
+        {
+            "name": "Messenger",
+            "id": "messenger",
+            "type": "bow",
+            "rarity": 3,
+            "base_atk": 448,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 31.2
+        },
+        {
+            "name": "Raven Bow",
+            "id": "raven_bow",
+            "type": "bow",
+            "rarity": 3,
+            "base_atk": 448,
+            "secondary_stat": "elemental_mastery",
+            "secondary_stat_value": 93.7176
+        },
+        {
+            "name": "Recurve Bow",
+            "id": "recurve_bow",
+            "type": "bow",
+            "rarity": 3,
+            "base_atk": 354,
+            "secondary_stat": "hp_percent",
+            "secondary_stat_value": 46.9
+        },
+        {
+            "name": "Sharpshooter's Oath",
+            "id": "sharpshooter_s_oath",
+            "type": "bow",
+            "rarity": 3,
+            "base_atk": 401,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 46.9
+        },
+        {
+            "name": "Slingshot",
+            "id": "slingshot",
+            "type": "bow",
+            "rarity": 3,
+            "base_atk": 354,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 31.2
+        },
+        {
+            "name": "Seasoned Hunter's Bow",
+            "id": "seasoned_hunter_s_bow",
+            "type": "bow",
+            "rarity": 2,
+            "base_atk": 243,
+            "secondary_stat": null,
+            "secondary_stat_value": null
+        },
+        {
+            "name": "Hunter's Bow",
+            "id": "hunter_s_bow",
+            "type": "bow",
+            "rarity": 1,
+            "base_atk": 185,
+            "secondary_stat": null,
+            "secondary_stat_value": null
+        },
+        {
+            "name": "A Thousand Floating Dreams",
+            "id": "a_thousand_floating_dreams",
+            "type": "catalyst",
+            "rarity": 5,
+            "base_atk": 542,
+            "secondary_stat": "elemental_mastery",
+            "secondary_stat_value": 264.61440000000005
+        },
+        {
+            "name": "Angelos' Heptades",
+            "id": "angelos_heptades",
+            "type": "catalyst",
+            "rarity": 5,
+            "base_atk": 741,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 16.5
+        },
+        {
+            "name": "Cashflow Supervision",
+            "id": "cashflow_supervision",
+            "type": "catalyst",
+            "rarity": 5,
+            "base_atk": 674,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 22.1
+        },
+        {
+            "name": "Crane's Echoing Call",
+            "id": "cranes_echoing_call",
+            "type": "catalyst",
+            "rarity": 5,
+            "base_atk": 741,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 16.5
+        },
+        {
+            "name": "Everlasting Moonglow",
+            "id": "everlasting_moonglow",
+            "type": "catalyst",
+            "rarity": 5,
+            "base_atk": 608,
+            "secondary_stat": "hp_percent",
+            "secondary_stat_value": 49.6
+        },
+        {
+            "name": "Jadefall's Splendor",
+            "id": "jadefall_s_splendor",
+            "type": "catalyst",
+            "rarity": 5,
+            "base_atk": 608,
+            "secondary_stat": "hp_percent",
+            "secondary_stat_value": 49.6
+        },
+        {
+            "name": "Kagura's Verity",
+            "id": "kaguras_verity",
+            "type": "catalyst",
+            "rarity": 5,
+            "base_atk": 608,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 66.2
+        },
+        {
+            "name": "Lost Prayer to the Sacred Winds",
+            "id": "lost_prayer_to_the_sacred_winds",
+            "type": "catalyst",
+            "rarity": 5,
+            "base_atk": 608,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 33.1
+        },
+        {
+            "name": "Memory of Dust",
+            "id": "memory_of_dust",
+            "type": "catalyst",
+            "rarity": 5,
+            "base_atk": 608,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 49.6
+        },
+        {
+            "name": "Nightweaver's Looking Glass",
+            "id": "nightweavers_looking_glass",
+            "type": "catalyst",
+            "rarity": 5,
+            "base_atk": 542,
+            "secondary_stat": "elemental_mastery",
+            "secondary_stat_value": 264.61440000000005
+        },
+        {
+            "name": "Nocturne's Curtain Call",
+            "id": "nocturnes_curtain_call",
+            "type": "catalyst",
+            "rarity": 5,
+            "base_atk": 542,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 88.2
+        },
+        {
+            "name": "eliquary of Truth",
+            "id": "reliquary_of_truth",
+            "type": "catalyst",
+            "rarity": 5,
+            "base_atk": 542,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 88.2
+        },
+        {
+            "name": "Skyward Atlas",
+            "id": "skyward_atlas",
+            "type": "catalyst",
+            "rarity": 5,
+            "base_atk": 674,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 33.1
+        },
+        {
+            "name": "Starcaller's Watch",
+            "id": "starcaller_s_watch",
+            "type": "catalyst",
+            "rarity": 5,
+            "base_atk": 542,
+            "secondary_stat": "elemental_mastery",
+            "secondary_stat_value": 264.61440000000005
+        },
+        {
+            "name": "Sunny Morning Sleep-In",
+            "id": "sunny_morning_sleep_in",
+            "type": "catalyst",
+            "rarity": 5,
+            "base_atk": 542,
+            "secondary_stat": "elemental_mastery",
+            "secondary_stat_value": 264.61440000000005
+        },
+        {
+            "name": "Surf's Up",
+            "id": "surfs_up",
+            "type": "catalyst",
+            "rarity": 5,
+            "base_atk": 542,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 88.2
+        },
+        {
+            "name": "Tome of the Eternal Flow",
+            "id": "tome_of_the_eternal_flow",
+            "type": "catalyst",
+            "rarity": 5,
+            "base_atk": 542,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 88.2
+        },
+        {
+            "name": "Tulaytullah's Remembrance",
+            "id": "tulaytullahs_remembrance",
+            "type": "catalyst",
+            "rarity": 5,
+            "base_atk": 674,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 44.1
+        },
+        {
+            "name": "Vivid Notions",
+            "id": "vivid_notions",
+            "type": "catalyst",
+            "rarity": 5,
+            "base_atk": 674,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 44.1
+        },
+        {
+            "name": "Ash-Graven Drinking Horn",
+            "id": "ash_graven_drinking_horn",
+            "type": "catalyst",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "hp_percent",
+            "secondary_stat_value": 41.3
+        },
+        {
+            "name": "Ballad of the Boundless Blue",
+            "id": "ballad_of_the_boundless_blue",
+            "type": "catalyst",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 30.6
+        },
+        {
+            "name": "Blackcliff Agate",
+            "id": "blackcliff_agate",
+            "type": "catalyst",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 55.1
+        },
+        {
+            "name": "Blackmarrow Lantern",
+            "id": "blackmarrow_lantern",
+            "type": "catalyst",
+            "rarity": 4,
+            "base_atk": 454,
+            "secondary_stat": "elemental_mastery",
+            "secondary_stat_value": 220.512
+        },
+        {
+            "name": "Dawning Frost",
+            "id": "dawning_frost",
+            "type": "catalyst",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 55.1
+        },
+        {
+            "name": "Dodoco Tales",
+            "id": "dodoco_tales",
+            "type": "catalyst",
+            "rarity": 4,
+            "base_atk": 454,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 55.1
+        },
+        {
+            "name": "Etherlight Spindlelute",
+            "id": "etherlight_spindlelute",
+            "type": "catalyst",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 45.9
+        },
+        {
+            "name": "Eye of Perception",
+            "id": "eye_of_perception",
+            "type": "catalyst",
+            "rarity": 4,
+            "base_atk": 454,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 55.1
+        },
+        {
+            "name": "Favonius Codex",
+            "id": "favonius_codex",
+            "type": "catalyst",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 45.9
+        },
+        {
+            "name": "Flowing Purity",
+            "id": "flowing_purity",
+            "type": "catalyst",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 27.6
+        },
+        {
+            "name": "Frostbearer",
+            "id": "frostbearer",
+            "type": "catalyst",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 41.3
+        },
+        {
+            "name": "Fruit of Fulfillment",
+            "id": "fruit_of_fulfillment",
+            "type": "catalyst",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 45.9
+        },
+        {
+            "name": "Hakushin Ring",
+            "id": "hakushin_ring",
+            "type": "catalyst",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 30.6
+        },
+        {
+            "name": "Mappa Mare",
+            "id": "mappa_mare",
+            "type": "catalyst",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "elemental_mastery",
+            "secondary_stat_value": 110.256
+        },
+        {
+            "name": "Oathsworn Eye",
+            "id": "oathsworn_eye",
+            "type": "catalyst",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 27.6
+        },
+        {
+            "name": "Prototype Amber",
+            "id": "prototype_amber",
+            "type": "catalyst",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "hp_percent",
+            "secondary_stat_value": 41.3
+        },
+        {
+            "name": "Ring of Yaxche",
+            "id": "ring_of_yaxche",
+            "type": "catalyst",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "hp_percent",
+            "secondary_stat_value": 41.3
+        },
+        {
+            "name": "Royal Grimoire",
+            "id": "royal_grimoire",
+            "type": "catalyst",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 27.6
+        },
+        {
+            "name": "Sacrificial Fragments",
+            "id": "sacrificial_fragments",
+            "type": "catalyst",
+            "rarity": 4,
+            "base_atk": 454,
+            "secondary_stat": "elemental_mastery",
+            "secondary_stat_value": 220.512
+        },
+        {
+            "name": "Sacrificial Jade",
+            "id": "sacrificial_jade",
+            "type": "catalyst",
+            "rarity": 4,
+            "base_atk": 454,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 36.8
+        },
+        {
+            "name": "Solar Pearl",
+            "id": "solar_pearl",
+            "type": "catalyst",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 27.6
+        },
+        {
+            "name": "The Widsith",
+            "id": "the_widsith",
+            "type": "catalyst",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 55.1
+        },
+        {
+            "name": "Wandering Evenstar",
+            "id": "wandering_evenstar",
+            "type": "catalyst",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "elemental_mastery",
+            "secondary_stat_value": 165.38400000000001
+        },
+        {
+            "name": "Waveriding Whirl",
+            "id": "waveriding_whirl",
+            "type": "catalyst",
+            "rarity": 4,
+            "base_atk": 454,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 61.3
+        },
+        {
+            "name": "Wine and Song",
+            "id": "wine_and_song",
+            "type": "catalyst",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 30.6
+        },
+        {
+            "name": "Emerald Orb",
+            "id": "emerald_orb",
+            "type": "catalyst",
+            "rarity": 3,
+            "base_atk": 448,
+            "secondary_stat": "elemental_mastery",
+            "secondary_stat_value": 93.7176
+        },
+        {
+            "name": "Magic Guide",
+            "id": "magic_guide",
+            "type": "catalyst",
+            "rarity": 3,
+            "base_atk": 354,
+            "secondary_stat": "elemental_mastery",
+            "secondary_stat_value": 187.4352
+        },
+        {
+            "name": "Otherworldly Story",
+            "id": "otherworldly_story",
+            "type": "catalyst",
+            "rarity": 3,
+            "base_atk": 401,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 39
+        },
+        {
+            "name": "Thrilling Tales of Dragon Slayers",
+            "id": "thrilling_tales_of_dragon_slayers",
+            "type": "catalyst",
+            "rarity": 3,
+            "base_atk": 401,
+            "secondary_stat": "hp_percent",
+            "secondary_stat_value": 35.2
+        },
+        {
+            "name": "Twin Nephrite",
+            "id": "twin_nephrite",
+            "type": "catalyst",
+            "rarity": 3,
+            "base_atk": 448,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 15.6
+        },
+        {
+            "name": "Pocket Grimoire",
+            "id": "pocket_grimoire",
+            "type": "catalyst",
+            "rarity": 2,
+            "base_atk": 243,
+            "secondary_stat": null,
+            "secondary_stat_value": null
+        },
+        {
+            "name": "Apprentice's Notes",
+            "id": "apprentice_s_notes",
+            "type": "catalyst",
+            "rarity": 1,
+            "base_atk": 185,
+            "secondary_stat": null,
+            "secondary_stat_value": null
+        },
+        {
+            "name": "A Thousand Blazing Suns",
+            "id": "a_thousand_blazing_suns",
+            "type": "claymore",
+            "rarity": 5,
+            "base_atk": 741,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 11
+        },
+        {
+            "name": "Beacon of the Reed Sea",
+            "id": "beacon_of_the_reed_sea",
+            "type": "claymore",
+            "rarity": 5,
+            "base_atk": 608,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 33.1
+        },
+        {
+            "name": "Fang of the Mountain King",
+            "id": "fang_of_the_mountain_king",
+            "type": "claymore",
+            "rarity": 5,
+            "base_atk": 741,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 11
+        },
+        {
+            "name": "Gest of the Mighty Wolf",
+            "id": "gest_of_the_mighty_wolf",
+            "type": "claymore",
+            "rarity": 5,
+            "base_atk": 608,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 33.1
+        },
+        {
+            "name": "Redhorn Stonethresher",
+            "id": "redhorn_stonethresher",
+            "type": "claymore",
+            "rarity": 5,
+            "base_atk": 542,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 88.2
+        },
+        {
+            "name": "Skyward Pride",
+            "id": "skyward_pride",
+            "type": "claymore",
+            "rarity": 5,
+            "base_atk": 674,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 36.8
+        },
+        {
+            "name": "Song of Broken Pines",
+            "id": "song_of_broken_pines",
+            "type": "claymore",
+            "rarity": 5,
+            "base_atk": 741,
+            "secondary_stat": "physical_dmg",
+            "secondary_stat_value": 20.7
+        },
+        {
+            "name": "The Unforged",
+            "id": "the_unforged",
+            "type": "claymore",
+            "rarity": 5,
+            "base_atk": 608,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 49.6
+        },
+        {
+            "name": "Verdict",
+            "id": "verdict",
+            "type": "claymore",
+            "rarity": 5,
+            "base_atk": 674,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 22.1
+        },
+        {
+            "name": "Wolf's Gravestone",
+            "id": "wolfs_gravestone",
+            "type": "claymore",
+            "rarity": 5,
+            "base_atk": 608,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 49.6
+        },
+        {
+            "name": "\"Ultimate Overlord's Mega Magic Sword\"",
+            "id": "ultimate_overlords_mega_magic_sword",
+            "type": "claymore",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 30.6
+        },
+        {
+            "name": "Akuoumaru",
+            "id": "akuoumaru",
+            "type": "claymore",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 41.3
+        },
+        {
+            "name": "Blackcliff Slasher",
+            "id": "blackcliff_slasher",
+            "type": "claymore",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 55.1
+        },
+        {
+            "name": "Earth Shaker",
+            "id": "earth_shaker",
+            "type": "claymore",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 27.6
+        },
+        {
+            "name": "Favonius Greatsword",
+            "id": "favonius_greatsword",
+            "type": "claymore",
+            "rarity": 4,
+            "base_atk": 454,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 61.3
+        },
+        {
+            "name": "Flame-Forged Insight",
+            "id": "flame_forged_insight",
+            "type": "claymore",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "elemental_mastery",
+            "secondary_stat_value": 165.38400000000001
+        },
+        {
+            "name": "Forest Regalia",
+            "id": "forest_regalia",
+            "type": "claymore",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 30.6
+        },
+        {
+            "name": "Fruitful Hook",
+            "id": "fruitful_hook",
+            "type": "claymore",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 27.6
+        },
+        {
+            "name": "Katsuragikiri Nagamasa",
+            "id": "katsuragikiri_nagamasa",
+            "type": "claymore",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 45.9
+        },
+        {
+            "name": "Lithic Blade",
+            "id": "lithic_blade",
+            "type": "claymore",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 41.3
+        },
+        {
+            "name": "Luxurious Sea-Lord",
+            "id": "luxurious_sea_lord",
+            "type": "claymore",
+            "rarity": 4,
+            "base_atk": 454,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 55.1
+        },
+        {
+            "name": "Mailed Flower",
+            "id": "mailed_flower",
+            "type": "claymore",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "elemental_mastery",
+            "secondary_stat_value": 110.256
+        },
+        {
+            "name": "Makhaira Aquamarine",
+            "id": "makhaira_aquamarine",
+            "type": "claymore",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "elemental_mastery",
+            "secondary_stat_value": 165.38400000000001
+        },
+        {
+            "name": "Master Key",
+            "id": "master_key",
+            "type": "claymore",
+            "rarity": 4,
+            "base_atk": 454,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 61.3
+        },
+        {
+            "name": "Portable Power Saw",
+            "id": "portable_power_saw",
+            "type": "claymore",
+            "rarity": 4,
+            "base_atk": 454,
+            "secondary_stat": "hp_percent",
+            "secondary_stat_value": 55.1
+        },
+        {
+            "name": "Prototype Archaic",
+            "id": "prototype_archaic",
+            "type": "claymore",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 27.6
+        },
+        {
+            "name": "Rainslasher",
+            "id": "rainslasher",
+            "type": "claymore",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "elemental_mastery",
+            "secondary_stat_value": 165.38400000000001
+        },
+        {
+            "name": "Royal Greatsword",
+            "id": "royal_greatsword",
+            "type": "claymore",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 27.6
+        },
+        {
+            "name": "Sacrificial Greatsword",
+            "id": "sacrificial_greatsword",
+            "type": "claymore",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 30.6
+        },
+        {
+            "name": "Serpent Spine",
+            "id": "serpent_spine",
+            "type": "claymore",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 27.6
+        },
+        {
+            "name": "Snow-Tombed Starsilver",
+            "id": "snow_tombed_starsilver",
+            "type": "claymore",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "physical_dmg",
+            "secondary_stat_value": 34.5
+        },
+        {
+            "name": "Talking Stick",
+            "id": "talking_stick",
+            "type": "claymore",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 18.4
+        },
+        {
+            "name": "The Bell",
+            "id": "the_bell",
+            "type": "claymore",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "hp_percent",
+            "secondary_stat_value": 41.3
+        },
+        {
+            "name": "Tidal Shadow",
+            "id": "tidal_shadow",
+            "type": "claymore",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 41.3
+        },
+        {
+            "name": "Whiteblind",
+            "id": "whiteblind",
+            "type": "claymore",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "def_percent",
+            "secondary_stat_value": 51.7
+        },
+        {
+            "name": "Bloodtainted Greatsword",
+            "id": "bloodtainted_greatsword",
+            "type": "claymore",
+            "rarity": 3,
+            "base_atk": 354,
+            "secondary_stat": "elemental_mastery",
+            "secondary_stat_value": 187.4352
+        },
+        {
+            "name": "Debate Club",
+            "id": "debate_club",
+            "type": "claymore",
+            "rarity": 3,
+            "base_atk": 401,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 35.2
+        },
+        {
+            "name": "Ferrous Shadow",
+            "id": "ferrous_shadow",
+            "type": "claymore",
+            "rarity": 3,
+            "base_atk": 401,
+            "secondary_stat": "hp_percent",
+            "secondary_stat_value": 35.2
+        },
+        {
+            "name": "Skyrider Greatsword",
+            "id": "skyrider_greatsword",
+            "type": "claymore",
+            "rarity": 3,
+            "base_atk": 401,
+            "secondary_stat": "physical_dmg",
+            "secondary_stat_value": 43.9
+        },
+        {
+            "name": "White Iron Greatsword",
+            "id": "white_iron_greatsword",
+            "type": "claymore",
+            "rarity": 3,
+            "base_atk": 401,
+            "secondary_stat": "def_percent",
+            "secondary_stat_value": 43.9
+        },
+        {
+            "name": "Old Merc's Pal",
+            "id": "old_merc_s_pal",
+            "type": "claymore",
+            "rarity": 2,
+            "base_atk": 243,
+            "secondary_stat": null,
+            "secondary_stat_value": null
+        },
+        {
+            "name": "Waster Greatsword",
+            "id": "waster_greatsword",
+            "type": "claymore",
+            "rarity": 1,
+            "base_atk": 185,
+            "secondary_stat": null,
+            "secondary_stat_value": null
+        },
+        {
+            "name": "Bloodsoaked Ruins",
+            "id": "bloodsoaked_ruins",
+            "type": "polearm",
+            "rarity": 5,
+            "base_atk": 674,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 22.1
+        },
+        {
+            "name": "Calamity Queller",
+            "id": "calamity_queller",
+            "type": "polearm",
+            "rarity": 5,
+            "base_atk": 741,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 16.5
+        },
+        {
+            "name": "Crimson Moon's Semblance",
+            "id": "crimson_moon_s_semblance",
+            "type": "polearm",
+            "rarity": 5,
+            "base_atk": 674,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 22.1
+        },
+        {
+            "name": "Disaster and Remorse",
+            "id": "disaster_and_remorse",
+            "type": "polearm",
+            "rarity": 5,
+            "base_atk": 674,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 22.1
+        },
+        {
+            "name": "Engulfing Lightning",
+            "id": "engulfing_lightning",
+            "type": "polearm",
+            "rarity": 5,
+            "base_atk": 608,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 55.1
+        },
+        {
+            "name": "Fractured Halo",
+            "id": "fractured_halo",
+            "type": "polearm",
+            "rarity": 5,
+            "base_atk": 608,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 66.2
+        },
+        {
+            "name": "Lumidouce Elegy",
+            "id": "lumidouce_elegy",
+            "type": "polearm",
+            "rarity": 5,
+            "base_atk": 608,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 33.1
+        },
+        {
+            "name": "Primordial Jade Winged-Spear",
+            "id": "primordial_jade_winged_spear",
+            "type": "polearm",
+            "rarity": 5,
+            "base_atk": 674,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 22.1
+        },
+        {
+            "name": "Skyward Spine",
+            "id": "skyward_spine",
+            "type": "polearm",
+            "rarity": 5,
+            "base_atk": 674,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 36.8
+        },
+        {
+            "name": "Staff of Homa",
+            "id": "staff_of_homa",
+            "type": "polearm",
+            "rarity": 5,
+            "base_atk": 608,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 66.2
+        },
+        {
+            "name": "Staff of the Scarlet Sands",
+            "id": "staff_of_the_scarlet_sands",
+            "type": "polearm",
+            "rarity": 5,
+            "base_atk": 542,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 44.1
+        },
+        {
+            "name": "Symphonist of Scents",
+            "id": "symphonist_of_scents",
+            "type": "polearm",
+            "rarity": 5,
+            "base_atk": 608,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 66.2
+        },
+        {
+            "name": "Vortex Vanquisher",
+            "id": "vortex_vanquisher",
+            "type": "polearm",
+            "rarity": 5,
+            "base_atk": 608,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 49.6
+        },
+        {
+            "name": "\"The Catch\"",
+            "id": "the_catch",
+            "type": "polearm",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 45.9
+        },
+        {
+            "name": "Ballad of the Fjords",
+            "id": "ballad_of_the_fjords",
+            "type": "polearm",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 27.6
+        },
+        {
+            "name": "Blackcliff Pole",
+            "id": "blackcliff_pole",
+            "type": "polearm",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 55.1
+        },
+        {
+            "name": "Crescent Pike",
+            "id": "crescent_pike",
+            "type": "polearm",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "physical_dmg",
+            "secondary_stat_value": 34.5
+        },
+        {
+            "name": "Deathmatch",
+            "id": "deathmatch",
+            "type": "polearm",
+            "rarity": 4,
+            "base_atk": 454,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 36.8
+        },
+        {
+            "name": "Dialogues of the Desert Sages",
+            "id": "dialogues_of_the_desert_sages",
+            "type": "polearm",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "hp_percent",
+            "secondary_stat_value": 41.3
+        },
+        {
+            "name": "Dragon's Bane",
+            "id": "dragons_bane",
+            "type": "polearm",
+            "rarity": 4,
+            "base_atk": 454,
+            "secondary_stat": "elemental_mastery",
+            "secondary_stat_value": 220.512
+        },
+        {
+            "name": "Dragonspine Spear",
+            "id": "dragonspine_spear",
+            "type": "polearm",
+            "rarity": 4,
+            "base_atk": 454,
+            "secondary_stat": "physical_dmg",
+            "secondary_stat_value": 69
+        },
+        {
+            "name": "Favonius Lance",
+            "id": "favonius_lance",
+            "type": "polearm",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 30.6
+        },
+        {
+            "name": "Footprint of the Rainbow",
+            "id": "footprint_of_the_rainbow",
+            "type": "polearm",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "def_percent",
+            "secondary_stat_value": 51.7
+        },
+        {
+            "name": "Kitain Cross Spear",
+            "id": "kitain_cross_spear",
+            "type": "polearm",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "elemental_mastery",
+            "secondary_stat_value": 110.256
+        },
+        {
+            "name": "Lithic Spear",
+            "id": "lithic_spear",
+            "type": "polearm",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 27.6
+        },
+        {
+            "name": "Missive Windspear",
+            "id": "missive_windspear",
+            "type": "polearm",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 41.3
+        },
+        {
+            "name": "Moonpiercer",
+            "id": "moonpiercer",
+            "type": "polearm",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "elemental_mastery",
+            "secondary_stat_value": 110.256
+        },
+        {
+            "name": "Mountain-Bracing Bolt",
+            "id": "mountain_bracing_bolt",
+            "type": "polearm",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 30.6
+        },
+        {
+            "name": "Prospector's Drill",
+            "id": "prospector_s_drill",
+            "type": "polearm",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 27.6
+        },
+        {
+            "name": "Prospector's Shovel",
+            "id": "prospector_s_shovel",
+            "type": "polearm",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 41.3
+        },
+        {
+            "name": "Prototype Starglitter",
+            "id": "prototype_starglitter",
+            "type": "polearm",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 45.9
+        },
+        {
+            "name": "Rightful Reward",
+            "id": "rightful_reward",
+            "type": "polearm",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "hp_percent",
+            "secondary_stat_value": 27.6
+        },
+        {
+            "name": "Royal Spear",
+            "id": "royal_spear",
+            "type": "polearm",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 27.6
+        },
+        {
+            "name": "Sacrificer's Staff",
+            "id": "sacrificer_s_staff",
+            "type": "polearm",
+            "rarity": 4,
+            "base_atk": 620,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 9.2
+        },
+        {
+            "name": "Tamayuratei no Ohanashi",
+            "id": "tamayuratei_no_ohanashi",
+            "type": "polearm",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 30.6
+        },
+        {
+            "name": "Wavebreaker's Fin",
+            "id": "wavebreaker_s_fin",
+            "type": "polearm",
+            "rarity": 4,
+            "base_atk": 620,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 13.8
+        },
+        {
+            "name": "Black Tassel",
+            "id": "black_tassel",
+            "type": "polearm",
+            "rarity": 3,
+            "base_atk": 354,
+            "secondary_stat": "hp_percent",
+            "secondary_stat_value": 46.9
+        },
+        {
+            "name": "Halberd",
+            "id": "halberd",
+            "type": "polearm",
+            "rarity": 3,
+            "base_atk": 448,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 23.5
+        },
+        {
+            "name": "White Tassel",
+            "id": "white_tassel",
+            "type": "polearm",
+            "rarity": 3,
+            "base_atk": 401,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 23.4
+        },
+        {
+            "name": "Iron Point",
+            "id": "iron_point",
+            "type": "polearm",
+            "rarity": 2,
+            "base_atk": 243,
+            "secondary_stat": null,
+            "secondary_stat_value": null
+        },
+        {
+            "name": "Beginner's Protector",
+            "id": "beginner_s_protector",
+            "type": "polearm",
+            "rarity": 1,
+            "base_atk": 185,
+            "secondary_stat": null,
+            "secondary_stat_value": null
+        },
+        {
+            "name": "Absolution",
+            "id": "absolution",
+            "type": "sword",
+            "rarity": 5,
+            "base_atk": 674,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 44.1
+        },
+        {
+            "name": "Aquila Favonia",
+            "id": "aquila_favonia",
+            "type": "sword",
+            "rarity": 5,
+            "base_atk": 674,
+            "secondary_stat": "physical_dmg",
+            "secondary_stat_value": 41.3
+        },
+        {
+            "name": "Athame Artis",
+            "id": "athame_artis",
+            "type": "sword",
+            "rarity": 5,
+            "base_atk": 608,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 33.1
+        },
+        {
+            "name": "Azurelight",
+            "id": "azurelight",
+            "type": "sword",
+            "rarity": 5,
+            "base_atk": 674,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 22.1
+        },
+        {
+            "name": "Freedom-Sworn",
+            "id": "freedom_sworn",
+            "type": "sword",
+            "rarity": 5,
+            "base_atk": 608,
+            "secondary_stat": "elemental_mastery",
+            "secondary_stat_value": 198.46080000000003
+        },
+        {
+            "name": "Haran Geppaku Futsu",
+            "id": "haran_geppaku_futsu",
+            "type": "sword",
+            "rarity": 5,
+            "base_atk": 608,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 33.1
+        },
+        {
+            "name": "Key of Khaj-Nisut",
+            "id": "key_of_khaj_nisut",
+            "type": "sword",
+            "rarity": 5,
+            "base_atk": 542,
+            "secondary_stat": "hp_percent",
+            "secondary_stat_value": 66.2
+        },
+        {
+            "name": "Light of Foliar Incision",
+            "id": "light_of_foliar_incision",
+            "type": "sword",
+            "rarity": 5,
+            "base_atk": 542,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 88.2
+        },
+        {
+            "name": "Lightbearing Moonshard",
+            "id": "lightbearing_moonshard",
+            "type": "sword",
+            "rarity": 5,
+            "base_atk": 542,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 88.2
+        },
+        {
+            "name": "Mistsplitter Reforged",
+            "id": "mistsplitter_reforged",
+            "type": "sword",
+            "rarity": 5,
+            "base_atk": 674,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 44.1
+        },
+        {
+            "name": "Peak Patrol Song",
+            "id": "peak_patrol_song",
+            "type": "sword",
+            "rarity": 5,
+            "base_atk": 542,
+            "secondary_stat": "def_percent",
+            "secondary_stat_value": 82.7
+        },
+        {
+            "name": "Primordial Jade Cutter",
+            "id": "primordial_jade_cutter",
+            "type": "sword",
+            "rarity": 5,
+            "base_atk": 542,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 44.1
+        },
+        {
+            "name": "Skyward Blade",
+            "id": "skyward_blade",
+            "type": "sword",
+            "rarity": 5,
+            "base_atk": 608,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 55.1
+        },
+        {
+            "name": "Splendor of Tranquil Waters",
+            "id": "splendor_of_tranquil_waters",
+            "type": "sword",
+            "rarity": 5,
+            "base_atk": 542,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 88.2
+        },
+        {
+            "name": "Summit Shaper",
+            "id": "summit_shaper",
+            "type": "sword",
+            "rarity": 5,
+            "base_atk": 608,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 49.6
+        },
+        {
+            "name": "Uraku Misugiri",
+            "id": "uraku_misugiri",
+            "type": "sword",
+            "rarity": 5,
+            "base_atk": 542,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 88.2
+        },
+        {
+            "name": "Amenoma Kageuchi",
+            "id": "amenoma_kageuchi",
+            "type": "sword",
+            "rarity": 4,
+            "base_atk": 454,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 55.1
+        },
+        {
+            "name": "Blackcliff Longsword",
+            "id": "blackcliff_longsword",
+            "type": "sword",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 36.8
+        },
+        {
+            "name": "Calamity of Eshu",
+            "id": "calamity_of_eshu",
+            "type": "sword",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 27.6
+        },
+        {
+            "name": "Cinnabar Spindle",
+            "id": "cinnabar_spindle",
+            "type": "sword",
+            "rarity": 4,
+            "base_atk": 454,
+            "secondary_stat": "def_percent",
+            "secondary_stat_value": 69
+        },
+        {
+            "name": "Favonius Sword",
+            "id": "favonius_sword",
+            "type": "sword",
+            "rarity": 4,
+            "base_atk": 454,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 61.3
+        },
+        {
+            "name": "Festering Desire",
+            "id": "festering_desire",
+            "type": "sword",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 45.9
+        },
+        {
+            "name": "Finale of the Deep",
+            "id": "finale_of_the_deep",
+            "type": "sword",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 27.6
+        },
+        {
+            "name": "Fleuve Cendre Ferryman",
+            "id": "fleuve_cendre_ferryman",
+            "type": "sword",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 45.9
+        },
+        {
+            "name": "Flute of Ezpitzal",
+            "id": "flute_of_ezpitzal",
+            "type": "sword",
+            "rarity": 4,
+            "base_atk": 454,
+            "secondary_stat": "def_percent",
+            "secondary_stat_value": 69
+        },
+        {
+            "name": "Iron Sting",
+            "id": "iron_sting",
+            "type": "sword",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "elemental_mastery",
+            "secondary_stat_value": 165.38400000000001
+        },
+        {
+            "name": "Kagotsurube Isshin",
+            "id": "kagotsurube_isshin",
+            "type": "sword",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 41.3
+        },
+        {
+            "name": "Lion's Roar",
+            "id": "lion_s_roar",
+            "type": "sword",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 41.3
+        },
+        {
+            "name": "Moonweaver's Dawn",
+            "id": "moonweaver_s_dawn",
+            "type": "sword",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 27.6
+        },
+        {
+            "name": "Prototype Rancour",
+            "id": "prototype_rancour",
+            "type": "sword",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "physical_dmg",
+            "secondary_stat_value": 34.5
+        },
+        {
+            "name": "Royal Longsword",
+            "id": "royal_longsword",
+            "type": "sword",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 41.3
+        },
+        {
+            "name": "Sacrificial Sword",
+            "id": "sacrificial_sword",
+            "type": "sword",
+            "rarity": 4,
+            "base_atk": 454,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 61.3
+        },
+        {
+            "name": "Sapwood Blade",
+            "id": "sapwood_blade",
+            "type": "sword",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 30.6
+        },
+        {
+            "name": "Serenity's Call",
+            "id": "serenity_s_call",
+            "type": "sword",
+            "rarity": 4,
+            "base_atk": 454,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 61.3
+        },
+        {
+            "name": "Sturdy Bone",
+            "id": "sturdy_bone",
+            "type": "sword",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 27.6
+        },
+        {
+            "name": "Sword of Descension",
+            "id": "sword_of_descension",
+            "type": "sword",
+            "rarity": 4,
+            "base_atk": 440,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 35.2
+        },
+        {
+            "name": "Sword of Narzissenkreuz",
+            "id": "sword_of_narzissenkreuz",
+            "type": "sword",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 41.3
+        },
+        {
+            "name": "The Alley Flash",
+            "id": "the_alley_flash",
+            "type": "sword",
+            "rarity": 4,
+            "base_atk": 620,
+            "secondary_stat": "elemental_mastery",
+            "secondary_stat_value": 55.12794487200001
+        },
+        {
+            "name": "The Black Sword",
+            "id": "the_black_sword",
+            "type": "sword",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 27.6
+        },
+        {
+            "name": "The Dockhand's Assistant",
+            "id": "the_dockhand_s_assistant",
+            "type": "sword",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "hp_percent",
+            "secondary_stat_value": 41.3
+        },
+        {
+            "name": "The Flute",
+            "id": "the_flute",
+            "type": "sword",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 41.3
+        },
+        {
+            "name": "Toukabou Shigure",
+            "id": "toukabou_shigure",
+            "type": "sword",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "elemental_mastery",
+            "secondary_stat_value": 165.38400000000001
+        },
+        {
+            "name": "Wolf-Fang",
+            "id": "wolf_fang",
+            "type": "sword",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 27.6
+        },
+        {
+            "name": "Xiphos' Moonlight",
+            "id": "xiphos_moonlight",
+            "type": "sword",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "elemental_mastery",
+            "secondary_stat_value": 165.38400000000001
+        },
+        {
+            "name": "Cool Steel",
+            "id": "cool_steel",
+            "type": "sword",
+            "rarity": 3,
+            "base_atk": 401,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 35.2
+        },
+        {
+            "name": "Dark Iron Sword",
+            "id": "dark_iron_sword",
+            "type": "sword",
+            "rarity": 3,
+            "base_atk": 401,
+            "secondary_stat": "elemental_mastery",
+            "secondary_stat_value": 140.5764
+        },
+        {
+            "name": "Fillet Blade",
+            "id": "fillet_blade",
+            "type": "sword",
+            "rarity": 3,
+            "base_atk": 401,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 35.2
+        },
+        {
+            "name": "Harbinger of Dawn",
+            "id": "harbinger_of_dawn",
+            "type": "sword",
+            "rarity": 3,
+            "base_atk": 401,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 46.9
+        },
+        {
+            "name": "Skyrider Sword",
+            "id": "skyrider_sword",
+            "type": "sword",
+            "rarity": 3,
+            "base_atk": 354,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 52.1
+        },
+        {
+            "name": "Traveler's Handy Sword",
+            "id": "traveler_s_handy_sword",
+            "type": "sword",
+            "rarity": 3,
+            "base_atk": 448,
+            "secondary_stat": "def_percent",
+            "secondary_stat_value": 29.3
+        },
+        {
+            "name": "Silver Sword",
+            "id": "silver_sword",
+            "type": "sword",
+            "rarity": 2,
+            "base_atk": 243,
+            "secondary_stat": null,
+            "secondary_stat_value": null
+        },
+        {
+            "name": "Dull Blade",
+            "id": "dull_blade",
+            "type": "sword",
+            "rarity": 1,
+            "base_atk": 185,
+            "secondary_stat": null,
+            "secondary_stat_value": null
         }
     ]
 }

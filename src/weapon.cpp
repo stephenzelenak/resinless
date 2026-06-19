@@ -24,9 +24,11 @@ auto load_weapons() -> std::expected<std::vector<Weapon>, std::string>
             .id = weapon["id"],
             .type = weapon_type_from_string(weapon["type"]),
             .rarity = weapon["rarity"],
-            .secondary_stat = stat_type_from_string(weapon["secondary_stat"]),
+            .secondary_stat =
+                weapon["secondary_stat"].is_null() ? StatType::none : stat_type_from_string(weapon["secondary_stat"]),
             .base_atk = weapon["base_atk"],
-            .secondary_stat_value = weapon["secondary_stat_value"],
+            .secondary_stat_value =
+                weapon["secondary_stat_value"].is_null() ? 0.0 : weapon["secondary_stat_value"].get<double>(),
         };
         weapons.push_back(std::move(new_weapon));
     }
