@@ -26,6 +26,7 @@ auto load_builds() -> std::expected<std::vector<Build>, std::string>
         Build new_build = {.character_id = build["character_id"],
                            .name = build["name"],
                            .aliases = {},
+                           .tags = {},
                            .weapon = build["weapon"],
                            .farm_set = build["farm_set"],
                            .stat_weights = {}};
@@ -43,6 +44,16 @@ auto load_builds() -> std::expected<std::vector<Build>, std::string>
                 }
             }
         }
+        if (build.contains("tags"))
+        {
+            for (const auto& alias : build["tags"].items())
+            {
+                if (!alias.value().empty())
+                {
+                    new_build.tags.push_back(alias.value());
+                }
+            }
+        }
         builds.push_back(std::move(new_build));
     }
 
@@ -56,12 +67,25 @@ std::optional<Build> find_build(const std::vector<Build>& builds, const std::str
     {
         if (character_id != build.character_id)
             continue;
-
         if (name == build.name || std::ranges::find(build.aliases, name) != build.aliases.end())
             return build;
     }
 
     return std::nullopt;
+}
+
+std::vector<Build> find_builds_by_tag(const std::vector<Build>& builds, const std::string& character_id,
+                                      const std::string& tag)
+{
+    std::vector<Build> matches;
+    for (const auto& build : builds)
+    {
+        if (character_id != build.character_id)
+            continue;
+        if (std::ranges::find(build.tags, tag) != build.tags.end())
+            matches.push_back(build);
+    }
+    return matches;
 }
 
 } // namespace genshin

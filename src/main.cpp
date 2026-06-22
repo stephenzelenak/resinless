@@ -80,9 +80,29 @@ int main(int argc, char* argv[])
     std::optional<Build> character_build = find_build(builds.value(), character->id, selected_build_name);
     if (!character_build)
     {
-        std::cerr << "Error: could not find build: \"" << selected_build_name << "\" for character: " << character_id
-                  << '\n';
-        return EXIT_FAILURE;
+        std::vector<Build> tag_matches = find_builds_by_tag(builds.value(), character->id, selected_build_name);
+        if (tag_matches.size() == 1)
+        {
+            character_build = tag_matches.front();
+            std::cout << "Matched tag \"" << selected_build_name << "\" -> " << character_build->name << '\n';
+        }
+        else if (tag_matches.empty())
+        {
+            std::cerr << "No build \"" << selected_build_name << "\" for " << character_id << ". Available builds:\n";
+            for (const auto& build : builds.value())
+            {
+                if (build.character_id == character->id)
+                    std::cerr << "  " << build.name << '\n';
+            }
+            return EXIT_FAILURE;
+        }
+        else // 2+ matches
+        {
+            std::cerr << "Did you mean:\n";
+            for (const auto& build : tag_matches)
+                std::cerr << "  " << build.name << '\n';
+            return EXIT_FAILURE;
+        }
     }
 
     // Check for weapon override
