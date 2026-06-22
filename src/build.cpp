@@ -85,6 +85,7 @@ std::vector<Build> find_builds_by_tag(const std::vector<Build>& builds, const st
         if (std::ranges::find(build.tags, tag) != build.tags.end())
             matches.push_back(build);
     }
+
     return matches;
 }
 

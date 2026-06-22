@@ -7,6 +7,8 @@
 #include "utils.h"
 
 #include <cstdint>
+#include <iomanip>
+#include <ios>
 #include <iostream>
 
 namespace genshin {
@@ -140,15 +142,18 @@ void print_character_stats(const Character& c)
     {
         std::cout << "Weapon: " << c.weapon->name << '\n';
     }
+    std::cout << std::fixed;
+    std::cout << std::setprecision(0);
     std::cout << "Max HP: " << computed.base_stats[StatType::hp] << '\n';
     std::cout << "ATK: " << computed.base_stats[StatType::atk] << '\n';
     std::cout << "DEF: " << computed.base_stats[StatType::def] << '\n';
     std::cout << "Elemental Mastery: " << computed.base_stats[StatType::elemental_mastery] << '\n';
-    std::cout << "Crit RATE% : " << computed.base_stats[StatType::crit_rate] << '\n';
-    std::cout << "Crit DMG% : " << computed.base_stats[StatType::crit_dmg] << '\n';
-    std::cout << "Energy Recharge% : " << computed.base_stats[StatType::energy_recharge] << '\n';
-    std::cout << "Elemental DMG Bonus% : " << elem_dmg << '\n';
-    std::cout << "Healing Bonus% : " << computed.base_stats[StatType::healing_bonus] << '\n';
+    std::cout << std::setprecision(1);
+    std::cout << "Crit RATE: " << computed.base_stats[StatType::crit_rate] << "%" << '\n';
+    std::cout << "Crit DMG: " << computed.base_stats[StatType::crit_dmg] << "%" << '\n';
+    std::cout << "Energy Recharge: " << computed.base_stats[StatType::energy_recharge] << "%" << '\n';
+    std::cout << "Elemental DMG Bonus: " << elem_dmg << "%" << '\n';
+    std::cout << "Healing Bonus: " << computed.base_stats[StatType::healing_bonus] << "%" << '\n';
 }
 
 } // namespace genshin
