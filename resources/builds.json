@@ -267,7 +267,7 @@
         {
             "character_id": "arlecchino",
             "name": "vaporize",
-            "weapon": "crimson_moon_s_semblance",
+            "weapon": "crimson_moons_semblance",
             "farm_set": "fragment_of_harmonic_whimsy",
             "stat_weights": {
                 "hp": 0,
@@ -302,7 +302,7 @@
         {
             "character_id": "arlecchino",
             "name": "melt",
-            "weapon": "crimson_moon_s_semblance",
+            "weapon": "crimson_moons_semblance",
             "farm_set": "fragment_of_harmonic_whimsy",
             "stat_weights": {
                 "hp": 0,
@@ -337,7 +337,7 @@
         {
             "character_id": "arlecchino",
             "name": "overload",
-            "weapon": "crimson_moon_s_semblance",
+            "weapon": "crimson_moons_semblance",
             "farm_set": "fragment_of_harmonic_whimsy",
             "stat_weights": {
                 "hp": 0,
@@ -372,7 +372,7 @@
         {
             "character_id": "baizhu",
             "name": "dendro_healer",
-            "weapon": "jadefall_s_splendor",
+            "weapon": "jadefalls_splendor",
             "farm_set": "deepwood_memories",
             "stat_weights": {
                 "hp": 0.2,
@@ -599,7 +599,7 @@
         {
             "character_id": "chasca",
             "name": "rainbow_hypercarry",
-            "weapon": "astral_vulture_s_crimson_plumage",
+            "weapon": "astral_vultures_crimson_plumage",
             "farm_set": "obsidian_codex",
             "stat_weights": {
                 "hp": 0,
@@ -732,7 +732,7 @@
         {
             "character_id": "citlali",
             "name": "melt_freeze_support",
-            "weapon": "starcaller_s_watch",
+            "weapon": "starcallers_watch",
             "farm_set": "scroll_of_the_hero_of_cinder_city",
             "stat_weights": {
                 "hp": 0,

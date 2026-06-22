@@ -21,7 +21,7 @@
         },
         {
             "name": "Astral Vulture's Crimson Plumage",
-            "id": "astral_vulture_s_crimson_plumage",
+            "id": "astral_vultures_crimson_plumage",
             "type": "bow",
             "rarity": 5,
             "base_atk": 608,
@@ -210,7 +210,7 @@
         },
         {
             "name": "King's Squire",
-            "id": "king_s_squire",
+            "id": "kings_squire",
             "type": "bow",
             "rarity": 4,
             "base_atk": 454,
@@ -228,7 +228,7 @@
         },
         {
             "name": "Mouun's Moon",
-            "id": "mouun_s_moon",
+            "id": "mouuns_moon",
             "type": "bow",
             "rarity": 4,
             "base_atk": 565,
@@ -255,7 +255,7 @@
         },
         {
             "name": "Rainbow Serpent's Rain Bow",
-            "id": "rainbow_serpent_s_rain_bow",
+            "id": "rainbow_serpents_rain_bow",
             "type": "bow",
             "rarity": 4,
             "base_atk": 510,
@@ -390,7 +390,7 @@
         },
         {
             "name": "Sharpshooter's Oath",
-            "id": "sharpshooter_s_oath",
+            "id": "sharpshooters_oath",
             "type": "bow",
             "rarity": 3,
             "base_atk": 401,
@@ -408,7 +408,7 @@
         },
         {
             "name": "Seasoned Hunter's Bow",
-            "id": "seasoned_hunter_s_bow",
+            "id": "seasoned_hunters_bow",
             "type": "bow",
             "rarity": 2,
             "base_atk": 243,
@@ -417,7 +417,7 @@
         },
         {
             "name": "Hunter's Bow",
-            "id": "hunter_s_bow",
+            "id": "hunters_bow",
             "type": "bow",
             "rarity": 1,
             "base_atk": 185,
@@ -471,7 +471,7 @@
         },
         {
             "name": "Jadefall's Splendor",
-            "id": "jadefall_s_splendor",
+            "id": "jadefalls_splendor",
             "type": "catalyst",
             "rarity": 5,
             "base_atk": 608,
@@ -543,7 +543,7 @@
         },
         {
             "name": "Starcaller's Watch",
-            "id": "starcaller_s_watch",
+            "id": "starcallers_watch",
             "type": "catalyst",
             "rarity": 5,
             "base_atk": 542,
@@ -876,7 +876,7 @@
         },
         {
             "name": "Apprentice's Notes",
-            "id": "apprentice_s_notes",
+            "id": "apprentices_notes",
             "type": "catalyst",
             "rarity": 1,
             "base_atk": 185,
@@ -1245,7 +1245,7 @@
         },
         {
             "name": "Old Merc's Pal",
-            "id": "old_merc_s_pal",
+            "id": "old_mercs_pal",
             "type": "claymore",
             "rarity": 2,
             "base_atk": 243,
@@ -1281,7 +1281,7 @@
         },
         {
             "name": "Crimson Moon's Semblance",
-            "id": "crimson_moon_s_semblance",
+            "id": "crimson_moons_semblance",
             "type": "polearm",
             "rarity": 5,
             "base_atk": 674,
@@ -1515,7 +1515,7 @@
         },
         {
             "name": "Prospector's Drill",
-            "id": "prospector_s_drill",
+            "id": "prospectors_drill",
             "type": "polearm",
             "rarity": 4,
             "base_atk": 565,
@@ -1524,7 +1524,7 @@
         },
         {
             "name": "Prospector's Shovel",
-            "id": "prospector_s_shovel",
+            "id": "prospectors_shovel",
             "type": "polearm",
             "rarity": 4,
             "base_atk": 510,
@@ -1560,7 +1560,7 @@
         },
         {
             "name": "Sacrificer's Staff",
-            "id": "sacrificer_s_staff",
+            "id": "sacrificers_staff",
             "type": "polearm",
             "rarity": 4,
             "base_atk": 620,
@@ -1578,7 +1578,7 @@
         },
         {
             "name": "Wavebreaker's Fin",
-            "id": "wavebreaker_s_fin",
+            "id": "wavebreakers_fin",
             "type": "polearm",
             "rarity": 4,
             "base_atk": 620,
@@ -1623,7 +1623,7 @@
         },
         {
             "name": "Beginner's Protector",
-            "id": "beginner_s_protector",
+            "id": "beginners_protector",
             "type": "polearm",
             "rarity": 1,
             "base_atk": 185,
@@ -1875,7 +1875,7 @@
         },
         {
             "name": "Lion's Roar",
-            "id": "lion_s_roar",
+            "id": "lions_roar",
             "type": "sword",
             "rarity": 4,
             "base_atk": 510,
@@ -1884,7 +1884,7 @@
         },
         {
             "name": "Moonweaver's Dawn",
-            "id": "moonweaver_s_dawn",
+            "id": "moonweavers_dawn",
             "type": "sword",
             "rarity": 4,
             "base_atk": 565,
@@ -1929,7 +1929,7 @@
         },
         {
             "name": "Serenity's Call",
-            "id": "serenity_s_call",
+            "id": "serenitys_call",
             "type": "sword",
             "rarity": 4,
             "base_atk": 454,
@@ -1983,7 +1983,7 @@
         },
         {
             "name": "The Dockhand's Assistant",
-            "id": "the_dockhand_s_assistant",
+            "id": "the_dockhands_assistant",
             "type": "sword",
             "rarity": 4,
             "base_atk": 510,
@@ -2073,7 +2073,7 @@
         },
         {
             "name": "Traveler's Handy Sword",
-            "id": "traveler_s_handy_sword",
+            "id": "travelers_handy_sword",
             "type": "sword",
             "rarity": 3,
             "base_atk": 448,
