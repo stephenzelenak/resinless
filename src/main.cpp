@@ -154,7 +154,7 @@ int main(int argc, char* argv[])
     print_character_stats(*character);
 
     // main farming loop
-    std::cout << "Running " << character->name << " (" << character_build->name << '\n';
+    std::cout << "Running " << character->name << " (" << character_build->name << ")" << '\n';
     for (size_t i = 0; i < number_of_runs; ++i)
     {
         std::array<std::optional<Artifact>, 2> artifact_drops = run_domain(*domain_to_run, resin_pool);
