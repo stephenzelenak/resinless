@@ -18,7 +18,6 @@
 #include <cstring>
 #include <iostream>
 #include <ostream>
-#include <sstream>
 #include <string>
 
 int main(int argc, char* argv[])
@@ -92,7 +91,9 @@ int main(int argc, char* argv[])
             for (const auto& build : builds.value())
             {
                 if (build.character_id == character->id)
+                {
                     std::cerr << "  " << build.name << '\n';
+                }
             }
             return EXIT_FAILURE;
         }
@@ -100,7 +101,9 @@ int main(int argc, char* argv[])
         {
             std::cerr << "Did you mean:\n";
             for (const auto& build : tag_matches)
+            {
                 std::cerr << "  " << build.name << '\n';
+            }
             return EXIT_FAILURE;
         }
     }
@@ -112,7 +115,9 @@ int main(int argc, char* argv[])
         if (i + 1 < argc)
         {
             if (strcmp(argv[i], "--weapon") == 0)
+            {
                 weapon_override = argv[(i + 1)];
+            }
         }
     }
 
@@ -181,7 +186,9 @@ int main(int argc, char* argv[])
         for (std::optional<Artifact>& drop : artifact_drops)
         {
             if (!drop)
+            {
                 continue;
+            }
 
             ArtifactSlot drop_slot = drop->slot;
             size_t slot_index = static_cast<size_t>(drop_slot);

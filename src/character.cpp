@@ -75,13 +75,21 @@ void equip_artifact(Character& c, Artifact a)
 static void apply_stat(Character& computed, const Character& c, double atk_base, StatType stat, double value)
 {
     if (stat == StatType::hp_percent)
+    {
         computed.base_stats[StatType::hp] += c.base_stats[StatType::hp] * (value / 100.0);
+    }
     else if (stat == StatType::atk_percent)
+    {
         computed.base_stats[StatType::atk] += atk_base * (value / 100.0);
+    }
     else if (stat == StatType::def_percent)
+    {
         computed.base_stats[StatType::def] += c.base_stats[StatType::def] * (value / 100.0);
+    }
     else
+    {
         computed.base_stats[stat] += value; // EM, CRIT Rate/DMG, ER, elem DMG — all additive
+    }
 }
 
 Character calculate_total_stats(const Character& c)
@@ -122,7 +130,9 @@ std::optional<Character> find_character_by_id(const std::vector<Character>& char
     for (const auto& character : characters)
     {
         if (character_id == character.id)
+        {
             return character;
+        }
     }
 
     return std::nullopt;

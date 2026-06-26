@@ -43,11 +43,15 @@ double score_build(const Character& character, const StatBlock& weights)
             score += score_artifact(*artifact, weights);
 
             if (artifact->main_stat == StatType::crit_rate)
+            {
                 artifact_crit_rate += artifact->main_stat_value;
+            }
             for (size_t i = 0; i < artifact->substat_count; ++i)
             {
                 if (artifact->substats[i].stat == StatType::crit_rate)
+                {
                     artifact_crit_rate += artifact->substats[i].value;
+                }
             }
         }
     }

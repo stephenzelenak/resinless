@@ -47,8 +47,11 @@ std::expected<uint16_t, std::string> find_set_index(const std::vector<ArtifactSe
     for (size_t i = 0; i < sets.size(); ++i)
     {
         if (set_id == sets[i].id)
+        {
             return static_cast<uint16_t>(i);
+        }
     }
+
     return std::unexpected("Set index not found for: " + set_id);
 }
 

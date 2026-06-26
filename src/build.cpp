@@ -66,9 +66,13 @@ std::optional<Build> find_build(const std::vector<Build>& builds, const std::str
     for (const auto& build : builds)
     {
         if (character_id != build.character_id)
+        {
             continue;
+        }
         if (name == build.name || std::ranges::find(build.aliases, name) != build.aliases.end())
+        {
             return build;
+        }
     }
 
     return std::nullopt;
@@ -81,9 +85,13 @@ std::vector<Build> find_builds_by_tag(const std::vector<Build>& builds, const st
     for (const auto& build : builds)
     {
         if (character_id != build.character_id)
+        {
             continue;
+        }
         if (std::ranges::find(build.tags, tag) != build.tags.end())
+        {
             matches.push_back(build);
+        }
     }
 
     return matches;

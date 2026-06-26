@@ -31,11 +31,15 @@ auto load_domains(const std::vector<ArtifactSet>& sets) -> std::expected<std::ve
         std::expected<uint16_t, std::string> drops_index1 = find_set_index(sets, drops1);
 
         if (!drops_index1)
+        {
             return std::unexpected(drops_index1.error());
+        }
 
         std::expected<uint16_t, std::string> drops_index2 = find_set_index(sets, drops2);
         if (!drops_index2)
+        {
             return std::unexpected(drops_index2.error());
+        }
 
         Domain new_domain = {.name = domain["name"],
                              .id = domain["id"],
@@ -72,7 +76,9 @@ std::optional<Domain> find_domain_by_set_id(const std::vector<Domain>& domains, 
     for (const auto& domain : domains)
     {
         if (set_id == domain.drop_table[0] || set_id == domain.drop_table[1])
+        {
             return domain;
+        }
     }
 
     return std::nullopt;

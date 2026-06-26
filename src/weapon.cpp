@@ -41,7 +41,9 @@ std::optional<Weapon> find_weapon_by_id(const std::vector<Weapon>& weapons, cons
     for (const auto& weapon : weapons)
     {
         if (weapon.id == weapon_id)
+        {
             return weapon;
+        }
     }
 
     return std::nullopt;
