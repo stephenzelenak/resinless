@@ -4,6 +4,7 @@
 
 #include <cassert>
 #include <cmath>
+#include <iostream>
 
 using namespace genshin;
 
@@ -59,6 +60,7 @@ void test_substat_distribution()
 int main()
 {
     test_substat_distribution();
+    std::cout << "All tests passed" << '\n';
     return 0;
 }
 

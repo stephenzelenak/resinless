@@ -68,6 +68,8 @@ endfunction()
 
 add_test_executable(score_test)
 add_test_executable(substat_distribution_test)
+add_test_executable(build_data_test)
+add_test_executable(find_builds_test)
 
 install(TARGETS resinless
     RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR}
