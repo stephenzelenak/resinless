@@ -202,7 +202,7 @@ int main(int argc, char* argv[])
 
             if (new_score > current_score)
             {
-                equip_artifact(*character, std::move(*drop));
+                equip_artifact(*character, *drop);
                 SZ_DBG("[Run %zu] Upgrade: %s (%.2f -> %.2f)", i, artifact_slot_to_string(drop_slot).c_str(),
                        current_score, new_score);
             }
@@ -213,11 +213,11 @@ int main(int argc, char* argv[])
         }
     }
 
-    for (size_t i = 0; i < character->artifact_slots.size(); ++i)
+    for (const auto& artifact_slot : character->artifact_slots)
     {
-        if (character->artifact_slots[i].has_value())
+        if (artifact_slot.has_value())
         {
-            print_artifact(character->artifact_slots[i].value());
+            print_artifact(artifact_slot.value());
         }
     }
 
