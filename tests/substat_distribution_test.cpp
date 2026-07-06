@@ -14,17 +14,20 @@ struct ExpectedCount
     size_t expected;
 };
 
-constexpr ExpectedCount expected_count[] = {{StatType::hp, 0},
-                                            {StatType::atk, 57764},
-                                            {StatType::def, 57764},
-                                            {StatType::hp_percent, 43214},
-                                            {StatType::atk_percent, 43214},
-                                            {StatType::def_percent, 43214},
-                                            {StatType::elemental_mastery, 43214},
-                                            {StatType::energy_recharge, 43214},
-                                            {StatType::crit_rate, 34201},
-                                            {StatType::crit_dmg, 34201}};
+// Expected substat counts for 100,000 five-star flowers
+// leveled to +20, based on known substat weights
+constexpr ExpectedCount expected_count[] = {{.stat = StatType::hp, .expected = 0},
+                                            {.stat = StatType::atk, .expected = 57764},
+                                            {.stat = StatType::def, .expected = 57764},
+                                            {.stat = StatType::hp_percent, .expected = 43214},
+                                            {.stat = StatType::atk_percent, .expected = 43214},
+                                            {.stat = StatType::def_percent, .expected = 43214},
+                                            {.stat = StatType::elemental_mastery, .expected = 43214},
+                                            {.stat = StatType::energy_recharge, .expected = 43214},
+                                            {.stat = StatType::crit_rate, .expected = 34201},
+                                            {.stat = StatType::crit_dmg, .expected = 34201}};
 
+// TEST: Generate 100,000 flowers and check each substat's frequency against the expected distribution
 void test_substat_distribution()
 {
     size_t i = 0;
