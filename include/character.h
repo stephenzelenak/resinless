@@ -1,6 +1,7 @@
 #pragma once
 
 #include "artifact.h"
+#include "artifact_set.h"
 #include "genshin_types.h"
 #include "weapon.h"
 
@@ -33,10 +34,11 @@ struct Character
 
 auto load_characters() -> std::expected<std::vector<Character>, std::string>;
 void equip_artifact(Character& c, Artifact a);
-Character calculate_total_stats(const Character& c);
+Character calculate_total_stats(const Character& c, const std::vector<ArtifactSet>& set_catalog);
 std::optional<Character> find_character_by_id(const std::vector<Character>& characters,
                                               const std::string& character_id);
-void print_character_stats(const Character& c);
+
+void print_character_stats(const Character& c, const std::vector<ArtifactSet>& set_catalog);
 
 } // namespace genshin
 

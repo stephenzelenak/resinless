@@ -1,6 +1,7 @@
 #include "character.h"
 
 #include "artifact.h"
+#include "artifact_set.h"
 #include "constants.h"
 #include "genshin_types.h"
 #include "json_loader.h"
@@ -10,6 +11,7 @@
 #include <iomanip>
 #include <ios>
 #include <iostream>
+#include <unordered_map>
 
 namespace genshin {
 
@@ -72,6 +74,20 @@ void equip_artifact(Character& c, Artifact a)
     c.artifact_slots[static_cast<uint8_t>(a.slot)] = a;
 }
 
+static std::unordered_map<uint16_t, int> count_equipped_sets(const Character& c)
+{
+    std::unordered_map<uint16_t, int> counts;
+    for (const auto& slot : c.artifact_slots)
+    {
+        if (slot.has_value())
+        {
+            counts[slot->set_index]++;
+        }
+    }
+
+    return counts;
+}
+
 static void apply_stat(Character& computed, const Character& c, double atk_base, StatType stat, double value)
 {
     if (stat == StatType::hp_percent)
@@ -92,7 +108,7 @@ static void apply_stat(Character& computed, const Character& c, double atk_base,
     }
 }
 
-Character calculate_total_stats(const Character& c)
+Character calculate_total_stats(const Character& c, const std::vector<ArtifactSet>& set_catalog)
 {
     Character computed = c;
 
@@ -120,6 +136,20 @@ Character calculate_total_stats(const Character& c)
         }
     }
 
+    const std::unordered_map<uint16_t, int> equipped_sets = count_equipped_sets(c);
+    for (const auto& [set_index, count] : equipped_sets)
+    {
+        const auto& set = set_catalog[set_index];
+        if (count >= 2 && set.two_pc_stats.has_value())
+        {
+            for (size_t i = 0; i <= static_cast<size_t>(StatType::physical_dmg); ++i)
+            {
+                const StatType stat = static_cast<StatType>(i);
+                apply_stat(computed, c, base_atk, stat, set.two_pc_stats.value()[stat]);
+            }
+        }
+    }
+
     apply_stat(computed, c, base_atk, c.ascension_stat.stat, c.ascension_stat.value);
 
     return computed;
@@ -138,9 +168,9 @@ std::optional<Character> find_character_by_id(const std::vector<Character>& char
     return std::nullopt;
 }
 
-void print_character_stats(const Character& c)
+void print_character_stats(const Character& c, const std::vector<ArtifactSet>& set_catalog)
 {
-    Character computed = calculate_total_stats(c);
+    Character computed = calculate_total_stats(c, set_catalog);
 
     double elem_dmg = computed.base_stats[StatType::pyro_dmg] + computed.base_stats[StatType::hydro_dmg] +
                       computed.base_stats[StatType::cryo_dmg] + computed.base_stats[StatType::electro_dmg] +

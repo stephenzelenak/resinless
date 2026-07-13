@@ -30,11 +30,11 @@ double score_artifact(const Artifact& artifact, const StatBlock& weights)
     return score;
 }
 
-double score_build(const Character& character, const StatBlock& weights)
+double score_build(const Character& character, const StatBlock& weights, const std::vector<ArtifactSet>& set_catalog)
 {
     double score = 0.0;
     double artifact_crit_rate = 0.0;
-    Character totals = calculate_total_stats(character);
+    Character totals = calculate_total_stats(character, set_catalog);
 
     for (const auto& artifact : character.artifact_slots)
     {

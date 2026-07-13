@@ -176,7 +176,7 @@ int main(int argc, char* argv[])
     }
 
     std::cout << "Starting simulation for character " << character->name << '\n';
-    print_character_stats(*character);
+    print_character_stats(*character, *artifact_sets);
 
     // main farming loop
     std::cout << "Running " << character->name << " (" << character_build->name << ")" << '\n';
@@ -196,9 +196,9 @@ int main(int argc, char* argv[])
 
             level_artifact_to_20(*drop);
 
-            double current_score = score_build(*character, character_build->stat_weights);
+            double current_score = score_build(*character, character_build->stat_weights, *artifact_sets);
             character->artifact_slots[slot_index] = *drop;
-            double new_score = score_build(*character, character_build->stat_weights);
+            double new_score = score_build(*character, character_build->stat_weights, *artifact_sets);
 
             if (new_score > current_score)
             {
@@ -221,7 +221,7 @@ int main(int argc, char* argv[])
         }
     }
 
-    print_character_stats(*character);
+    print_character_stats(*character, *artifact_sets);
 
     return 0;
 }

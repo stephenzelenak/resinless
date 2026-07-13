@@ -1,7 +1,9 @@
 #include "artifact_set.h"
 
 #include "constants.h"
+#include "genshin_types.h"
 #include "json_loader.h"
+#include "utils.h"
 
 namespace genshin {
 
@@ -32,10 +34,20 @@ auto load_artifact_sets() -> std::expected<std::vector<ArtifactSet>, std::string
             .name = artifact_set["name"],
             .id = artifact_set["id"],
             .rarities = artifact_set["rarity"],
-            .one_pc_bonus = get_optional_value_from_key(artifact_set, "1pc_bonus"),
-            .two_pc_bonus = get_optional_value_from_key(artifact_set, "2pc_bonus"),
-            .four_pc_bonus = get_optional_value_from_key(artifact_set, "4pc_bonus"),
+            .one_pc_bonus_text = get_optional_value_from_key(artifact_set, "1pc_bonus"),
+            .two_pc_bonus_text = get_optional_value_from_key(artifact_set, "2pc_bonus"),
+            .four_pc_bonus_text = get_optional_value_from_key(artifact_set, "4pc_bonus"),
+            .two_pc_stats = {},
         };
+        if (artifact_set.contains("2pc_stats"))
+        {
+            StatBlock stats;
+            for (const auto& [stat, value] : artifact_set["2pc_stats"].items())
+            {
+                stats[stat_type_from_string(stat)] = value;
+            }
+            new_artifact_set.two_pc_stats = stats;
+        }
         artifact_sets.push_back(std::move(new_artifact_set));
     }
 

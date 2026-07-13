@@ -2,6 +2,8 @@
 
 #include "artifact.h"
 
+#include "genshin_types.h"
+
 #include <expected>
 #include <optional>
 #include <vector>
@@ -13,9 +15,10 @@ struct ArtifactSet
     std::string name;
     std::string id;
     std::vector<Rarity> rarities;
-    std::optional<std::string> one_pc_bonus;
-    std::optional<std::string> two_pc_bonus;
-    std::optional<std::string> four_pc_bonus;
+    std::optional<std::string> one_pc_bonus_text;
+    std::optional<std::string> two_pc_bonus_text;
+    std::optional<std::string> four_pc_bonus_text;
+    std::optional<StatBlock> two_pc_stats;
 };
 
 auto load_artifact_sets() -> std::expected<std::vector<ArtifactSet>, std::string>;
