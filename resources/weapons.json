@@ -143,7 +143,7 @@
             "rarity": 4,
             "base_atk": 510,
             "secondary_stat": "elemental_mastery",
-            "secondary_stat_value": 165.38400000000001
+            "secondary_stat_value": 165
         },
         {
             "name": "Compound Bow",
@@ -341,7 +341,7 @@
             "rarity": 4,
             "base_atk": 510,
             "secondary_stat": "elemental_mastery",
-            "secondary_stat_value": 165.38400000000001
+            "secondary_stat_value": 165
         },
         {
             "name": "The Viridescent Hunt",
@@ -359,7 +359,7 @@
             "rarity": 4,
             "base_atk": 510,
             "secondary_stat": "elemental_mastery",
-            "secondary_stat_value": 165.38400000000001
+            "secondary_stat_value": 165
         },
         {
             "name": "Messenger",
@@ -377,7 +377,7 @@
             "rarity": 3,
             "base_atk": 448,
             "secondary_stat": "elemental_mastery",
-            "secondary_stat_value": 93.7176
+            "secondary_stat_value": 93
         },
         {
             "name": "Recurve Bow",
@@ -431,7 +431,7 @@
             "rarity": 5,
             "base_atk": 542,
             "secondary_stat": "elemental_mastery",
-            "secondary_stat_value": 264.61440000000005
+            "secondary_stat_value": 264
         },
         {
             "name": "Angelos' Heptades",
@@ -512,7 +512,7 @@
             "rarity": 5,
             "base_atk": 542,
             "secondary_stat": "elemental_mastery",
-            "secondary_stat_value": 264.61440000000005
+            "secondary_stat_value": 264
         },
         {
             "name": "Nocturne's Curtain Call",
@@ -524,7 +524,7 @@
             "secondary_stat_value": 88.2
         },
         {
-            "name": "eliquary of Truth",
+            "name": "Reliquary of Truth",
             "id": "reliquary_of_truth",
             "type": "catalyst",
             "rarity": 5,
@@ -548,7 +548,7 @@
             "rarity": 5,
             "base_atk": 542,
             "secondary_stat": "elemental_mastery",
-            "secondary_stat_value": 264.61440000000005
+            "secondary_stat_value": 264
         },
         {
             "name": "Sunny Morning Sleep-In",
@@ -557,7 +557,7 @@
             "rarity": 5,
             "base_atk": 542,
             "secondary_stat": "elemental_mastery",
-            "secondary_stat_value": 264.61440000000005
+            "secondary_stat_value": 264
         },
         {
             "name": "Surf's Up",
@@ -629,7 +629,7 @@
             "rarity": 4,
             "base_atk": 454,
             "secondary_stat": "elemental_mastery",
-            "secondary_stat_value": 220.512
+            "secondary_stat_value": 220
         },
         {
             "name": "Dawning Frost",
@@ -719,7 +719,7 @@
             "rarity": 4,
             "base_atk": 565,
             "secondary_stat": "elemental_mastery",
-            "secondary_stat_value": 110.256
+            "secondary_stat_value": 110
         },
         {
             "name": "Oathsworn Eye",
@@ -764,7 +764,7 @@
             "rarity": 4,
             "base_atk": 454,
             "secondary_stat": "elemental_mastery",
-            "secondary_stat_value": 220.512
+            "secondary_stat_value": 220
         },
         {
             "name": "Sacrificial Jade",
@@ -800,7 +800,7 @@
             "rarity": 4,
             "base_atk": 510,
             "secondary_stat": "elemental_mastery",
-            "secondary_stat_value": 165.38400000000001
+            "secondary_stat_value": 165
         },
         {
             "name": "Waveriding Whirl",
@@ -827,7 +827,7 @@
             "rarity": 3,
             "base_atk": 448,
             "secondary_stat": "elemental_mastery",
-            "secondary_stat_value": 93.7176
+            "secondary_stat_value": 93
         },
         {
             "name": "Magic Guide",
@@ -836,7 +836,7 @@
             "rarity": 3,
             "base_atk": 354,
             "secondary_stat": "elemental_mastery",
-            "secondary_stat_value": 187.4352
+            "secondary_stat_value": 187
         },
         {
             "name": "Otherworldly Story",
@@ -882,6 +882,15 @@
             "base_atk": 185,
             "secondary_stat": null,
             "secondary_stat_value": null
+        },
+        {
+            "name": "A Teaspoon of Transcendence",
+            "id": "a_teaspoon_of_transcendence",
+            "type": "claymore",
+            "rarity": 5,
+            "base_atk": 674,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 44.1
         },
         {
             "name": "A Thousand Blazing Suns",
@@ -1025,7 +1034,7 @@
             "rarity": 4,
             "base_atk": 510,
             "secondary_stat": "elemental_mastery",
-            "secondary_stat_value": 165.38400000000001
+            "secondary_stat_value": 165
         },
         {
             "name": "Forest Regalia",
@@ -1079,7 +1088,7 @@
             "rarity": 4,
             "base_atk": 565,
             "secondary_stat": "elemental_mastery",
-            "secondary_stat_value": 110.256
+            "secondary_stat_value": 110
         },
         {
             "name": "Makhaira Aquamarine",
@@ -1088,7 +1097,7 @@
             "rarity": 4,
             "base_atk": 510,
             "secondary_stat": "elemental_mastery",
-            "secondary_stat_value": 165.38400000000001
+            "secondary_stat_value": 165
         },
         {
             "name": "Master Key",
@@ -1124,7 +1133,7 @@
             "rarity": 4,
             "base_atk": 510,
             "secondary_stat": "elemental_mastery",
-            "secondary_stat_value": 165.38400000000001
+            "secondary_stat_value": 165
         },
         {
             "name": "Royal Greatsword",
@@ -1205,7 +1214,7 @@
             "rarity": 3,
             "base_atk": 354,
             "secondary_stat": "elemental_mastery",
-            "secondary_stat_value": 187.4352
+            "secondary_stat_value": 187
         },
         {
             "name": "Debate Club",
@@ -1439,7 +1448,7 @@
             "rarity": 4,
             "base_atk": 454,
             "secondary_stat": "elemental_mastery",
-            "secondary_stat_value": 220.512
+            "secondary_stat_value": 220
         },
         {
             "name": "Dragonspine Spear",
@@ -1475,7 +1484,7 @@
             "rarity": 4,
             "base_atk": 565,
             "secondary_stat": "elemental_mastery",
-            "secondary_stat_value": 110.256
+            "secondary_stat_value": 110
         },
         {
             "name": "Lithic Spear",
@@ -1502,7 +1511,7 @@
             "rarity": 4,
             "base_atk": 565,
             "secondary_stat": "elemental_mastery",
-            "secondary_stat_value": 110.256
+            "secondary_stat_value": 110
         },
         {
             "name": "Mountain-Bracing Bolt",
@@ -1673,7 +1682,7 @@
             "rarity": 5,
             "base_atk": 608,
             "secondary_stat": "elemental_mastery",
-            "secondary_stat_value": 198.46080000000003
+            "secondary_stat_value": 198
         },
         {
             "name": "Haran Geppaku Futsu",
@@ -1862,7 +1871,7 @@
             "rarity": 4,
             "base_atk": 510,
             "secondary_stat": "elemental_mastery",
-            "secondary_stat_value": 165.38400000000001
+            "secondary_stat_value": 165
         },
         {
             "name": "Kagotsurube Isshin",
@@ -1970,7 +1979,7 @@
             "rarity": 4,
             "base_atk": 620,
             "secondary_stat": "elemental_mastery",
-            "secondary_stat_value": 55.12794487200001
+            "secondary_stat_value": 55
         },
         {
             "name": "The Black Sword",
@@ -2006,7 +2015,7 @@
             "rarity": 4,
             "base_atk": 510,
             "secondary_stat": "elemental_mastery",
-            "secondary_stat_value": 165.38400000000001
+            "secondary_stat_value": 165
         },
         {
             "name": "Wolf-Fang",
@@ -2024,7 +2033,7 @@
             "rarity": 4,
             "base_atk": 510,
             "secondary_stat": "elemental_mastery",
-            "secondary_stat_value": 165.38400000000001
+            "secondary_stat_value": 165
         },
         {
             "name": "Cool Steel",
@@ -2042,7 +2051,7 @@
             "rarity": 3,
             "base_atk": 401,
             "secondary_stat": "elemental_mastery",
-            "secondary_stat_value": 140.5764
+            "secondary_stat_value": 140
         },
         {
             "name": "Fillet Blade",
