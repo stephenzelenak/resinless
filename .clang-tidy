@@ -1,10 +1,13 @@
 # Disabled checks and why:
-#   modernize-use-trailing-return-type  - style preference
-#   readability-magic-numbers           - too noisy while prototyping
-#   readability-identifier-length       - allow short names like i, x
-#   modernize-avoid-c-arrays            - C arrays are fine here
+#   modernize-use-trailing-return-type   - prefer conventional syntax, use trailing return types when it improves readability
+#   readability-magic-numbers            - too noisy while prototyping
+#   readability-identifier-length        - allow short names like i, x
+#   modernize-avoid-c-arrays             - C arrays are fine here
 #   bugprone-easily-swappable-parameters - fires constantly, low payoff
+#   modernize-use-std-print              - DBG() macro uses fprintf for C99/C++11 compatibility
+
 Checks: >
+    -*,
     clang-diagnostic-*,
     clang-analyzer-*,
     bugprone-*,
@@ -16,7 +19,11 @@ Checks: >
     -readability-identifier-length,
     -modernize-avoid-c-arrays,
     -bugprone-easily-swappable-parameters,
-    -readability-braces-around-statements
+    -modernize-use-std-print
+
+CheckOptions:
+    modernize-use-auto.MinTypeNameLength: '12'
+    readability-braces-around-statements.ShortStatementLines: '2'
 
 WarningsAsErrors: ''
 # Lint our own headers (flat in include/), but not include/third_party/**.
