@@ -74,7 +74,7 @@ void equip_artifact(Character& c, Artifact a)
     c.artifact_slots[static_cast<uint8_t>(a.slot)] = a;
 }
 
-static std::unordered_map<uint16_t, int> count_equipped_sets(const Character& c)
+static std::unordered_map<uint16_t, int> count_set_pieces(const Character& c)
 {
     std::unordered_map<uint16_t, int> counts;
     for (const auto& slot : c.artifact_slots)
@@ -126,7 +126,6 @@ Character calculate_total_stats(const Character& c, const std::vector<ArtifactSe
         {
             // Main stat
             apply_stat(computed, c, base_atk, artifact->main_stat, artifact->main_stat_value);
-
             // Substats
             for (uint8_t i = 0; i < artifact->substat_count; ++i)
             {
@@ -136,13 +135,13 @@ Character calculate_total_stats(const Character& c, const std::vector<ArtifactSe
         }
     }
 
-    const std::unordered_map<uint16_t, int> equipped_sets = count_equipped_sets(c);
-    for (const auto& [set_index, count] : equipped_sets)
+    const std::unordered_map<uint16_t, int> set_piece_counts = count_set_pieces(c);
+    for (const auto& [set_index, count] : set_piece_counts)
     {
         const auto& set = set_catalog[set_index];
         if (count >= 2 && set.two_pc_stats.has_value())
         {
-            for (size_t i = 0; i <= static_cast<size_t>(StatType::physical_dmg); ++i)
+            for (size_t i = 0; i < static_cast<size_t>(StatType::count); ++i)
             {
                 const StatType stat = static_cast<StatType>(i);
                 apply_stat(computed, c, base_atk, stat, set.two_pc_stats.value()[stat]);

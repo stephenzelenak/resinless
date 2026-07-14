@@ -155,6 +155,7 @@ static int get_substat_weight(StatType stat)
     case StatType::physical_dmg:
     case StatType::healing_bonus:
     case StatType::none:
+    case StatType::count:
         break;
     }
     throw std::runtime_error("Invalid substat type.");
@@ -506,6 +507,7 @@ std::array<double, 4> get_substat_values(StatType stat)
     case StatType::physical_dmg:
     case StatType::healing_bonus:
     case StatType::none:
+    case StatType::count:
         break;
     }
     throw std::runtime_error("Invalid substat type.");

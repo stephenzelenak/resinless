@@ -55,12 +55,14 @@ enum class StatType : uint8_t
     anemo_dmg,
     geo_dmg,
     dendro_dmg,
-    physical_dmg
+    physical_dmg,
+
+    count
 };
 
 struct StatBlock
 {
-    std::array<double, static_cast<size_t>(StatType::physical_dmg) + 1> stats{};
+    std::array<double, static_cast<size_t>(StatType::count)> stats{};
 
     double& operator[](StatType s)
     {
