@@ -1,7 +1,6 @@
 #pragma once
 
 #include "artifact.h"
-
 #include "genshin_types.h"
 
 #include <expected>
