@@ -1,9 +1,11 @@
 #include "score.h"
 #include "artifact.h"
+#include "artifact_set.h"
 #include "character.h"
 #include "genshin_types.h"
 
 #include <algorithm>
+#include <unordered_map>
 
 namespace genshin {
 
@@ -52,6 +54,42 @@ double score_build(const Character& character, const StatBlock& weights, const s
                 {
                     artifact_crit_rate += artifact->substats[i].value;
                 }
+            }
+        }
+    }
+
+    std::unordered_map<uint16_t, int> set_pieces = count_set_pieces(character);
+    for (const auto& [set_index, pieces] : set_pieces)
+    {
+        if (pieces < 2)
+        {
+            continue;
+        }
+
+        const ArtifactSet& set = set_catalog[set_index];
+        if (!set.two_pc_stats)
+        {
+            continue;
+        }
+
+        const StatBlock& two_pc_stats = *set.two_pc_stats;
+
+        for (size_t i = 0; i < static_cast<size_t>(StatType::count); ++i)
+        {
+            const StatType stat = static_cast<StatType>(i);
+            const double value = two_pc_stats[stat];
+            if (value == 0.0)
+            {
+                continue;
+            }
+            if (is_substat(stat))
+            {
+                double max_roll = get_substat_values(stat)[3];
+                score += (value / max_roll) * weights[stat];
+            }
+            else
+            {
+                score += (weights[stat] * value / get_main_stat_value(Rarity::five_star, stat, 20)) * MAIN_STAT_SCALE;
             }
         }
     }

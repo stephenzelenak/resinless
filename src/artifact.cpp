@@ -39,6 +39,11 @@ static constexpr StatType all_substats[] = {StatType::hp,
                                             StatType::crit_rate,
                                             StatType::crit_dmg};
 
+bool is_substat(StatType stat)
+{
+    return std::ranges::find(all_substats, stat) != std::end(all_substats);
+}
+
 // Each weights array must stay in the same order as its corresponding pool array
 static constexpr double sands_main_stat_weights[] = {26.68, 26.68, 26.68, 10.0, 10.0};
 static constexpr double goblet_main_stat_weights[] = {19.25, 19.25, 19.25, 2.5, 5, 5, 5, 5, 5, 5, 5, 5};

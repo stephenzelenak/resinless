@@ -59,6 +59,7 @@ void print_artifact(const Artifact& artifact);
 
 double get_main_stat_value(Rarity r, StatType stat, uint8_t level);
 
+bool is_substat(StatType stat);
 std::array<double, 4> get_substat_values(StatType stat);
 SubstatRoll roll_substat_value(StatType stat);
 

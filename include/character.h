@@ -9,6 +9,7 @@
 #include <expected>
 #include <optional>
 #include <string>
+#include <unordered_map>
 #include <vector>
 
 namespace genshin {
@@ -34,6 +35,7 @@ struct Character
 
 auto load_characters() -> std::expected<std::vector<Character>, std::string>;
 void equip_artifact(Character& c, Artifact a);
+std::unordered_map<uint16_t, int> count_set_pieces(const Character& c);
 Character calculate_total_stats(const Character& c, const std::vector<ArtifactSet>& set_catalog);
 std::optional<Character> find_character_by_id(const std::vector<Character>& characters,
                                               const std::string& character_id);

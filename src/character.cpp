@@ -74,7 +74,7 @@ void equip_artifact(Character& c, Artifact a)
     c.artifact_slots[static_cast<uint8_t>(a.slot)] = a;
 }
 
-static std::unordered_map<uint16_t, int> count_set_pieces(const Character& c)
+std::unordered_map<uint16_t, int> count_set_pieces(const Character& c)
 {
     std::unordered_map<uint16_t, int> counts;
     for (const auto& slot : c.artifact_slots)

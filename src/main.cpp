@@ -4,6 +4,7 @@
 #include "character.h"
 #include "constants.h"
 #include "domain.h"
+#include "genshin_types.h"
 #include "resin.h"
 
 #include "score.h"

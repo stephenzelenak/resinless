@@ -1,3 +1,5 @@
+#include "artifact_set.h"
+#include "character.h"
 #include "score.h"
 
 #include "artifact.h"
@@ -65,6 +67,122 @@ void test_max_main_stat_scores_exactly_main_stat_scale()
     weights[StatType::electro_dmg] = 1.0;
 
     assert(approx(score_artifact(a, weights), MAIN_STAT_SCALE));
+}
+
+// TEST: A build with a two-piece bonus should score higher than an identical build without a bonus,
+// assumming the character's stat weights prefer the two-piece bonus effect
+void test_2pc_bonus_scores_higher()
+{
+    constexpr int SET_2PC_BONUS = 0;
+    constexpr int SET_NO_BONUS = 1;
+
+    Character keqing = {};
+    ArtifactSet set_two_pc = {};
+    ArtifactSet set_no_bonus = {};
+
+    StatBlock weights = {};
+    weights[StatType::electro_dmg] = 1.0;
+
+    StatBlock tf_bonus;
+    tf_bonus[StatType::electro_dmg] = 15;
+
+    set_two_pc.two_pc_stats = tf_bonus;
+
+    std::vector<ArtifactSet> test_sets;
+    test_sets.push_back(set_two_pc);
+    test_sets.push_back(set_no_bonus);
+
+    Artifact flower = {.substats = {},
+                       .set_index = SET_2PC_BONUS,
+                       .rarity = Rarity::five_star,
+                       .slot = ArtifactSlot::flower,
+                       .main_stat = StatType::hp};
+    Artifact feather = {.substats = {},
+                        .set_index = SET_2PC_BONUS,
+                        .rarity = Rarity::five_star,
+                        .slot = ArtifactSlot::feather,
+                        .main_stat = StatType::atk};
+
+    equip_artifact(keqing, flower);
+    equip_artifact(keqing, feather);
+
+    double score_pair_active = score_build(keqing, weights, test_sets);
+
+    keqing.artifact_slots[static_cast<uint8_t>(ArtifactSlot::flower)]->set_index = SET_NO_BONUS;
+    double score_pair_broken = score_build(keqing, weights, test_sets);
+
+    keqing.artifact_slots[static_cast<uint8_t>(ArtifactSlot::feather)]->set_index = SET_NO_BONUS;
+    double score_pair_unmodeled = score_build(keqing, weights, test_sets);
+
+    assert(score_pair_active > score_pair_unmodeled);
+    assert(score_pair_active - score_pair_unmodeled ==
+           15.0 / get_main_stat_value(Rarity::five_star, StatType::electro_dmg, 20) * MAIN_STAT_SCALE);
+    assert(score_pair_broken == score_pair_unmodeled);
+}
+
+// TEST: A build with high stats and no two-piece bonus should out-score a bad build with a two-piece bonus
+void test_raw_stats_outweigh_2pc_bonus_effect()
+{
+    constexpr int SET_2PC_BONUS = 0;
+    constexpr int SET_NO_BONUS = 1;
+
+    Character keqing = {};
+    ArtifactSet set_two_pc = {};
+    ArtifactSet set_no_bonus = {};
+
+    StatBlock weights = {};
+    weights[StatType::electro_dmg] = 1.0;
+    weights[StatType::crit_dmg] = 1.0;
+
+    StatBlock tf_bonus;
+    tf_bonus[StatType::electro_dmg] = 15;
+
+    set_two_pc.two_pc_stats = tf_bonus;
+
+    std::vector<ArtifactSet> test_sets = {};
+    test_sets.push_back(set_two_pc);
+    test_sets.push_back(set_no_bonus);
+
+    Affix high_substat = {.value = 30, .stat = StatType::crit_dmg};
+    Affix low_substat = {.value = 5, .stat = StatType::crit_dmg};
+
+    Artifact feather_two_pc = {.substats = {low_substat},
+                               .set_index = SET_2PC_BONUS,
+                               .rarity = Rarity::five_star,
+                               .slot = ArtifactSlot::feather,
+                               .main_stat = StatType::atk,
+                               .substat_count = 1};
+
+    Artifact goblet_two_pc = {.substats = {low_substat},
+                              .set_index = SET_2PC_BONUS,
+                              .rarity = Rarity::five_star,
+                              .slot = ArtifactSlot::goblet,
+                              .main_stat = StatType::electro_dmg,
+                              .substat_count = 1};
+
+    Artifact feather_no_bonus = {.substats = {low_substat},
+                                 .set_index = SET_NO_BONUS,
+                                 .rarity = Rarity::five_star,
+                                 .slot = ArtifactSlot::feather,
+                                 .main_stat = StatType::atk,
+                                 .substat_count = 1};
+
+    Artifact goblet_no_bonus = {.substats = {high_substat},
+                                .set_index = SET_NO_BONUS,
+                                .rarity = Rarity::five_star,
+                                .slot = ArtifactSlot::goblet,
+                                .main_stat = StatType::electro_dmg,
+                                .substat_count = 1};
+
+    equip_artifact(keqing, feather_two_pc);
+    equip_artifact(keqing, goblet_two_pc);
+    double two_pc_score = score_build(keqing, weights, test_sets);
+
+    equip_artifact(keqing, feather_no_bonus);
+    equip_artifact(keqing, goblet_no_bonus);
+    double no_bonus_score = score_build(keqing, weights, test_sets);
+
+    assert(no_bonus_score > two_pc_score);
 }
 
 // TEST: Known game data for max 5* stat rolls
@@ -176,6 +294,8 @@ int main()
     test_one_max_substat_scores_exactly_one();
     test_zero_weights_scores_zero();
     test_max_main_stat_scores_exactly_main_stat_scale();
+    test_2pc_bonus_scores_higher();
+    test_raw_stats_outweigh_2pc_bonus_effect();
     test_known_game_values();
     test_crit_roll_score_equally();
     test_artifact_main_stat_preference();
