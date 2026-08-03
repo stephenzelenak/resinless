@@ -139,13 +139,16 @@ Character calculate_total_stats(const Character& c, const std::vector<ArtifactSe
     for (const auto& [set_index, count] : set_piece_counts)
     {
         const auto& set = set_catalog[set_index];
-        if (count >= 2 && set.two_pc_stats.has_value())
+        if (count < 2 || !set.two_pc_stats.has_value())
         {
-            for (size_t i = 0; i < static_cast<size_t>(StatType::count); ++i)
-            {
-                const StatType stat = static_cast<StatType>(i);
-                apply_stat(computed, c, base_atk, stat, set.two_pc_stats.value()[stat]);
-            }
+            continue;
+        }
+
+        const auto& two_pc_stats = *set.two_pc_stats;
+        for (size_t i = 0; i < static_cast<size_t>(StatType::count); ++i)
+        {
+            const StatType stat = static_cast<StatType>(i);
+            apply_stat(computed, c, base_atk, stat, two_pc_stats[stat]);
         }
     }
 

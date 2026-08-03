@@ -40,20 +40,22 @@ double score_build(const Character& character, const StatBlock& weights, const s
 
     for (const auto& artifact : character.artifact_slots)
     {
-        if (artifact.has_value())
+        if (!artifact.has_value())
         {
-            score += score_artifact(*artifact, weights);
+            continue;
+        }
 
-            if (artifact->main_stat == StatType::crit_rate)
+        score += score_artifact(*artifact, weights);
+
+        if (artifact->main_stat == StatType::crit_rate)
+        {
+            artifact_crit_rate += artifact->main_stat_value;
+        }
+        for (size_t i = 0; i < artifact->substat_count; ++i)
+        {
+            if (artifact->substats[i].stat == StatType::crit_rate)
             {
-                artifact_crit_rate += artifact->main_stat_value;
-            }
-            for (size_t i = 0; i < artifact->substat_count; ++i)
-            {
-                if (artifact->substats[i].stat == StatType::crit_rate)
-                {
-                    artifact_crit_rate += artifact->substats[i].value;
-                }
+                artifact_crit_rate += artifact->substats[i].value;
             }
         }
     }
