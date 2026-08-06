@@ -7,6 +7,7 @@
 #include "json_loader.h"
 #include "utils.h"
 
+#include <cinttypes>
 #include <cstdint>
 #include <iomanip>
 #include <ios>
@@ -179,11 +180,42 @@ void print_character_stats(const Character& c, const std::vector<ArtifactSet>& s
                       computed.base_stats[StatType::anemo_dmg] + computed.base_stats[StatType::geo_dmg] +
                       computed.base_stats[StatType::dendro_dmg] + computed.base_stats[StatType::physical_dmg];
 
+    const auto equipped_sets = count_set_pieces(c);
+
     std::cout << "===" << computed.name << "===" << '\n';
     if (c.weapon)
     {
         std::cout << "Weapon: " << c.weapon->name << '\n';
     }
+    for (const auto& [set_index, count] : equipped_sets)
+    {
+        if (count < 2)
+        {
+            continue;
+        }
+        const auto& set = set_catalog[set_index];
+        const auto& two_pc_stats = set.two_pc_stats;
+        if (two_pc_stats.has_value())
+        {
+            std::cout << set.name << " (" << count << " pieces) 2pc active" << '\n';
+            for (size_t i = 0; i < static_cast<size_t>(StatType::count); ++i)
+            {
+                const StatType stat = static_cast<StatType>(i);
+                const double value = two_pc_stats.value()[stat];
+                if (value > 0.0)
+                {
+                    std::string stat_name = stat_type_to_string(stat);
+                    std::cout << "  " << stat_name << ": +" << value << '\n';
+                }
+            }
+        }
+        else
+        {
+            std::cout << set.name << " (" << count << " pieces)" << " (not modeled)" << '\n';
+        }
+    }
+    const std::ios_base::fmtflags saved_flags = std::cout.flags();
+    const std::streamsize saved_precision = std::cout.precision();
     std::cout << std::fixed;
     std::cout << std::setprecision(0);
     std::cout << "Max HP: " << computed.base_stats[StatType::hp] << '\n';
@@ -196,6 +228,8 @@ void print_character_stats(const Character& c, const std::vector<ArtifactSet>& s
     std::cout << "Energy Recharge: " << computed.base_stats[StatType::energy_recharge] << "%" << '\n';
     std::cout << "Elemental DMG Bonus: " << elem_dmg << "%" << '\n';
     std::cout << "Healing Bonus: " << computed.base_stats[StatType::healing_bonus] << "%" << '\n';
+    std::cout.flags(saved_flags);
+    std::cout.precision(saved_precision);
 }
 
 } // namespace genshin
