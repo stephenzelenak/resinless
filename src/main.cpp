@@ -180,6 +180,7 @@ int main(int argc, char* argv[])
     catch (const Error& e)
     {
         std::cerr << "Error: " << e.what() << '\n';
+        std::cerr << e.trace() << '\n';
         return EXIT_FAILURE;
     }
     catch (const std::exception& e)

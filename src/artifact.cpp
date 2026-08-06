@@ -1,5 +1,6 @@
 #include "artifact.h"
 
+#include "error.h"
 #include "genshin_types.h"
 #include "rng.h"
 #include "utils.h"
@@ -163,7 +164,7 @@ static int get_substat_weight(StatType stat)
     case StatType::count:
         break;
     }
-    throw std::runtime_error("Invalid substat type.");
+    throw Error("Invalid substat type");
 }
 
 static std::array<StatType, 10> build_substat_pool(const Artifact& a, size_t& out_size)
@@ -515,7 +516,7 @@ std::array<double, 4> get_substat_values(StatType stat)
     case StatType::count:
         break;
     }
-    throw std::runtime_error("Invalid substat type.");
+    throw Error("Invalid substat type");
 }
 
 SubstatRoll roll_substat_value(StatType stat)

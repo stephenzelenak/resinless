@@ -1,9 +1,11 @@
 #include "artifact.h"
 
+#include "error.h"
 #include "genshin_types.h"
 
 #include <cassert>
 #include <cmath>
+#include <cstdlib>
 #include <iostream>
 
 using namespace genshin;
@@ -62,8 +64,22 @@ void test_substat_distribution()
 
 int main()
 {
-    test_substat_distribution();
-    std::cout << "All tests passed" << '\n';
+    try
+    {
+        test_substat_distribution();
+        std::cout << "All tests passed" << '\n';
+    }
+    catch (const Error& e)
+    {
+        std::cerr << "Error: " << e.what() << '\n';
+        std::cerr << e.trace() << '\n';
+        return EXIT_FAILURE;
+    }
+    catch (const std::exception& e)
+    {
+        std::cerr << "Unexpected error: " << e.what() << '\n';
+        return EXIT_FAILURE;
+    }
     return 0;
 }
 

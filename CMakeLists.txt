@@ -27,6 +27,10 @@ target_link_libraries(resinless PRIVATE
     resinless_core
 )
 
+if(NOT MSVC)
+    target_link_libraries(resinless_core PUBLIC stdc++exp)
+endif()
+
 set_target_properties(resinless resinless_core PROPERTIES
     CXX_STANDARD 23
     CXX_STANDARD_REQUIRED ON

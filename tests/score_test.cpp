@@ -1,12 +1,13 @@
+#include "artifact.h"
 #include "artifact_set.h"
 #include "character.h"
-#include "score.h"
-
-#include "artifact.h"
+#include "error.h"
 #include "genshin_types.h"
+#include "score.h"
 
 #include <cassert>
 #include <cmath>
+#include <cstdlib>
 #include <iostream>
 
 using namespace genshin;
@@ -291,15 +292,29 @@ void test_main_stats_rank_by_weight()
 
 int main()
 {
-    test_one_max_substat_scores_exactly_one();
-    test_zero_weights_scores_zero();
-    test_max_main_stat_scores_exactly_main_stat_scale();
-    test_2pc_bonus_scores_higher();
-    test_raw_stats_outweigh_2pc_bonus_effect();
-    test_known_game_values();
-    test_crit_roll_score_equally();
-    test_artifact_main_stat_preference();
-    test_main_stats_rank_by_weight();
+    try
+    {
+        test_one_max_substat_scores_exactly_one();
+        test_zero_weights_scores_zero();
+        test_max_main_stat_scores_exactly_main_stat_scale();
+        test_2pc_bonus_scores_higher();
+        test_raw_stats_outweigh_2pc_bonus_effect();
+        test_known_game_values();
+        test_crit_roll_score_equally();
+        test_artifact_main_stat_preference();
+        test_main_stats_rank_by_weight();
+    }
+    catch (const Error& e)
+    {
+        std::cerr << "Error: " << e.what() << '\n';
+        std::cerr << e.trace() << '\n';
+        return EXIT_FAILURE;
+    }
+    catch (const std::exception& e)
+    {
+        std::cerr << "Unexpected error: " << e.what() << '\n';
+        return EXIT_FAILURE;
+    }
     std::cout << "All tests passed" << '\n';
     return 0;
 }

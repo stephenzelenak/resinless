@@ -2,6 +2,7 @@
 
 #include <expected>
 #include <optional>
+#include <stacktrace>
 #include <stdexcept>
 #include <string>
 #include <string_view>
@@ -11,7 +12,17 @@ namespace genshin {
 class Error : public std::runtime_error
 {
 public:
-    using std::runtime_error::runtime_error;
+    explicit Error(std::string_view message)
+        : std::runtime_error(std::string(message)), stacktrace_(std::stacktrace::current(1))
+    {}
+
+    [[nodiscard]] const std::stacktrace& trace() const noexcept
+    {
+        return stacktrace_;
+    }
+
+private:
+    std::stacktrace stacktrace_;
 };
 
 inline void ensure(bool condition, std::string_view message)
