@@ -9,9 +9,7 @@
 
 #include <cinttypes>
 #include <cstdint>
-#include <iomanip>
-#include <ios>
-#include <iostream>
+#include <print>
 #include <unordered_map>
 
 namespace genshin {
@@ -182,10 +180,10 @@ void print_character_stats(const Character& c, const std::vector<ArtifactSet>& s
 
     const auto equipped_sets = count_set_pieces(c);
 
-    std::cout << "===" << computed.name << "===" << '\n';
+    std::println("=== {} ===", computed.name);
     if (c.weapon)
     {
-        std::cout << "Weapon: " << c.weapon->name << '\n';
+        std::println("Weapon: {}", c.weapon->name);
     }
     for (const auto& [set_index, count] : equipped_sets)
     {
@@ -197,7 +195,7 @@ void print_character_stats(const Character& c, const std::vector<ArtifactSet>& s
         const auto& two_pc_stats = set.two_pc_stats;
         if (two_pc_stats.has_value())
         {
-            std::cout << set.name << " (" << count << " pieces) 2pc active" << '\n';
+            std::println("{} ({} pieces), 2pc active", set.name, count);
             for (size_t i = 0; i < static_cast<size_t>(StatType::count); ++i)
             {
                 const StatType stat = static_cast<StatType>(i);
@@ -205,31 +203,24 @@ void print_character_stats(const Character& c, const std::vector<ArtifactSet>& s
                 if (value > 0.0)
                 {
                     std::string stat_name = stat_type_to_string(stat);
-                    std::cout << "  " << stat_name << ": +" << value << '\n';
+                    std::println("  {}: {:+.1f}", stat_name, value);
                 }
             }
         }
         else
         {
-            std::cout << set.name << " (" << count << " pieces)" << " (not modeled)" << '\n';
+            std::println("{} ({} pieces) (not modeled)", set.name, count);
         }
     }
-    const std::ios_base::fmtflags saved_flags = std::cout.flags();
-    const std::streamsize saved_precision = std::cout.precision();
-    std::cout << std::fixed;
-    std::cout << std::setprecision(0);
-    std::cout << "Max HP: " << computed.base_stats[StatType::hp] << '\n';
-    std::cout << "ATK: " << computed.base_stats[StatType::atk] << '\n';
-    std::cout << "DEF: " << computed.base_stats[StatType::def] << '\n';
-    std::cout << "Elemental Mastery: " << computed.base_stats[StatType::elemental_mastery] << '\n';
-    std::cout << std::setprecision(1);
-    std::cout << "Crit RATE: " << computed.base_stats[StatType::crit_rate] << "%" << '\n';
-    std::cout << "Crit DMG: " << computed.base_stats[StatType::crit_dmg] << "%" << '\n';
-    std::cout << "Energy Recharge: " << computed.base_stats[StatType::energy_recharge] << "%" << '\n';
-    std::cout << "Elemental DMG Bonus: " << elem_dmg << "%" << '\n';
-    std::cout << "Healing Bonus: " << computed.base_stats[StatType::healing_bonus] << "%" << '\n';
-    std::cout.flags(saved_flags);
-    std::cout.precision(saved_precision);
+    std::println("Max HP: {:.0f}", computed.base_stats[StatType::hp]);
+    std::println("ATK: {:.0f}", computed.base_stats[StatType::atk]);
+    std::println("DEF: {:.0f}", computed.base_stats[StatType::def]);
+    std::println("Elemental Mastery: {:.0f}", computed.base_stats[StatType::elemental_mastery]);
+    std::println("Crit RATE: {:.1f}%", computed.base_stats[StatType::crit_rate]);
+    std::println("Crit DMG: {:.1f}%", computed.base_stats[StatType::crit_dmg]);
+    std::println("Energy Recharge: {:.1f}%", computed.base_stats[StatType::energy_recharge]);
+    std::println("Elemental DMG Bonus: {:.1f}%", elem_dmg);
+    std::println("Healing Bonus: {:.1f}%", computed.base_stats[StatType::healing_bonus]);
 }
 
 } // namespace genshin

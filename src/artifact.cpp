@@ -11,8 +11,8 @@
 #include <array>
 #include <cstddef>
 #include <cstdint>
-#include <iostream>
 #include <iterator>
+#include <print>
 #include <random>
 #include <string>
 
@@ -444,32 +444,30 @@ void level_artifact_to_20(Artifact& a)
 
 void print_artifact(const Artifact& artifact, const std::vector<ArtifactSet>& set_catalog)
 {
-    std::cout << "=== " << artifact_slot_to_string(artifact.slot) << " ===\n";
-    std::cout << "Rarity: " << (int)artifact.rarity << "*\n";
-    std::cout << "Level: +" << (int)artifact.level << "\n";
-    std::cout << "Main Stat: " << stat_type_to_string(artifact.main_stat) << " " << artifact.main_stat_value << '\n';
-    std::cout << "Set: " << set_catalog[artifact.set_index].name << '\n';
+    std::println("=== {} ===", artifact_slot_to_string(artifact.slot));
+    std::println("Rarity: {}*", (int)artifact.rarity);
+    std::println("Level: +{}", (int)artifact.level);
+    std::println("Main Stat: {} {}", stat_type_to_string(artifact.main_stat), artifact.main_stat_value);
+    std::println("Set: {}", set_catalog[artifact.set_index].name);
 
     for (size_t i = 0; i < artifact.substat_count; ++i)
     {
         if (artifact.substats[i].stat == StatType::crit_rate || artifact.substats[i].stat == StatType::crit_dmg)
         {
             double crit_value = calculate_crit_value(artifact);
-            std::cout << "CRIT value: " << crit_value << '\n';
+            std::println("CRIT value: {}", crit_value);
             break;
         }
     }
 
-    std::cout << "Substats:\n";
+    std::println("Substats:");
 
     for (size_t i = 0; i < artifact.substat_count; ++i)
     {
         const Affix& substat = artifact.substats[i];
-        std::cout << "  " << stat_type_to_string(substat.stat) << " " << substat.value << " ("
-                  << (int)substat.roll_count << " rolls)\n";
+        std::println("  {} {} ({} rolls)", stat_type_to_string(substat.stat), substat.value, (int)substat.roll_count);
     }
-
-    std::cout << '\n';
+    std::println();
 }
 
 // Returns substat roll values by substat and RollQuality: low, mid_low, mid_high, high

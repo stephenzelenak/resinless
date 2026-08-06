@@ -18,8 +18,8 @@
 #include <cstdint>
 #include <cstdlib>
 #include <cstring>
-#include <iostream>
 #include <ostream>
+#include <print>
 #include <string>
 
 int main(int argc, char* argv[])
@@ -30,13 +30,13 @@ int main(int argc, char* argv[])
     {
         if (argc > 1 && strcmp(argv[1], "-v") == 0)
         {
-            std::cout << "resinless " << RESINLESS_VERSION << '\n';
+            std::println("resinless {}", RESINLESS_VERSION);
             return EXIT_SUCCESS;
         }
 
         if (argc < 4)
         {
-            std::cerr << "Usage: " << argv[0] << " [character_id] [build] [number of runs]" << '\n';
+            std::println(stderr, "Usage: {} [character_id] [build] [number of runs]", argv[0]);
             return EXIT_FAILURE;
         }
 
@@ -61,27 +61,27 @@ int main(int argc, char* argv[])
             if (tag_matches.size() == 1)
             {
                 character_build = tag_matches.front();
-                std::cout << "Matched tag \"" << selected_build_name << "\" -> " << character_build->name << '\n';
+                std::println("Matched tag \"{}\" -> {}", selected_build_name, character_build->name);
             }
             else if (tag_matches.empty())
             {
-                std::cerr << "No build \"" << selected_build_name << "\" for " << character_id
-                          << ". Available builds:\n";
+                std::println(stderr, "No build \"{}\" for {}", selected_build_name, character_id);
+                std::println(stderr, "Available builds:");
                 for (const auto& build : builds)
                 {
                     if (build.character_id == character.id)
                     {
-                        std::cerr << "  " << build.name << '\n';
+                        std::println(stderr, "  {}", build.name);
                     }
                 }
                 return EXIT_FAILURE;
             }
             else // 2+ matches
             {
-                std::cerr << "Did you mean:\n";
+                std::println(stderr, "Did you mean:");
                 for (const auto& build : tag_matches)
                 {
-                    std::cerr << "  " << build.name << '\n';
+                    std::println(stderr, "  {}", build.name);
                 }
                 return EXIT_FAILURE;
             }
@@ -129,11 +129,11 @@ int main(int argc, char* argv[])
         auto domain_to_run =
             unwrap(find_domain_by_set_id(domains, selected_artifact_set_index), "Could not find domain");
 
-        std::cout << "Starting simulation for character " << character.name << '\n';
+        std::println("Starting simulation for character {}", character.name);
         print_character_stats(character, artifact_sets);
 
         // main farming loop
-        std::cout << "Running " << character.name << " (" << character_build->name << ")" << '\n';
+        std::println("Running {} ({})", character.name, character_build->name);
         for (size_t i = 0; i < number_of_runs; ++i)
         {
             std::array<std::optional<Artifact>, 2> artifact_drops = run_domain(domain_to_run, resin_pool);
@@ -179,13 +179,13 @@ int main(int argc, char* argv[])
     }
     catch (const Error& e)
     {
-        std::cerr << "Error: " << e.what() << '\n';
-        std::cerr << e.trace() << '\n';
+        std::println(stderr, "Error: {}", e.what());
+        std::println(stderr, "{}", e.trace());
         return EXIT_FAILURE;
     }
     catch (const std::exception& e)
     {
-        std::cerr << "Unexpected error: " << e.what() << '\n';
+        std::println(stderr, "Unexpected error: {}", e.what());
         return EXIT_FAILURE;
     }
 

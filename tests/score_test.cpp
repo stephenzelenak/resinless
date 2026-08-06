@@ -8,7 +8,7 @@
 #include <cassert>
 #include <cmath>
 #include <cstdlib>
-#include <iostream>
+#include <print>
 
 using namespace genshin;
 
@@ -306,16 +306,17 @@ int main()
     }
     catch (const Error& e)
     {
-        std::cerr << "Error: " << e.what() << '\n';
-        std::cerr << e.trace() << '\n';
+        std::println(stderr, "Error: {}", e.what());
+        std::println(stderr, "{}", e.trace());
         return EXIT_FAILURE;
     }
     catch (const std::exception& e)
     {
-        std::cerr << "Unexpected error: " << e.what() << '\n';
+        std::println(stderr, "Unexpected error: {}", e.what());
         return EXIT_FAILURE;
     }
-    std::cout << "All tests passed" << '\n';
+
+    std::println("All tests passed");
     return 0;
 }
 

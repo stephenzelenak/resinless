@@ -6,7 +6,7 @@
 
 #include <cassert>
 #include <cstdlib>
-#include <iostream>
+#include <print>
 #include <string>
 
 using namespace genshin;
@@ -39,7 +39,7 @@ int main()
             std::optional<Character> character = find_character_by_id(characters.value(), build.character_id);
             if (!character)
             {
-                std::cerr << label << ": unknown character_id\n";
+                std::println(stderr, "{}: unknown character_id", label);
                 errors++;
                 continue; // can't check weapon-type compatibility without the character
             }
@@ -47,41 +47,41 @@ int main()
             std::optional<Weapon> weapon = find_weapon_by_id(weapons.value(), build.weapon);
             if (!weapon)
             {
-                std::cerr << label << ": unknown weapon \"" << build.weapon << "\"\n";
+                std::println(stderr, "{}: unknown weapon \"{}\"", label, build.weapon);
                 errors++;
             }
             else if (weapon->type != character->weapon_type)
             {
-                std::cerr << label << ": weapon \"" << build.weapon << "\" type does not match character\n";
+                std::println(stderr, "{}: weapon type \"{}\" does not match character", label, build.weapon);
                 errors++;
             }
 
             std::expected<uint16_t, std::string> set_index = find_set_index(sets.value(), build.farm_set);
             if (!set_index)
             {
-                std::cerr << label << ": unknown farm_set \"" << build.farm_set << "\"\n";
+                std::println(stderr, "{}: unknown farm_set \"{}\"", label, build.farm_set);
                 errors++;
             }
         }
 
         if (errors > 0)
         {
-            std::cerr << errors << " build data error(s)\n";
+            std::println(stderr, "{} build data error(s)", errors);
             assert(false && "build data cross-check failed");
         }
     }
     catch (const Error& e)
     {
-        std::cerr << "Error: " << e.what() << '\n';
-        std::cerr << e.trace() << '\n';
+        std::println(stderr, "Error: {}", e.what());
+        std::println(stderr, "{}", e.trace());
         return EXIT_FAILURE;
     }
     catch (const std::exception& e)
     {
-        std::cerr << "Unexpected error: " << e.what() << '\n';
+        std::println(stderr, "Unexpected error: {}", e.what());
         return EXIT_FAILURE;
     }
 
-    std::cout << "All tests passed" << '\n';
+    std::println("All tests passed");
     return 0;
 }
