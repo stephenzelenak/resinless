@@ -171,7 +171,7 @@ int main(int argc, char* argv[])
         {
             if (artifact_slot.has_value())
             {
-                print_artifact(artifact_slot.value());
+                print_artifact(artifact_slot.value(), artifact_sets);
             }
         }
 

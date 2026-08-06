@@ -5,6 +5,7 @@
 
 #include <expected>
 #include <optional>
+#include <string>
 #include <vector>
 
 namespace genshin {

@@ -1,5 +1,6 @@
 #include "artifact.h"
 
+#include "artifact_set.h"
 #include "error.h"
 #include "genshin_types.h"
 #include "rng.h"
@@ -441,18 +442,19 @@ void level_artifact_to_20(Artifact& a)
     }
 }
 
-void print_artifact(const Artifact& a)
+void print_artifact(const Artifact& artifact, const std::vector<ArtifactSet>& set_catalog)
 {
-    std::cout << "=== " << artifact_slot_to_string(a.slot) << " ===\n";
-    std::cout << "Rarity: " << (int)a.rarity << "*\n";
-    std::cout << "Level: +" << (int)a.level << "\n";
-    std::cout << "Main Stat: " << stat_type_to_string(a.main_stat) << " " << a.main_stat_value << '\n';
+    std::cout << "=== " << artifact_slot_to_string(artifact.slot) << " ===\n";
+    std::cout << "Rarity: " << (int)artifact.rarity << "*\n";
+    std::cout << "Level: +" << (int)artifact.level << "\n";
+    std::cout << "Main Stat: " << stat_type_to_string(artifact.main_stat) << " " << artifact.main_stat_value << '\n';
+    std::cout << "Set: " << set_catalog[artifact.set_index].name << '\n';
 
-    for (size_t i = 0; i < a.substat_count; ++i)
+    for (size_t i = 0; i < artifact.substat_count; ++i)
     {
-        if (a.substats[i].stat == StatType::crit_rate || a.substats[i].stat == StatType::crit_dmg)
+        if (artifact.substats[i].stat == StatType::crit_rate || artifact.substats[i].stat == StatType::crit_dmg)
         {
-            double crit_value = calculate_crit_value(a);
+            double crit_value = calculate_crit_value(artifact);
             std::cout << "CRIT value: " << crit_value << '\n';
             break;
         }
@@ -460,9 +462,9 @@ void print_artifact(const Artifact& a)
 
     std::cout << "Substats:\n";
 
-    for (size_t i = 0; i < a.substat_count; ++i)
+    for (size_t i = 0; i < artifact.substat_count; ++i)
     {
-        const Affix& substat = a.substats[i];
+        const Affix& substat = artifact.substats[i];
         std::cout << "  " << stat_type_to_string(substat.stat) << " " << substat.value << " ("
                   << (int)substat.roll_count << " rolls)\n";
     }
