@@ -5,7 +5,6 @@
 #include "domain.h"
 #include "error.h"
 #include "resin.h"
-
 #include "score.h"
 #include "szlib.h"
 #include "utils.h"
@@ -42,7 +41,7 @@ int main(int argc, char* argv[])
 
         // TEST:
         // Run a user-specified domain a user-specified number of times
-        // Equip the artifacts on Keqing and print her artifacts at the end
+        // Equip the artifacts on the character and print equipped artifacts at the end
         std::string character_id(argv[1]);
 
         auto characters = unwrap(load_characters(), "Could not load characters");
