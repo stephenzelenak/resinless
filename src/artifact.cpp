@@ -455,7 +455,7 @@ void print_artifact(const Artifact& artifact, const std::vector<ArtifactSet>& se
         if (artifact.substats[i].stat == StatType::crit_rate || artifact.substats[i].stat == StatType::crit_dmg)
         {
             double crit_value = calculate_crit_value(artifact);
-            std::println("CRIT value: {}", crit_value);
+            std::println("CRIT value: {:.1f}", crit_value);
             break;
         }
     }
@@ -465,7 +465,7 @@ void print_artifact(const Artifact& artifact, const std::vector<ArtifactSet>& se
     for (size_t i = 0; i < artifact.substat_count; ++i)
     {
         const Affix& substat = artifact.substats[i];
-        std::println("  {} {} ({} rolls)", stat_type_to_string(substat.stat), substat.value, (int)substat.roll_count);
+        std::println("  {} {:.1f} ({} rolls)", stat_type_to_string(substat.stat), substat.value, (int)substat.roll_count);
     }
     std::println();
 }
