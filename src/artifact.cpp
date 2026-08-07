@@ -465,7 +465,8 @@ void print_artifact(const Artifact& artifact, const std::vector<ArtifactSet>& se
     for (size_t i = 0; i < artifact.substat_count; ++i)
     {
         const Affix& substat = artifact.substats[i];
-        std::println("  {} {:.1f} ({} rolls)", stat_type_to_string(substat.stat), substat.value, (int)substat.roll_count);
+        std::println("  {} {:.1f} ({} rolls)", stat_type_to_string(substat.stat), substat.value,
+                     (int)substat.roll_count);
     }
     std::println();
 }
