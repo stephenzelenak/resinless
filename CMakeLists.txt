@@ -7,6 +7,7 @@ enable_testing()
 include(GNUInstallDirs)
 
 add_library(resinless_core STATIC
+    src/args.cpp
     src/artifact.cpp
     src/artifact_set.cpp
     src/build.cpp

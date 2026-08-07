@@ -1,3 +1,4 @@
+#include "args.h"
 #include "artifact.h"
 #include "artifact_set.h"
 #include "build.h"
@@ -11,7 +12,6 @@
 #include "weapon.h"
 
 #include <array>
-#include <charconv>
 #include <cstdlib>
 #include <cstring>
 #include <print>
@@ -21,20 +21,26 @@ int main(int argc, char* argv[])
 {
     using namespace genshin;
 
-    try
+    if (argc > 1)
     {
-        if (argc > 1 && strcmp(argv[1], "-v") == 0)
+        const std::string_view first_arg = argv[1];
+        if (first_arg == "-V" || first_arg == "--version")
         {
             std::println("resinless {}", RESINLESS_VERSION);
             return EXIT_SUCCESS;
         }
+    }
 
-        if (argc < 4)
-        {
-            std::println(stderr, "Usage: {} [character_id] [build] [number of runs]", argv[0]);
-            return EXIT_FAILURE;
-        }
+    std::expected<Args, std::string> parsed = parse_args(argc, argv);
+    if (!parsed)
+    {
+        std::println(stderr, "{}", parsed.error());
+        return EXIT_FAILURE;
+    }
+    const Args args = *parsed;
 
+    try
+    {
         auto artifact_sets = unwrap(load_artifact_sets(), "Could not load artifact sets");
         auto builds = unwrap(load_builds(), "Could not load builds");
         auto weapons = unwrap(load_weapons(), "Could not load weapons");
@@ -42,13 +48,11 @@ int main(int argc, char* argv[])
         // TEST:
         // Run a user-specified domain a user-specified number of times
         // Equip the artifacts on the character and print equipped artifacts at the end
-        std::string character_id(argv[1]);
-
         auto characters = unwrap(load_characters(), "Could not load characters");
-        auto character =
-            unwrap(find_character_by_id(characters, character_id), "Could not load character " + character_id);
+        auto character = unwrap(find_character_by_id(characters, args.character_id),
+                                "Could not load character " + args.character_id);
 
-        std::string selected_build_name = argv[2];
+        std::string selected_build_name = args.build_name;
         std::optional<Build> character_build = find_build(builds, character.id, selected_build_name);
         if (!character_build)
         {
@@ -60,11 +64,11 @@ int main(int argc, char* argv[])
             }
             else if (tag_matches.empty())
             {
-                std::println(stderr, "No build \"{}\" for {}", selected_build_name, character_id);
+                std::println(stderr, "No build \"{}\" for {}", selected_build_name, args.character_id);
                 std::println(stderr, "Available builds:");
                 for (const auto& build : builds)
                 {
-                    if (build.character_id == character.id)
+                    if (build.character_id == args.character_id)
                     {
                         std::println(stderr, "  {}", build.name);
                     }
@@ -82,22 +86,9 @@ int main(int argc, char* argv[])
             }
         }
 
-        // Check for weapon override
-        std::string weapon_override;
-        for (int i = 1; i < argc; ++i)
+        if (args.weapon_override)
         {
-            if (i + 1 < argc)
-            {
-                if (strcmp(argv[i], "--weapon") == 0)
-                {
-                    weapon_override = argv[(i + 1)];
-                }
-            }
-        }
-
-        if (!weapon_override.empty())
-        {
-            character_build->weapon = weapon_override;
+            character_build->weapon = *args.weapon_override;
         }
 
         auto weapon = unwrap(find_weapon_by_id(weapons, character_build->weapon),
@@ -105,17 +96,10 @@ int main(int argc, char* argv[])
 
         ensure(weapon.type == character.weapon_type, "Weapon type mismatch: " + character.name + " cannot wield " +
                                                          weapon.name + " (" + weapon_type_to_string(weapon.type) + ")");
-
         character.weapon = weapon;
 
         auto selected_artifact_set_index =
             unwrap(find_set_index(artifact_sets, character_build.value().farm_set), "Could not find set index");
-
-        size_t number_of_runs = 0;
-        const char* runs_arg = argv[3];
-        auto [ptr, ec] = std::from_chars(runs_arg, runs_arg + std::strlen(runs_arg), number_of_runs);
-        ensure(ec == std::errc{} && *ptr == '\0',
-               "Number of runs must be a positive integer, got: " + std::string(runs_arg));
 
         ResinPool resin_pool;
 
@@ -129,7 +113,7 @@ int main(int argc, char* argv[])
 
         // main farming loop
         std::println("Running {} ({})", character.name, character_build->name);
-        for (size_t i = 0; i < number_of_runs; ++i)
+        for (size_t i = 0; i < args.runs; ++i)
         {
             std::array<std::optional<Artifact>, 2> artifact_drops = run_domain(domain_to_run, resin_pool);
             for (std::optional<Artifact>& drop : artifact_drops)
