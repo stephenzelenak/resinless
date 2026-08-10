@@ -19,7 +19,7 @@ std::optional<std::string> get_optional_value_from_key(const nlohmann::json& jso
 
 auto load_artifact_sets() -> std::expected<std::vector<ArtifactSet>, std::string>
 {
-    const std::filesystem::path artifact_set_json_path = DATA_DIR / "artifact_sets.json";
+    const std::filesystem::path artifact_set_json_path = data_dir() / "artifact_sets.json";
 
     std::expected<nlohmann::json, std::string> artifact_sets_json = load_json(artifact_set_json_path);
     if (!artifact_sets_json)

@@ -16,7 +16,7 @@ namespace genshin {
 
 auto load_characters() -> std::expected<std::vector<Character>, std::string>
 {
-    const std::filesystem::path character_json_path = DATA_DIR / "characters.json";
+    const std::filesystem::path character_json_path = data_dir() / "characters.json";
 
     std::expected<nlohmann::json, std::string> characters_json = load_json(character_json_path);
     if (!characters_json)

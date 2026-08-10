@@ -12,7 +12,7 @@ namespace genshin {
 
 auto load_builds() -> std::expected<std::vector<Build>, std::string>
 {
-    const std::filesystem::path build_json_path = DATA_DIR / "builds.json";
+    const std::filesystem::path build_json_path = data_dir() / "builds.json";
 
     std::expected<nlohmann::json, std::string> builds_json = load_json(build_json_path);
     if (!builds_json)

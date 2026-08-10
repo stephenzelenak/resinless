@@ -15,7 +15,7 @@ namespace genshin {
 
 auto load_domains(const std::vector<ArtifactSet>& sets) -> std::expected<std::vector<Domain>, std::string>
 {
-    const std::filesystem::path domain_json_path = DATA_DIR / "domains.json";
+    const std::filesystem::path domain_json_path = data_dir() / "domains.json";
 
     std::expected<nlohmann::json, std::string> domains_json = load_json(domain_json_path);
     if (!domains_json)

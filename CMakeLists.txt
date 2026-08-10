@@ -44,6 +44,7 @@ target_compile_definitions(resinless PRIVATE
 
 target_compile_definitions(resinless_core PUBLIC
     $<$<CONFIG:Debug>:SZ_DEBUG>
+    RESINLESS_SOURCE_DATA_DIR="${CMAKE_SOURCE_DIR}/resources"
 )
 
 target_include_directories(resinless_core PUBLIC
@@ -68,7 +69,7 @@ function(add_test_executable target)
         CXX_EXTENSIONS OFF
     )
     target_compile_options(${target} PRIVATE ${RESINLESS_WARNINGS})
-    add_test(NAME ${target} COMMAND ${target} WORKING_DIRECTORY ${CMAKE_SOURCE_DIR})
+    add_test(NAME ${target} COMMAND ${target})
 endfunction()
 
 add_test_executable(score_test)
@@ -80,6 +81,12 @@ install(TARGETS resinless
     RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR}
 )
 
-install(DIRECTORY resources/
+if(WIN32)
+    install(DIRECTORY resources/
+    DESTINATION $ENV{LOCALAPPDATA}/resinless
+    )
+else()
+    install(DIRECTORY resources/
     DESTINATION ${CMAKE_INSTALL_DATADIR}/resinless
-)
+    )
+endif()

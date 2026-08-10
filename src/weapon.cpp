@@ -8,7 +8,7 @@ namespace genshin {
 
 auto load_weapons() -> std::expected<std::vector<Weapon>, std::string>
 {
-    const std::filesystem::path weapon_json_path = DATA_DIR / "weapons.json";
+    const std::filesystem::path weapon_json_path = data_dir() / "weapons.json";
 
     std::expected<nlohmann::json, std::string> weapons_json = load_json(weapon_json_path);
     if (!weapons_json)
