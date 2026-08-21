@@ -179,7 +179,7 @@ static std::array<StatType, 10> build_substat_pool(const Artifact& a, size_t& ou
         {
             continue;
         }
-        const auto const match = std::find_if(a.substats.begin(), a.substats.begin() + a.substat_count,
+        const auto match = std::find_if(a.substats.begin(), a.substats.begin() + a.substat_count,
                                          [&stat](const Affix& affix) { return affix.stat == stat; });
         if (match != a.substats.begin() + a.substat_count)
         {
