@@ -2,7 +2,36 @@ cmake_minimum_required(VERSION 3.20)
 
 project(resinless VERSION 0.1.0 LANGUAGES CXX)
 
-enable_testing()
+include(CTest)
+
+set(CMAKE_CXX_STANDARD 23)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
+
+include(CheckCXXSourceCompiles)
+
+check_cxx_source_compiles([[
+    #include <expected>
+    #include <cstdint>
+    #include <print>
+    #include <string>
+
+    int main()
+    {
+        std::expected<uint8_t, std::string> value = 255;
+        std::println("{}", value.value());
+        return 0;
+    }
+]] RESINLESS_HAS_REQUIRED_CXX23)
+
+if(NOT RESINLESS_HAS_REQUIRED_CXX23)
+    message(FATAL_ERROR
+        "resinless requires C++23 library support including "
+        "std::expected and std::print.\n"
+        "Compiler: ${CMAKE_CXX_COMPILER_ID} ${CMAKE_CXX_COMPILER_VERSION}\n"
+        "Try a new compiler / standard-library combination."
+    )
+endif()
 
 include(GNUInstallDirs)
 
@@ -32,12 +61,6 @@ if(NOT MSVC)
     target_link_libraries(resinless_core PUBLIC stdc++exp)
 endif()
 
-set_target_properties(resinless resinless_core PROPERTIES
-    CXX_STANDARD 23
-    CXX_STANDARD_REQUIRED ON
-    CXX_EXTENSIONS OFF
-)
-
 target_compile_definitions(resinless PRIVATE
     RESINLESS_VERSION="${PROJECT_VERSION}"
 )
@@ -63,19 +86,16 @@ target_compile_options(resinless PRIVATE ${RESINLESS_WARNINGS})
 function(add_test_executable target)
     add_executable(${target} tests/${target}.cpp)
     target_link_libraries(${target} PRIVATE resinless_core)
-    set_target_properties(${target} PROPERTIES
-        CXX_STANDARD 23
-        CXX_STANDARD_REQUIRED ON
-        CXX_EXTENSIONS OFF
-    )
     target_compile_options(${target} PRIVATE ${RESINLESS_WARNINGS})
     add_test(NAME ${target} COMMAND ${target})
 endfunction()
 
-add_test_executable(score_test)
-add_test_executable(substat_distribution_test)
-add_test_executable(build_data_test)
-add_test_executable(find_builds_test)
+if(BUILD_TESTING)
+    add_test_executable(score_test)
+    add_test_executable(substat_distribution_test)
+    add_test_executable(build_data_test)
+    add_test_executable(find_builds_test)
+endif()
 
 install(TARGETS resinless
     RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR}
