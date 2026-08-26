@@ -346,7 +346,7 @@
                 "atk_percent": 0.75,
                 "def": 0,
                 "def_percent": 0,
-                "elemental_mastery": 0.35,
+                "elemental_mastery": 0.0,
                 "energy_recharge": 0,
                 "crit_rate": 1,
                 "crit_dmg": 1,
