@@ -43,7 +43,7 @@ auto parse_args(int argc, char* argv[]) -> std::expected<Args, std::string>
                 return std::unexpected("--seed requires a value");
             }
             const char* seed_arg = argv[i + 1];
-            uint64_t seed = 0;
+            uint32_t seed = 0;
             auto [seed_ptr, seed_ec] = std::from_chars(seed_arg, seed_arg + std::strlen(seed_arg), seed);
             if (seed_ec != std::errc{} || *seed_ptr != '\0')
             {

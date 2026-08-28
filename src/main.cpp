@@ -6,12 +6,15 @@
 #include "domain.h"
 #include "error.h"
 #include "resin.h"
+#include "rng.h"
 #include "score.h"
 #include "szlib.h"
 #include "utils.h"
 #include "weapon.h"
 
 #include <array>
+#include <chrono>
+#include <cstdint>
 #include <cstdlib>
 #include <cstring>
 #include <print>
@@ -38,6 +41,13 @@ int main(int argc, char* argv[])
         return EXIT_FAILURE;
     }
     const Args args = *parsed;
+
+    const auto default_seed = static_cast<uint32_t>(
+        std::chrono::duration_cast<std::chrono::seconds>(std::chrono::system_clock::now().time_since_epoch()).count());
+
+    const uint32_t seed = args.seed.value_or(default_seed);
+    std::println("Seed: {}", seed);
+    seed_rng(seed);
 
     try
     {
