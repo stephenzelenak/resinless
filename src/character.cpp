@@ -7,7 +7,6 @@
 #include "json_loader.h"
 #include "utils.h"
 
-#include <cinttypes>
 #include <cstdint>
 #include <print>
 #include <unordered_map>
