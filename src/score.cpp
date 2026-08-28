@@ -5,7 +5,6 @@
 #include "genshin_types.h"
 
 #include <algorithm>
-#include <unordered_map>
 
 namespace genshin {
 
@@ -60,7 +59,7 @@ double score_build(const Character& character, const StatBlock& weights, const s
         }
     }
 
-    std::unordered_map<uint16_t, int> set_pieces = count_set_pieces(character);
+    const SetPieceCounts set_pieces = count_set_pieces(character);
     for (const auto& [set_index, pieces] : set_pieces)
     {
         if (pieces < 2)

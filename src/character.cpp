@@ -9,7 +9,6 @@
 
 #include <cstdint>
 #include <print>
-#include <unordered_map>
 
 namespace genshin {
 
@@ -72,18 +71,33 @@ void equip_artifact(Character& c, Artifact a)
     c.artifact_slots[static_cast<uint8_t>(a.slot)] = a;
 }
 
-std::unordered_map<uint16_t, int> count_set_pieces(const Character& c)
+SetPieceCounts count_set_pieces(const Character& c)
 {
-    std::unordered_map<uint16_t, int> counts;
+    SetPieceCounts result = {};
     for (const auto& slot : c.artifact_slots)
     {
         if (slot.has_value())
         {
-            counts[slot->set_index]++;
+            bool found = false;
+            for (size_t i = 0; i < result.size; ++i)
+            {
+                auto& entry = result.entries[i];
+                if (slot->set_index == entry.first)
+                {
+                    entry.second++;
+                    found = true;
+                    break;
+                }
+            }
+            if (!found)
+            {
+                result.entries[result.size] = {slot->set_index, 1};
+                result.size++;
+            }
         }
     }
 
-    return counts;
+    return result;
 }
 
 static void apply_stat(Character& computed, const Character& c, double atk_base, StatType stat, double value)
@@ -133,7 +147,7 @@ Character calculate_total_stats(const Character& c, const std::vector<ArtifactSe
         }
     }
 
-    const std::unordered_map<uint16_t, int> set_piece_counts = count_set_pieces(c);
+    const SetPieceCounts set_piece_counts = count_set_pieces(c);
     for (const auto& [set_index, count] : set_piece_counts)
     {
         const auto& set = set_catalog[set_index];

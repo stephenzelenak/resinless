@@ -6,10 +6,11 @@
 #include "weapon.h"
 
 #include <array>
+#include <cstdint>
 #include <expected>
 #include <optional>
 #include <string>
-#include <unordered_map>
+#include <utility>
 #include <vector>
 
 namespace genshin {
@@ -33,9 +34,25 @@ struct Character
     std::array<std::optional<Artifact>, 5> artifact_slots;
 };
 
+struct SetPieceCounts
+{
+    std::array<std::pair<uint16_t, int>, 5> entries;
+    size_t size = 0;
+
+    [[nodiscard]] auto begin() const
+    {
+        return entries.begin();
+    }
+
+    [[nodiscard]] auto end() const
+    {
+        return entries.begin() + size;
+    }
+};
+
 auto load_characters() -> std::expected<std::vector<Character>, std::string>;
 void equip_artifact(Character& c, Artifact a);
-std::unordered_map<uint16_t, int> count_set_pieces(const Character& c);
+SetPieceCounts count_set_pieces(const Character& c);
 Character calculate_total_stats(const Character& c, const std::vector<ArtifactSet>& set_catalog);
 std::optional<Character> find_character_by_id(const std::vector<Character>& characters,
                                               const std::string& character_id);
