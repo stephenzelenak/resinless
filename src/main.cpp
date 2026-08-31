@@ -17,6 +17,7 @@
 #include <cstdint>
 #include <cstdlib>
 #include <cstring>
+#include <format>
 #include <print>
 #include <string>
 
@@ -51,18 +52,18 @@ int main(int argc, char* argv[])
 
     try
     {
-        auto artifact_sets = unwrap(load_artifact_sets(), "Could not load artifact sets");
-        auto builds = unwrap(load_builds(), "Could not load builds");
-        auto weapons = unwrap(load_weapons(), "Could not load weapons");
+        const std::vector<ArtifactSet> artifact_sets = unwrap(load_artifact_sets(), "Could not load artifact sets");
+        const std::vector<Build> builds = unwrap(load_builds(), "Could not load builds");
+        const std::vector<Weapon> weapons = unwrap(load_weapons(), "Could not load weapons");
+        const std::vector<Character> characters = unwrap(load_characters(), "Could not load characters");
 
         // TEST:
         // Run a user-specified domain a user-specified number of times
         // Equip the artifacts on the character and print equipped artifacts at the end
-        auto characters = unwrap(load_characters(), "Could not load characters");
-        auto character = unwrap(find_character_by_id(characters, args.character_id),
-                                "Could not load character " + args.character_id);
+        Character character = unwrap(find_character_by_id(characters, args.character_id),
+                                     std::format("Could not load character {}", args.character_id));
 
-        std::string selected_build_name = args.build_name;
+        const std::string& selected_build_name = args.build_name;
         std::optional<Build> character_build = find_build(builds, character.id, selected_build_name);
         if (!character_build)
         {
@@ -101,21 +102,23 @@ int main(int argc, char* argv[])
             character_build->weapon = *args.weapon_override;
         }
 
-        auto weapon = unwrap(find_weapon_by_id(weapons, character_build->weapon),
-                             "Could not find weapon " + character_build->weapon);
+        Weapon weapon = unwrap(find_weapon_by_id(weapons, character_build->weapon),
+                               std::format("Could not find weapon {}", character_build->weapon));
 
-        ensure(weapon.type == character.weapon_type, "Weapon type mismatch: " + character.name + " cannot wield " +
-                                                         weapon.name + " (" + weapon_type_to_string(weapon.type) + ")");
-        character.weapon = weapon;
+        ensure(weapon.type == character.weapon_type,
+               std::format("Weapon type mismatch: {} cannot wield {} ({})", character.name, weapon.name,
+                           weapon_type_to_string(weapon.type)));
 
-        auto selected_artifact_set_index =
-            unwrap(find_set_index(artifact_sets, character_build.value().farm_set), "Could not find set index");
+        character.weapon = std::move(weapon);
+
+        const uint16_t selected_artifact_set_index =
+            unwrap(find_set_index(artifact_sets, character_build->farm_set), "Could not find set index");
 
         ResinPool resin_pool;
 
-        auto domains = unwrap(load_domains(artifact_sets), "Could not load domains");
+        const std::vector<Domain> domains = unwrap(load_domains(artifact_sets), "Could not load domains");
 
-        auto domain_to_run =
+        const Domain domain_to_run =
             unwrap(find_domain_by_set_id(domains, selected_artifact_set_index), "Could not find domain");
 
         std::println("Starting simulation for character {}", character.name);
@@ -133,15 +136,15 @@ int main(int argc, char* argv[])
                     continue;
                 }
 
-                ArtifactSlot drop_slot = drop->slot;
-                size_t slot_index = static_cast<size_t>(drop_slot);
+                const ArtifactSlot drop_slot = drop->slot;
+                const size_t slot_index = static_cast<size_t>(drop_slot);
                 std::optional<Artifact> saved_artifact = character.artifact_slots[slot_index];
 
                 level_artifact_to_20(*drop);
 
-                double current_score = score_build(character, character_build->stat_weights, artifact_sets);
+                const double current_score = score_build(character, character_build->stat_weights, artifact_sets);
                 character.artifact_slots[slot_index] = *drop;
-                double new_score = score_build(character, character_build->stat_weights, artifact_sets);
+                const double new_score = score_build(character, character_build->stat_weights, artifact_sets);
 
                 if (new_score > current_score)
                 {
