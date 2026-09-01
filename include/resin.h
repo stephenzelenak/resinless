@@ -6,7 +6,7 @@ namespace genshin {
 
 struct ResinPool
 {
-    uint32_t total_spent = 0;
+    uint64_t total_spent = 0;
 };
 
 } // namespace genshin
