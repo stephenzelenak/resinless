@@ -43,7 +43,6 @@ add_library(resinless_core STATIC
     src/character.cpp
     src/domain.cpp
     src/json_loader.cpp
-    src/rng.cpp
     src/score.cpp
     src/utils.cpp
     src/weapon.cpp

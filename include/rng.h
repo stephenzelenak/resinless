@@ -3,9 +3,31 @@
 #include <cstdint>
 #include <random>
 
-std::mt19937& get_rng();
-void seed_rng(uint32_t seed);
+namespace genshin {
 
-int roll_int(int min, int max);
-bool roll_chance(double probability);
+inline std::mt19937 rng_engine(std::random_device{}());
+
+inline std::mt19937& get_rng()
+{
+    return rng_engine;
+}
+
+inline void seed_rng(uint32_t seed)
+{
+    get_rng().seed(seed);
+}
+
+inline int roll_int(int min, int max)
+{
+    std::uniform_int_distribution<int> dist(min, max);
+    return dist(get_rng());
+}
+
+inline bool roll_chance(double probability)
+{
+    std::bernoulli_distribution dist(probability);
+    return dist(get_rng());
+}
+
+} // namespace genshin
 
