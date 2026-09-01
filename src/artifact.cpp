@@ -11,6 +11,7 @@
 #include <array>
 #include <cstddef>
 #include <cstdint>
+#include <format>
 #include <iterator>
 #include <print>
 #include <random>
@@ -43,7 +44,7 @@ static constexpr StatType all_substats[] = {StatType::hp,
 
 bool is_substat(StatType stat)
 {
-    return std::ranges::find(all_substats, stat) != std::end(all_substats);
+    return std::ranges::contains(all_substats, stat);
 }
 
 // Each weights array must stay in the same order as its corresponding pool array
@@ -165,7 +166,7 @@ static int get_substat_weight(StatType stat)
     case StatType::count:
         break;
     }
-    throw Error("Invalid substat type");
+    throw Error(std::format("Invalid substat type: {} ({})", stat_type_to_string(stat), static_cast<int>(stat)));
 }
 
 static std::array<StatType, 10> build_substat_pool(const Artifact& a, size_t& out_size)
@@ -206,9 +207,8 @@ static uint8_t get_number_of_starting_substats(Rarity r)
         return roll_chance(0.20) ? 3 : 2;
     case Rarity::five_star:
         return roll_chance(0.20) ? 4 : 3;
-    default:
-        SZ_ASSERT(false);
     }
+    throw Error(std::format("Couldn't get number of starting substats for rarity: {}*", static_cast<int>(r)));
 }
 
 static uint8_t get_max_artifact_level(Rarity r)
@@ -224,9 +224,8 @@ static uint8_t get_max_artifact_level(Rarity r)
         return 16;
     case Rarity::five_star:
         return 20;
-    default:
-        SZ_ASSERT(false);
     }
+    throw Error(std::format("Invalid artifact rarity: {}*", static_cast<int>(r)));
 }
 
 // Converts a Rarity enum to a row index for the main stat lookup tables.
@@ -291,9 +290,11 @@ double get_main_stat_value(Rarity r, StatType stat, uint8_t level)
         table = main_stat_healing_bonus[ri];
         break;
 
-    default:
-        SZ_ASSERT(false);
-        return 0.0;
+    case StatType::def:
+    case StatType::none:
+    case StatType::count:
+        throw Error(std::format("Stat cannot be an artifact main stat: {} ({})", stat_type_to_string(stat),
+                                static_cast<int>(stat)));
     }
 
     if (remainder == 0)
@@ -334,15 +335,24 @@ static StatType pick_new_substat(const Artifact& a)
     SZ_ASSERT(pool_size > 0);
 
     std::array<int, substat_pool.size()> weights;
+
+    int total = 0;
     for (size_t i = 0; i < pool_size; ++i)
     {
         weights[i] = get_substat_weight(substat_pool[i]);
+        total += weights[i];
     }
 
-    // PERF: discrete_distribution allocates internally on every construction
-    // might replace with a cumulative-weight walk
-    std::discrete_distribution<int> dist(std::begin(weights), std::begin(weights) + pool_size);
-    return substat_pool[dist(get_rng())];
+    int r = roll_int(0, total - 1);
+    for (size_t i = 0; i < pool_size; ++i)
+    {
+        r -= weights[i];
+        if (r < 0)
+        {
+            return substat_pool[i];
+        }
+    }
+    throw Error("Substat weight walk did not select a stat");
 }
 
 Artifact generate_artifact(Rarity r)
@@ -394,9 +404,8 @@ StatType generate_main_stat(ArtifactSlot slot)
                                                     std::end(circlet_main_stat_weights));
         return circlet_main_stat_pool[dist(get_rng())];
     }
-    default:
-        SZ_ASSERT(false);
     }
+    throw Error(std::format("Couldn't get main stat for artifact slot: {}", artifact_slot_to_string(slot)));
 }
 
 void level_artifact_once(Artifact& a)
@@ -431,7 +440,7 @@ void level_artifact_once(Artifact& a)
     }
 }
 
-void level_artifact_to_20(Artifact& a)
+void level_artifact_to_max(Artifact& a)
 {
     SZ_ASSERT(a.level < get_max_artifact_level(a.rarity));
 
@@ -445,8 +454,8 @@ void level_artifact_to_20(Artifact& a)
 void print_artifact(const Artifact& artifact, const std::vector<ArtifactSet>& set_catalog)
 {
     std::println("=== {} ===", artifact_slot_to_string(artifact.slot));
-    std::println("Rarity: {}*", (int)artifact.rarity);
-    std::println("Level: +{}", (int)artifact.level);
+    std::println("Rarity: {}*", static_cast<int>(artifact.rarity));
+    std::println("Level: +{}", static_cast<int>(artifact.level));
     std::println("Main Stat: {} {}", stat_type_to_string(artifact.main_stat), artifact.main_stat_value);
     std::println("Set: {}", set_catalog[artifact.set_index].name);
 
@@ -465,8 +474,7 @@ void print_artifact(const Artifact& artifact, const std::vector<ArtifactSet>& se
     for (size_t i = 0; i < artifact.substat_count; ++i)
     {
         const Affix& substat = artifact.substats[i];
-        std::println("  {} {:.1f} ({} rolls)", stat_type_to_string(substat.stat), substat.value,
-                     (int)substat.roll_count);
+        std::println("  {} {:.1f} ({} rolls)", stat_type_to_string(substat.stat), substat.value, substat.roll_count);
     }
     std::println();
 }
@@ -517,7 +525,8 @@ std::array<double, 4> get_substat_values(StatType stat)
     case StatType::count:
         break;
     }
-    throw Error("Invalid substat type");
+    throw Error(
+        std::format("Couldn't get roll value for substat: {} ({})", stat_type_to_string(stat), static_cast<int>(stat)));
 }
 
 SubstatRoll roll_substat_value(StatType stat)

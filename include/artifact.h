@@ -56,7 +56,7 @@ struct SubstatRoll
 Artifact generate_artifact(Rarity r);
 StatType generate_main_stat(ArtifactSlot slot);
 void level_artifact_once(Artifact& artifact);
-void level_artifact_to_20(Artifact& artifact);
+void level_artifact_to_max(Artifact& artifact);
 void print_artifact(const Artifact& artifact, const std::vector<ArtifactSet>& set_catalog);
 
 double get_main_stat_value(Rarity r, StatType stat, uint8_t level);

@@ -43,7 +43,7 @@ void test_substat_distribution()
 
         i++;
 
-        level_artifact_to_20(a);
+        level_artifact_to_max(a);
         for (size_t j = 0; j < a.substat_count; ++j)
         {
             counts[static_cast<size_t>(a.substats[j].stat)]++;

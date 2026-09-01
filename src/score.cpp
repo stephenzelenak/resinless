@@ -35,7 +35,9 @@ double score_build(const Character& character, const StatBlock& weights, const s
 {
     double score = 0.0;
     double artifact_crit_rate = 0.0;
-    Character totals = calculate_total_stats(character, set_catalog);
+
+    const SetPieceCounts set_pieces = count_set_pieces(character);
+    StatBlock totals = calculate_total_stats(character, set_catalog, set_pieces);
 
     for (const auto& artifact : character.artifact_slots)
     {
@@ -59,7 +61,6 @@ double score_build(const Character& character, const StatBlock& weights, const s
         }
     }
 
-    const SetPieceCounts set_pieces = count_set_pieces(character);
     for (const auto& [set_index, pieces] : set_pieces)
     {
         if (pieces < 2)
@@ -97,7 +98,7 @@ double score_build(const Character& character, const StatBlock& weights, const s
 
     // Remove value of CRIT Rate over cap, but only the portion the artifacts
     // contributed — CRIT from the character/weapon was never added to score.
-    double over_cap = totals.base_stats[StatType::crit_rate] - CRIT_RATE_CAP;
+    double over_cap = totals[StatType::crit_rate] - CRIT_RATE_CAP;
     double wasted_crit_rate = std::min(over_cap, artifact_crit_rate);
     if (wasted_crit_rate > 0.0)
     {

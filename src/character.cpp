@@ -66,7 +66,7 @@ auto load_characters() -> std::expected<std::vector<Character>, std::string>
     return characters;
 }
 
-void equip_artifact(Character& c, Artifact a)
+void equip_artifact(Character& c, const Artifact& a)
 {
     c.artifact_slots[static_cast<uint8_t>(a.slot)] = a;
 }
@@ -100,36 +100,37 @@ SetPieceCounts count_set_pieces(const Character& c)
     return result;
 }
 
-static void apply_stat(Character& computed, const Character& c, double atk_base, StatType stat, double value)
+static void apply_stat(StatBlock& computed_stats, const StatBlock& base_stats, double atk_base, StatType stat,
+                       double value)
 {
     if (stat == StatType::hp_percent)
     {
-        computed.base_stats[StatType::hp] += c.base_stats[StatType::hp] * (value / 100.0);
+        computed_stats[StatType::hp] += base_stats[StatType::hp] * (value / 100.0);
     }
     else if (stat == StatType::atk_percent)
     {
-        computed.base_stats[StatType::atk] += atk_base * (value / 100.0);
+        computed_stats[StatType::atk] += atk_base * (value / 100.0);
     }
     else if (stat == StatType::def_percent)
     {
-        computed.base_stats[StatType::def] += c.base_stats[StatType::def] * (value / 100.0);
+        computed_stats[StatType::def] += base_stats[StatType::def] * (value / 100.0);
     }
     else
     {
-        computed.base_stats[stat] += value; // EM, CRIT Rate/DMG, ER, elem DMG — all additive
+        computed_stats[stat] += value; // EM, CRIT Rate/DMG, ER, elem DMG — all additive
     }
 }
 
-Character calculate_total_stats(const Character& c, const std::vector<ArtifactSet>& set_catalog)
+StatBlock calculate_total_stats(const Character& c, const std::vector<ArtifactSet>& set_catalog,
+                                const SetPieceCounts& set_piece_counts)
 {
-    Character computed = c;
-
+    StatBlock computed_stats = c.base_stats;
     double base_atk = c.base_stats[StatType::atk];
     if (c.weapon)
     {
         base_atk += c.weapon->base_atk;
-        computed.base_stats[StatType::atk] += c.weapon->base_atk;
-        apply_stat(computed, c, base_atk, c.weapon->secondary_stat, c.weapon->secondary_stat_value);
+        computed_stats[StatType::atk] += c.weapon->base_atk;
+        apply_stat(computed_stats, c.base_stats, base_atk, c.weapon->secondary_stat, c.weapon->secondary_stat_value);
     }
 
     for (const auto& artifact : c.artifact_slots)
@@ -137,17 +138,16 @@ Character calculate_total_stats(const Character& c, const std::vector<ArtifactSe
         if (artifact.has_value())
         {
             // Main stat
-            apply_stat(computed, c, base_atk, artifact->main_stat, artifact->main_stat_value);
+            apply_stat(computed_stats, c.base_stats, base_atk, artifact->main_stat, artifact->main_stat_value);
             // Substats
             for (uint8_t i = 0; i < artifact->substat_count; ++i)
             {
                 const auto& substat = artifact->substats[i];
-                apply_stat(computed, c, base_atk, substat.stat, substat.value);
+                apply_stat(computed_stats, c.base_stats, base_atk, substat.stat, substat.value);
             }
         }
     }
 
-    const SetPieceCounts set_piece_counts = count_set_pieces(c);
     for (const auto& [set_index, count] : set_piece_counts)
     {
         const auto& set = set_catalog[set_index];
@@ -160,13 +160,13 @@ Character calculate_total_stats(const Character& c, const std::vector<ArtifactSe
         for (size_t i = 0; i < static_cast<size_t>(StatType::count); ++i)
         {
             const StatType stat = static_cast<StatType>(i);
-            apply_stat(computed, c, base_atk, stat, two_pc_stats[stat]);
+            apply_stat(computed_stats, c.base_stats, base_atk, stat, two_pc_stats[stat]);
         }
     }
 
-    apply_stat(computed, c, base_atk, c.ascension_stat.stat, c.ascension_stat.value);
+    apply_stat(computed_stats, c.base_stats, base_atk, c.ascension_stat.stat, c.ascension_stat.value);
 
-    return computed;
+    return computed_stats;
 }
 
 std::optional<Character> find_character_by_id(const std::vector<Character>& characters, const std::string& character_id)
@@ -184,21 +184,20 @@ std::optional<Character> find_character_by_id(const std::vector<Character>& char
 
 void print_character_stats(const Character& c, const std::vector<ArtifactSet>& set_catalog)
 {
-    Character computed = calculate_total_stats(c, set_catalog);
+    const SetPieceCounts set_piece_counts = count_set_pieces(c);
+    StatBlock computed_stats = calculate_total_stats(c, set_catalog, set_piece_counts);
 
-    double elem_dmg = computed.base_stats[StatType::pyro_dmg] + computed.base_stats[StatType::hydro_dmg] +
-                      computed.base_stats[StatType::cryo_dmg] + computed.base_stats[StatType::electro_dmg] +
-                      computed.base_stats[StatType::anemo_dmg] + computed.base_stats[StatType::geo_dmg] +
-                      computed.base_stats[StatType::dendro_dmg] + computed.base_stats[StatType::physical_dmg];
+    double elem_dmg = computed_stats[StatType::pyro_dmg] + computed_stats[StatType::hydro_dmg] +
+                      computed_stats[StatType::cryo_dmg] + computed_stats[StatType::electro_dmg] +
+                      computed_stats[StatType::anemo_dmg] + computed_stats[StatType::geo_dmg] +
+                      computed_stats[StatType::dendro_dmg] + computed_stats[StatType::physical_dmg];
 
-    const auto equipped_sets = count_set_pieces(c);
-
-    std::println("=== {} ===", computed.name);
+    std::println("=== {} ===", c.name);
     if (c.weapon)
     {
         std::println("Weapon: {}", c.weapon->name);
     }
-    for (const auto& [set_index, count] : equipped_sets)
+    for (const auto& [set_index, count] : set_piece_counts)
     {
         if (count < 2)
         {
@@ -225,15 +224,15 @@ void print_character_stats(const Character& c, const std::vector<ArtifactSet>& s
             std::println("{} ({} pieces) (not modeled)", set.name, count);
         }
     }
-    std::println("Max HP: {:.0f}", computed.base_stats[StatType::hp]);
-    std::println("ATK: {:.0f}", computed.base_stats[StatType::atk]);
-    std::println("DEF: {:.0f}", computed.base_stats[StatType::def]);
-    std::println("Elemental Mastery: {:.0f}", computed.base_stats[StatType::elemental_mastery]);
-    std::println("Crit RATE: {:.1f}%", computed.base_stats[StatType::crit_rate]);
-    std::println("Crit DMG: {:.1f}%", computed.base_stats[StatType::crit_dmg]);
-    std::println("Energy Recharge: {:.1f}%", computed.base_stats[StatType::energy_recharge]);
+    std::println("Max HP: {:.0f}", computed_stats[StatType::hp]);
+    std::println("ATK: {:.0f}", computed_stats[StatType::atk]);
+    std::println("DEF: {:.0f}", computed_stats[StatType::def]);
+    std::println("Elemental Mastery: {:.0f}", computed_stats[StatType::elemental_mastery]);
+    std::println("Crit RATE: {:.1f}%", computed_stats[StatType::crit_rate]);
+    std::println("Crit DMG: {:.1f}%", computed_stats[StatType::crit_dmg]);
+    std::println("Energy Recharge: {:.1f}%", computed_stats[StatType::energy_recharge]);
     std::println("Elemental DMG Bonus: {:.1f}%", elem_dmg);
-    std::println("Healing Bonus: {:.1f}%", computed.base_stats[StatType::healing_bonus]);
+    std::println("Healing Bonus: {:.1f}%", computed_stats[StatType::healing_bonus]);
 }
 
 } // namespace genshin

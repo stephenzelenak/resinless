@@ -126,6 +126,7 @@ int main(int argc, char* argv[])
 
         // main farming loop
         std::println("Running {} ({})", character.name, character_build->name);
+        double current_score = score_build(character, character_build->stat_weights, artifact_sets);
         for (size_t i = 0; i < args.runs; ++i)
         {
             std::array<std::optional<Artifact>, 2> artifact_drops = run_domain(domain_to_run, resin_pool);
@@ -140,17 +141,16 @@ int main(int argc, char* argv[])
                 const size_t slot_index = static_cast<size_t>(drop_slot);
                 std::optional<Artifact> saved_artifact = character.artifact_slots[slot_index];
 
-                level_artifact_to_20(*drop);
+                level_artifact_to_max(*drop);
 
-                const double current_score = score_build(character, character_build->stat_weights, artifact_sets);
-                character.artifact_slots[slot_index] = *drop;
+                equip_artifact(character, *drop);
                 const double new_score = score_build(character, character_build->stat_weights, artifact_sets);
 
                 if (new_score > current_score)
                 {
-                    equip_artifact(character, *drop);
                     SZ_DBG("[Run %zu] Upgrade: %s (%.2f -> %.2f)", i, artifact_slot_to_string(drop_slot).c_str(),
                            current_score, new_score);
+                    current_score = new_score;
                 }
                 else
                 {
