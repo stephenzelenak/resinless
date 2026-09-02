@@ -171,7 +171,7 @@ static int get_substat_weight(StatType stat)
 
 static std::array<StatType, 10> build_substat_pool(const Artifact& a, size_t& out_size)
 {
-    std::array<StatType, 10> pool;
+    std::array<StatType, 10> pool = {};
     out_size = 0;
 
     for (const StatType& stat : all_substats)
@@ -293,6 +293,11 @@ double get_main_stat_value(Rarity r, StatType stat, uint8_t level)
     case StatType::def:
     case StatType::none:
     case StatType::count:
+        break;
+    }
+
+    if (table == nullptr)
+    {
         throw Error(std::format("Stat cannot be an artifact main stat: {} ({})", stat_type_to_string(stat),
                                 static_cast<int>(stat)));
     }
@@ -334,7 +339,7 @@ static StatType pick_new_substat(const Artifact& a)
     std::array<StatType, 10> substat_pool = build_substat_pool(a, pool_size);
     SZ_ASSERT(pool_size > 0);
 
-    std::array<int, substat_pool.size()> weights;
+    std::array<int, substat_pool.size()> weights = {};
 
     int total = 0;
     for (size_t i = 0; i < pool_size; ++i)
