@@ -377,12 +377,9 @@ static double calculate_crit_value(const Artifact& a)
     return (crit_rate * 2) + crit_dmg;
 }
 
-static StatType pick_new_substat(const Artifact& a)
+static StatType take_substat_from_pool(std::array<StatType, 10>& substat_pool, size_t& pool_size)
 {
-    size_t pool_size = 0;
-    std::array<StatType, 10> substat_pool = build_substat_pool(a, pool_size);
     SZ_ASSERT(pool_size > 0);
-
     std::array<int, substat_pool.size()> weights = {};
 
     int total = 0;
@@ -398,10 +395,21 @@ static StatType pick_new_substat(const Artifact& a)
         r -= weights[i];
         if (r < 0)
         {
-            return substat_pool[i];
+            const StatType picked = substat_pool[i];
+            std::shift_left(substat_pool.begin() + i, substat_pool.begin() + pool_size, 1);
+            --pool_size;
+            return picked;
         }
     }
     throw Error("Substat weight walk did not select a stat");
+}
+
+static StatType pick_new_substat(const Artifact& a)
+{
+    size_t pool_size = 0;
+    std::array<StatType, 10> substat_pool = build_substat_pool(a, pool_size);
+    SZ_ASSERT(pool_size > 0);
+    return take_substat_from_pool(substat_pool, pool_size);
 }
 
 Artifact generate_artifact(Rarity r)
@@ -415,9 +423,12 @@ Artifact generate_artifact(Rarity r)
 
     uint8_t starting_substats = get_number_of_starting_substats(new_artifact.rarity);
 
+    size_t pool_size = 0;
+    std::array<StatType, 10> substat_pool = build_substat_pool(new_artifact, pool_size);
+
     for (size_t i = 0; i < starting_substats; ++i)
     {
-        StatType picked = pick_new_substat(new_artifact);
+        StatType picked = take_substat_from_pool(substat_pool, pool_size);
         auto [value, quality] = roll_substat_value(picked);
         new_artifact.substats[i] = {.value = value, .rolls = {quality}, .stat = picked, .roll_count = 1};
         new_artifact.substat_count++;
