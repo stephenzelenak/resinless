@@ -54,6 +54,13 @@ static constexpr std::array<std::array<double, 4>, static_cast<size_t>(StatType:
     {0.0, 0.0, 0.0, 0.0},             // physical_dmg
 }};
 
+// Returns substat roll values by substat and RollQuality: low, mid_low, mid_high, high
+const std::array<double, 4>& get_substat_values(StatType stat)
+{
+    SZ_ASSERT(is_substat(stat));
+    return substat_values[static_cast<size_t>(stat)];
+}
+
 static constexpr std::array<bool, static_cast<size_t>(StatType::count)> substat_flags = {
     false, // none
     true,  // hp
@@ -521,16 +528,9 @@ void print_artifact(const Artifact& artifact, const std::vector<ArtifactSet>& se
     std::println();
 }
 
-// Returns substat roll values by substat and RollQuality: low, mid_low, mid_high, high
-const std::array<double, 4>& get_substat_values(StatType stat)
-{
-    SZ_ASSERT(is_substat(stat));
-    return substat_values[static_cast<size_t>(stat)];
-}
-
 SubstatRoll roll_substat_value(StatType stat)
 {
-    const std::array<double, 4> values = get_substat_values(stat);
+    const std::array<double, 4>& values = get_substat_values(stat);
     const int index = roll_int(0, 3);
 
     return SubstatRoll{.value = values[index], .quality = static_cast<RollQuality>(index)};
