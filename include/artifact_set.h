@@ -6,6 +6,7 @@
 #include <expected>
 #include <optional>
 #include <string>
+#include <string_view>
 #include <vector>
 
 namespace genshin {
@@ -22,7 +23,7 @@ struct ArtifactSet
 };
 
 auto load_artifact_sets() -> std::expected<std::vector<ArtifactSet>, std::string>;
-std::expected<uint16_t, std::string> find_set_index(const std::vector<ArtifactSet>& sets, const std::string& set_id);
+std::expected<uint16_t, std::string> find_set_index(const std::vector<ArtifactSet>& sets, std::string_view set_id);
 
 } // namespace genshin
 

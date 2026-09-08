@@ -5,6 +5,8 @@
 #include "json_loader.h"
 #include "utils.h"
 
+#include <format>
+
 namespace genshin {
 
 std::optional<std::string> get_optional_value_from_key(const nlohmann::json& json, const std::string& key)
@@ -54,7 +56,7 @@ auto load_artifact_sets() -> std::expected<std::vector<ArtifactSet>, std::string
     return artifact_sets;
 }
 
-std::expected<uint16_t, std::string> find_set_index(const std::vector<ArtifactSet>& sets, const std::string& set_id)
+std::expected<uint16_t, std::string> find_set_index(const std::vector<ArtifactSet>& sets, std::string_view set_id)
 {
     for (size_t i = 0; i < sets.size(); ++i)
     {
@@ -64,7 +66,7 @@ std::expected<uint16_t, std::string> find_set_index(const std::vector<ArtifactSe
         }
     }
 
-    return std::unexpected("Set index not found for: " + set_id);
+    return std::unexpected(std::format("Set index not found for: {}", set_id));
 }
 
 } // namespace genshin

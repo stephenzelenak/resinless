@@ -169,7 +169,7 @@ StatBlock calculate_total_stats(const Character& c, const std::vector<ArtifactSe
     return computed_stats;
 }
 
-std::optional<Character> find_character_by_id(const std::vector<Character>& characters, const std::string& character_id)
+std::optional<Character> find_character_by_id(const std::vector<Character>& characters, std::string_view character_id)
 {
     for (const auto& character : characters)
     {

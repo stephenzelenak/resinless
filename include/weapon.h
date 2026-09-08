@@ -5,6 +5,7 @@
 #include <expected>
 #include <optional>
 #include <string>
+#include <string_view>
 #include <vector>
 
 namespace genshin {
@@ -21,7 +22,7 @@ struct Weapon
 };
 
 auto load_weapons() -> std::expected<std::vector<Weapon>, std::string>;
-std::optional<Weapon> find_weapon_by_id(const std::vector<Weapon>& weapons, const std::string& weapon_id);
+std::optional<Weapon> find_weapon_by_id(const std::vector<Weapon>& weapons, std::string_view weapon_id);
 
 } // namespace genshin
 

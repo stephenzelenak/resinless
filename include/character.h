@@ -10,6 +10,7 @@
 #include <expected>
 #include <optional>
 #include <string>
+#include <string_view>
 #include <utility>
 #include <vector>
 
@@ -55,8 +56,7 @@ void equip_artifact(Character& c, const Artifact& a);
 SetPieceCounts count_set_pieces(const Character& c);
 StatBlock calculate_total_stats(const Character& c, const std::vector<ArtifactSet>& set_catalog,
                                 const SetPieceCounts& set_piece_counts);
-std::optional<Character> find_character_by_id(const std::vector<Character>& characters,
-                                              const std::string& character_id);
+std::optional<Character> find_character_by_id(const std::vector<Character>& characters, std::string_view character_id);
 
 void print_character_stats(const Character& c, const std::vector<ArtifactSet>& set_catalog);
 
