@@ -31,20 +31,56 @@ static constexpr StatType circlet_main_stat_pool[] = {
     StatType::hp_percent, StatType::atk_percent, StatType::def_percent,  StatType::elemental_mastery,
     StatType::crit_rate,  StatType::crit_dmg,    StatType::healing_bonus};
 
-static constexpr StatType all_substats[] = {StatType::hp,
-                                            StatType::atk,
-                                            StatType::def,
-                                            StatType::hp_percent,
-                                            StatType::atk_percent,
-                                            StatType::def_percent,
-                                            StatType::elemental_mastery,
-                                            StatType::energy_recharge,
-                                            StatType::crit_rate,
-                                            StatType::crit_dmg};
+static constexpr std::array<std::array<double, 4>, static_cast<size_t>(StatType::count)> substat_values = {{
+    {0.0, 0.0, 0.0, 0.0},             // none
+    {209.13, 239.00, 268.88, 298.75}, // hp
+    {13.62, 15.56, 17.51, 19.45},     // atk
+    {16.20, 18.52, 20.83, 23.15},     // def
+    {4.08, 4.66, 5.25, 5.83},         // hp_percent
+    {4.08, 4.66, 5.25, 5.83},         // atk_percent
+    {5.10, 5.83, 6.56, 7.29},         // def_percent
+    {16.32, 18.65, 20.98, 23.31},     // elemental_mastery
+    {4.53, 5.18, 5.83, 6.48},         // energy_recharge
+    {2.72, 3.11, 3.50, 3.89},         // crit_rate
+    {5.44, 6.22, 6.99, 7.77},         // crit_dmg
+    {0.0, 0.0, 0.0, 0.0},             // healing_bonus
+    {0.0, 0.0, 0.0, 0.0},             // pyro_dmg
+    {0.0, 0.0, 0.0, 0.0},             // hydro_dmg
+    {0.0, 0.0, 0.0, 0.0},             // cryo_dmg
+    {0.0, 0.0, 0.0, 0.0},             // electro_dmg
+    {0.0, 0.0, 0.0, 0.0},             // anemo_dmg
+    {0.0, 0.0, 0.0, 0.0},             // geo_dmg
+    {0.0, 0.0, 0.0, 0.0},             // dendro_dmg
+    {0.0, 0.0, 0.0, 0.0},             // physical_dmg
+}};
+
+static constexpr std::array<bool, static_cast<size_t>(StatType::count)> substat_flags = {
+    false, // none
+    true,  // hp
+    true,  // atk
+    true,  // def
+    true,  // hp_percent
+    true,  // atk_percent
+    true,  // def_percent
+    true,  // elemental_mastery
+    true,  // energy_recharge
+    true,  // crit_rate
+    true,  // crit_dmg
+    false, // healing_bonus
+    false, // pyro_dmg
+    false, // hydro_dmg
+    false, // cryo_dmg
+    false, // electro_dmg
+    false, // anemo_dmg
+    false, // geo_dmg
+    false, // dendro_dmg
+    false, // physical_dmg
+};
 
 bool is_substat(StatType stat)
 {
-    return std::ranges::contains(all_substats, stat);
+    SZ_ASSERT(stat < StatType::count);
+    return substat_flags[static_cast<size_t>(stat)];
 }
 
 // Each weights array must stay in the same order as its corresponding pool array
@@ -133,40 +169,33 @@ static constexpr double main_stat_healing_bonus[3][6] = {
 };
 // clang-format on
 
+static constexpr std::array<int, static_cast<size_t>(StatType::count)> substat_weights = {
+    0, // none
+    6, // hp
+    6, // atk
+    6, // def
+    4, // hp_percent
+    4, // atk_percent
+    4, // def_percent
+    4, // elemental_mastery
+    4, // energy_recharge
+    3, // crit_rate
+    3, // crit_dmg
+    0, // healing_bonus
+    0, // pyro_dmg
+    0, // hydro_dmg
+    0, // cryo_dmg
+    0, // electro_dmg
+    0, // anemo_dmg
+    0, // geo_dmg
+    0, // dendro_dmg
+    0  // physical_dmg
+};
+
 static int get_substat_weight(StatType stat)
 {
-    switch (stat)
-    {
-    case StatType::hp:
-    case StatType::atk:
-    case StatType::def:
-        return 6;
-
-    case StatType::hp_percent:
-    case StatType::atk_percent:
-    case StatType::def_percent:
-    case StatType::elemental_mastery:
-    case StatType::energy_recharge:
-        return 4;
-
-    case StatType::crit_rate:
-    case StatType::crit_dmg:
-        return 3;
-
-    case StatType::pyro_dmg:
-    case StatType::hydro_dmg:
-    case StatType::cryo_dmg:
-    case StatType::electro_dmg:
-    case StatType::anemo_dmg:
-    case StatType::geo_dmg:
-    case StatType::dendro_dmg:
-    case StatType::physical_dmg:
-    case StatType::healing_bonus:
-    case StatType::none:
-    case StatType::count:
-        break;
-    }
-    throw Error(std::format("Invalid substat type: {} ({})", stat_type_to_string(stat), static_cast<int>(stat)));
+    SZ_ASSERT(stat < StatType::count);
+    return substat_weights[static_cast<size_t>(stat)];
 }
 
 static std::array<StatType, 10> build_substat_pool(const Artifact& a, size_t& out_size)
@@ -174,12 +203,19 @@ static std::array<StatType, 10> build_substat_pool(const Artifact& a, size_t& ou
     std::array<StatType, 10> pool = {};
     out_size = 0;
 
-    for (const StatType& stat : all_substats)
+    for (size_t i = 0; i < static_cast<size_t>(StatType::count); ++i)
     {
+        const auto stat = static_cast<StatType>(i);
         if (stat == a.main_stat)
         {
             continue;
         }
+
+        if (!is_substat(stat))
+        {
+            continue;
+        }
+
         const auto match = std::find_if(a.substats.begin(), a.substats.begin() + a.substat_count,
                                         [&stat](const Affix& affix) { return affix.stat == stat; });
         if (match != a.substats.begin() + a.substat_count)
@@ -187,6 +223,7 @@ static std::array<StatType, 10> build_substat_pool(const Artifact& a, size_t& ou
             continue;
         }
 
+        SZ_ASSERT(out_size < pool.size());
         pool[out_size++] = stat;
     }
 
@@ -485,53 +522,10 @@ void print_artifact(const Artifact& artifact, const std::vector<ArtifactSet>& se
 }
 
 // Returns substat roll values by substat and RollQuality: low, mid_low, mid_high, high
-std::array<double, 4> get_substat_values(StatType stat)
+const std::array<double, 4>& get_substat_values(StatType stat)
 {
-    switch (stat)
-    {
-    case StatType::hp:
-        return {209.13, 239.00, 268.88, 298.75};
-
-    case StatType::atk:
-        return {13.62, 15.56, 17.51, 19.45};
-
-    case StatType::def:
-        return {16.20, 18.52, 20.83, 23.15};
-
-    case StatType::hp_percent:
-    case StatType::atk_percent:
-        return {4.08, 4.66, 5.25, 5.83};
-
-    case StatType::def_percent:
-        return {5.10, 5.83, 6.56, 7.29};
-
-    case StatType::elemental_mastery:
-        return {16.32, 18.65, 20.98, 23.31};
-
-    case StatType::energy_recharge:
-        return {4.53, 5.18, 5.83, 6.48};
-
-    case StatType::crit_rate:
-        return {2.72, 3.11, 3.50, 3.89};
-
-    case StatType::crit_dmg:
-        return {5.44, 6.22, 6.99, 7.77};
-
-    case StatType::pyro_dmg:
-    case StatType::hydro_dmg:
-    case StatType::cryo_dmg:
-    case StatType::electro_dmg:
-    case StatType::anemo_dmg:
-    case StatType::geo_dmg:
-    case StatType::dendro_dmg:
-    case StatType::physical_dmg:
-    case StatType::healing_bonus:
-    case StatType::none:
-    case StatType::count:
-        break;
-    }
-    throw Error(
-        std::format("Couldn't get roll value for substat: {} ({})", stat_type_to_string(stat), static_cast<int>(stat)));
+    SZ_ASSERT(is_substat(stat));
+    return substat_values[static_cast<size_t>(stat)];
 }
 
 SubstatRoll roll_substat_value(StatType stat)
