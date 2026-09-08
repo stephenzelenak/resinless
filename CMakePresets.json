@@ -64,6 +64,17 @@
             }
         },
         {
+            "name": "linux-gcc-profile",
+            "displayName": "Linux GCC Profile (optimized + symbols)",
+            "inherits": "linux-base",
+            "binaryDir": "${sourceDir}/build/linux-gcc-profile",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+                "CMAKE_CXX_COMPILER": "g++-14",
+                "CMAKE_CXX_FLAGS_RELWITHDEBINFO": "-O3 -g -fno-omit-frame-pointer -DNDEBUG"
+            }
+        },
+        {
             "name": "windows-msvc-debug",
             "displayName": "Windows MSVC Debug",
             "condition": {
@@ -116,6 +127,10 @@
         {
             "name": "linux-gcc-release",
             "configurePreset": "linux-gcc-release"
+        },
+        {
+            "name": "linux-gcc-profile",
+            "configurePreset": "linux-gcc-profile"
         },
         {
             "name": "windows-msvc-debug",
