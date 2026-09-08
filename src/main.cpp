@@ -1,3 +1,5 @@
+// resinless - simulates Genshin Impact artifact farming to show what a build becomes after N domain runs
+
 #include "args.h"
 #include "artifact.h"
 #include "artifact_set.h"
@@ -47,7 +49,6 @@ int main(int argc, char* argv[])
         std::chrono::duration_cast<std::chrono::seconds>(std::chrono::system_clock::now().time_since_epoch()).count());
 
     const uint32_t seed = args.seed.value_or(default_seed);
-    std::println("Seed: {}", seed);
     seed_rng(seed);
 
     try
@@ -121,7 +122,7 @@ int main(int argc, char* argv[])
         const Domain domain_to_run =
             unwrap(find_domain_by_set_id(domains, selected_artifact_set_index), "Could not find domain");
 
-        std::println("Starting simulation for character {}", character.name);
+        std::println("Starting simulation for character {} (seed: {})", character.name, seed);
         print_character_stats(character, artifact_sets);
 
         // main farming loop
@@ -163,7 +164,7 @@ int main(int argc, char* argv[])
         {
             if (artifact_slot.has_value())
             {
-                print_artifact(artifact_slot.value(), artifact_sets);
+                print_artifact(*artifact_slot, artifact_sets);
             }
         }
 
