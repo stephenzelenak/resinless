@@ -11,8 +11,8 @@ release: clang-release
 
 test: clang-test
 
-install: clang-release
-	cmake --install build/linux-clang-release
+install: gcc-release
+	cmake --install build/linux-gcc-release
 
 clang-debug:
 	cmake --preset linux-clang-debug
