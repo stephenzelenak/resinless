@@ -25,11 +25,47 @@ check_cxx_source_compiles([[
 ]] RESINLESS_HAS_REQUIRED_CXX23)
 
 if(NOT RESINLESS_HAS_REQUIRED_CXX23)
+    # CMake resolves and caches the compiler at project() time, so we cannot
+    # switch to a working one here — the most we can do is name one.
+    if(UNIX)
+        find_program(RESINLESS_NEWER_GXX NAMES g++-15 g++-14)
+    endif()
+
+    if(RESINLESS_NEWER_GXX)
+        set(RESINLESS_FIX_HINT
+"A suitable compiler is already installed:
+  ${RESINLESS_NEWER_GXX}
+
+The compiler is cached, so remove the build directory before reconfiguring:
+  rm -rf ${CMAKE_BINARY_DIR}
+  cmake --preset <name> -DCMAKE_CXX_COMPILER=${RESINLESS_NEWER_GXX}
+")
+    elseif(UNIX)
+        set(RESINLESS_FIX_HINT
+"No suitable compiler found. On Debian/Ubuntu:
+  sudo apt install g++-14
+  rm -rf ${CMAKE_BINARY_DIR}
+  cmake --preset <name> -DCMAKE_CXX_COMPILER=g++-14
+")
+    else()
+        set(RESINLESS_FIX_HINT
+"On Windows, update Visual Studio 2022 to a recent 17.x — <print> needs a
+newer MSVC STL than <expected> does, so a toolset new enough for one may
+still be too old for the other.
+")
+    endif()
+
     message(FATAL_ERROR
         "resinless requires C++23 library support including "
         "std::expected and std::print.\n"
-        "Compiler: ${CMAKE_CXX_COMPILER_ID} ${CMAKE_CXX_COMPILER_VERSION}\n"
-        "Try a new compiler / standard-library combination."
+        "  Compiler: ${CMAKE_CXX_COMPILER_ID} ${CMAKE_CXX_COMPILER_VERSION}\n"
+        "  Path:     ${CMAKE_CXX_COMPILER}\n"
+        "\n"
+        "The constraint is the standard library, not the compiler alone: "
+        "<print> arrived in libstdc++ 14, and clang uses libstdc++ by default "
+        "on Linux. Need GCC >= 14, or clang against libstdc++ >= 14.\n"
+        "\n"
+        "${RESINLESS_FIX_HINT}"
     )
 endif()
 
