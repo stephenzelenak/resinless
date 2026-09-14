@@ -132,16 +132,24 @@
  *  Assertions
  *=========================================================================*/
 
-#define SZ_ASSERT(expr)                                                                                                \
-    do                                                                                                                 \
-    {                                                                                                                  \
-        if (!(expr))                                                                                                   \
+#if defined(NDEBUG)
+
+#    define SZ_ASSERT(expr) ((void)sizeof((expr)))
+
+#else
+
+#    define SZ_ASSERT(expr)                                                                                            \
+        do                                                                                                             \
         {                                                                                                              \
-            fprintf(stderr, "[ASSERT] %s:%d: %s\n", __FILE__, __LINE__, #expr);                                        \
-            SZ_DEBUG_BREAK();                                                                                          \
-            abort();                                                                                                   \
-        }                                                                                                              \
-    } while (0)
+            if (!(expr))                                                                                               \
+            {                                                                                                          \
+                fprintf(stderr, "[ASSERT] %s:%d: %s\n", __FILE__, __LINE__, #expr);                                    \
+                SZ_DEBUG_BREAK();                                                                                      \
+                abort();                                                                                               \
+            }                                                                                                          \
+        } while (0)
+
+#endif
 
 #define SZ_TODO(msg)                                                                                                   \
     do                                                                                                                 \
