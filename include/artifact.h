@@ -38,7 +38,7 @@ struct Affix
 struct Artifact
 {
     double main_stat_value = 0.0;
-    std::array<Affix, 4> substats;
+    std::array<Affix, 4> substats = {};
     uint16_t set_index = 0; // position in the vector from load_artifact_sets(). Sets must not be reordered after load.
     Rarity rarity = Rarity::five_star;
     ArtifactSlot slot = ArtifactSlot::flower;

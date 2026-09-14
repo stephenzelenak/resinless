@@ -420,18 +420,20 @@ static StatType pick_new_substat(const Artifact& a)
 
 Artifact generate_artifact(Rarity r)
 {
-    Artifact new_artifact;
-    new_artifact.rarity = r;
+    const auto slot = static_cast<ArtifactSlot>(roll_int(0, 4));
+    const StatType main_stat = generate_main_stat(slot);
 
-    new_artifact.slot = static_cast<ArtifactSlot>(roll_int(0, 4));
-    new_artifact.main_stat = generate_main_stat(new_artifact.slot);
-    new_artifact.main_stat_value = get_main_stat_value(r, new_artifact.main_stat, 0);
-
-    uint8_t starting_substats = get_number_of_starting_substats(new_artifact.rarity);
+    Artifact new_artifact = {
+        .main_stat_value = get_main_stat_value(r, main_stat, 0),
+        .rarity = r,
+        .slot = slot,
+        .main_stat = main_stat,
+    };
 
     size_t pool_size = 0;
     std::array<StatType, SUBSTAT_TYPE_COUNT> substat_pool = build_substat_pool(new_artifact, pool_size);
 
+    uint8_t starting_substats = get_number_of_starting_substats(new_artifact.rarity);
     for (size_t i = 0; i < starting_substats; ++i)
     {
         StatType picked = take_substat_from_pool(substat_pool, pool_size);
@@ -538,7 +540,6 @@ void print_artifact(const Artifact& artifact, const std::vector<ArtifactSet>& se
     }
 
     std::println("Substats:");
-
     for (size_t i = 0; i < artifact.substat_count; ++i)
     {
         const Affix& substat = artifact.substats[i];
@@ -551,7 +552,6 @@ SubstatRoll roll_substat_value(StatType stat)
 {
     const std::array<double, 4>& values = get_substat_values(stat);
     const int index = roll_int(0, 3);
-
     return SubstatRoll{.value = values[index], .quality = static_cast<RollQuality>(index)};
 }
 
