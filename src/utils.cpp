@@ -1,8 +1,10 @@
 #include "utils.h"
 
 #include "artifact.h"
+#include "error.h"
 #include "genshin_types.h"
-#include "szlib.h"
+
+#include <format>
 
 namespace genshin {
 
@@ -19,8 +21,7 @@ WeaponType weapon_type_from_string(const std::string& s)
     if (s == "bow")
         return WeaponType::bow;
 
-    SZ_ASSERT(false);
-    return WeaponType::none;
+    throw Error(std::format("Invalid weapon type: \"{}\"", s));
 }
 
 std::string weapon_type_to_string(const WeaponType w)
@@ -63,8 +64,7 @@ Element element_from_string(const std::string& s)
     if (s == "none")
         return Element::none;
 
-    SZ_ASSERT(false);
-    return Element::none;
+    throw Error(std::format("Invalid element type: \"{}\"", s));
 }
 
 std::string element_to_string(const Element e)
@@ -135,8 +135,7 @@ StatType stat_type_from_string(const std::string& s)
     if (s == "physical_dmg")
         return StatType::physical_dmg;
 
-    SZ_ASSERT(false);
-    return StatType::none;
+    throw Error(std::format("Invalid stat type: \"{}\"", s));
 }
 
 std::string stat_type_to_string(StatType s)
