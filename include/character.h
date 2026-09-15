@@ -54,6 +54,7 @@ struct SetPieceCounts
 auto load_characters() -> std::expected<std::vector<Character>, std::string>;
 void equip_artifact(Character& c, const Artifact& a);
 SetPieceCounts count_set_pieces(const Character& c);
+int plan_progress(const SetPieceCounts& counts, const std::vector<std::pair<uint16_t, int>>& plan);
 StatBlock calculate_total_stats(const Character& c, const std::vector<ArtifactSet>& set_catalog,
                                 const SetPieceCounts& set_piece_counts);
 std::optional<Character> find_character_by_id(const std::vector<Character>& characters, std::string_view character_id);

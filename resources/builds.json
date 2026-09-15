@@ -1956,6 +1956,9 @@
             "character_id": "keqing",
             "name": "aggravate",
             "weapon": "primordial_jade_cutter",
+            "set_plan": {
+                "thundering_fury": 4
+            },
             "farm_set": "thundering_fury",
             "stat_weights": {
                 "hp": 0,

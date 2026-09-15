@@ -18,6 +18,7 @@ struct Build
     std::vector<std::string> tags;
     std::string weapon;
     std::string farm_set;
+    std::vector<std::pair<std::string, int>> set_plan;
     StatBlock stat_weights;
 };
 

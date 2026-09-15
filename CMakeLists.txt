@@ -130,6 +130,7 @@ if(BUILD_TESTING)
     add_test_executable(substat_distribution_test)
     add_test_executable(build_data_test)
     add_test_executable(find_builds_test)
+    add_test_executable(plan_progress_test)
 endif()
 
 install(TARGETS resinless

@@ -11,6 +11,8 @@
 
 using namespace genshin;
 
+constexpr int MAX_SET_PLAN_PIECES = 5;
+
 // TEST: Every build's character_id, weapon, and farm_set resolve against the
 // catalogs, and the build's weapon type matches the character's weapon type.
 // Guards the JSON data the way substat_distribution_test guards the stat system:
@@ -60,6 +62,29 @@ int main()
             if (!set_index)
             {
                 std::println(stderr, "{}: unknown farm_set \"{}\"", label, build.farm_set);
+                errors++;
+            }
+
+            int plan_pieces = 0;
+            for (const auto& [set, count] : build.set_plan)
+            {
+                if (count < 1)
+                {
+                    std::println(stderr, "{}: set plan \"{}\" has invalid piece count: {}", label, set, count);
+                    errors++;
+                }
+                std::expected<uint16_t, std::string> plan_set_index = find_set_index(sets.value(), set);
+                if (!plan_set_index)
+                {
+                    std::println(stderr, "{}: unknown set_plan \"{}\"", label, set);
+                    errors++;
+                }
+                plan_pieces += count;
+            }
+            if (plan_pieces > MAX_SET_PLAN_PIECES)
+            {
+                std::println(stderr, "{}: set_plan asks for {} pieces, max is {}", label, plan_pieces,
+                             MAX_SET_PLAN_PIECES);
                 errors++;
             }
         }

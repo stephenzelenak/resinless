@@ -43,7 +43,7 @@ int main(int argc, char* argv[])
         std::println(stderr, "{}", parsed.error());
         return EXIT_FAILURE;
     }
-    const Args args = *parsed;
+    const Args& args = *parsed;
 
     const auto default_seed = static_cast<uint32_t>(
         std::chrono::duration_cast<std::chrono::seconds>(std::chrono::system_clock::now().time_since_epoch()).count());
@@ -115,6 +115,14 @@ int main(int argc, char* argv[])
         const uint16_t selected_artifact_set_index =
             unwrap(find_set_index(artifact_sets, character_build->farm_set), "Could not find set index");
 
+        std::vector<std::pair<uint16_t, int>> set_plan = {};
+        for (const auto& [set_id, required] : character_build->set_plan)
+        {
+            const uint16_t index =
+                unwrap(find_set_index(artifact_sets, set_id), std::format("Unknown set \"{}\" in set_plan", set_id));
+            set_plan.push_back({index, required});
+        }
+
         ResinPool resin_pool;
 
         const std::vector<Domain> domains = unwrap(load_domains(artifact_sets), "Could not load domains");
@@ -125,9 +133,15 @@ int main(int argc, char* argv[])
         std::println("Starting simulation for character {} (seed: {})", character.name, seed);
         print_character_stats(character, artifact_sets);
 
+        auto evaluate_build = [&]() -> std::pair<int, double> {
+            return {plan_progress(count_set_pieces(character), set_plan),
+                    score_build(character, character_build->stat_weights, artifact_sets)};
+        };
+
         // main farming loop
         std::println("Running {} ({})", character.name, character_build->name);
-        double current_score = score_build(character, character_build->stat_weights, artifact_sets);
+
+        std::pair<int, double> current = evaluate_build();
         for (size_t i = 0; i < args.runs; ++i)
         {
             std::array<std::optional<Artifact>, 2> artifact_drops = run_domain(domain_to_run, resin_pool);
@@ -145,13 +159,14 @@ int main(int argc, char* argv[])
                 level_artifact_to_max(*drop);
 
                 equip_artifact(character, *drop);
-                const double new_score = score_build(character, character_build->stat_weights, artifact_sets);
+                const std::pair<int, double> candidate = evaluate_build();
 
-                if (new_score > current_score)
+                if (candidate > current)
                 {
-                    SZ_DBG("[Run %zu] Upgrade: %s (%.2f -> %.2f)", i, artifact_slot_to_string(drop_slot).c_str(),
-                           current_score, new_score);
-                    current_score = new_score;
+                    SZ_DBG("[Run %zu] Upgrade: %s (%.2f -> %.2f) (plan progress: %d -> %d)", i,
+                           artifact_slot_to_string(drop_slot).c_str(), current.second, candidate.second, current.first,
+                           candidate.first);
+                    current = candidate;
                 }
                 else
                 {

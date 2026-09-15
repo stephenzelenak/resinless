@@ -29,11 +29,9 @@ auto load_builds() -> std::expected<std::vector<Build>, std::string>
                            .tags = {},
                            .weapon = build["weapon"],
                            .farm_set = build["farm_set"],
+                           .set_plan = {},
                            .stat_weights = {}};
-        for (const auto& [key, value] : build["stat_weights"].items())
-        {
-            new_build.stat_weights[stat_type_from_string(key)] = value;
-        }
+
         if (build.contains("aliases"))
         {
             for (const auto& alias : build["aliases"].items())
@@ -46,14 +44,29 @@ auto load_builds() -> std::expected<std::vector<Build>, std::string>
         }
         if (build.contains("tags"))
         {
-            for (const auto& alias : build["tags"].items())
+            for (const auto& tag : build["tags"].items())
             {
-                if (!alias.value().empty())
+                if (!tag.value().empty())
                 {
-                    new_build.tags.push_back(alias.value());
+                    new_build.tags.push_back(tag.value());
                 }
             }
         }
+        if (build.contains("set_plan"))
+        {
+            for (const auto& [key, value] : build["set_plan"].items())
+            {
+                std::pair<std::string, int> entry = {};
+                entry.first = key;
+                entry.second = value;
+                new_build.set_plan.push_back(entry);
+            }
+        }
+        for (const auto& [key, value] : build["stat_weights"].items())
+        {
+            new_build.stat_weights[stat_type_from_string(key)] = value;
+        }
+
         builds.push_back(std::move(new_build));
     }
 

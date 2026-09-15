@@ -7,6 +7,7 @@
 #include "json_loader.h"
 #include "utils.h"
 
+#include <algorithm>
 #include <cstdint>
 #include <print>
 
@@ -98,6 +99,23 @@ SetPieceCounts count_set_pieces(const Character& c)
     }
 
     return result;
+}
+
+int plan_progress(const SetPieceCounts& counts, const std::vector<std::pair<uint16_t, int>>& plan)
+{
+    int total = 0;
+    for (const auto& [set, count] : counts)
+    {
+        for (const auto& [plan_set, required] : plan)
+        {
+            if (plan_set == set)
+            {
+                total += std::min(required, count);
+            }
+        }
+    }
+
+    return total;
 }
 
 static void apply_stat(StatBlock& computed_stats, const StatBlock& base_stats, double atk_base, StatType stat,

@@ -22,6 +22,7 @@ int main()
                                .tags = {"off_field", "sub_dps", "support"},
                                .weapon = "favonius_sword",
                                .farm_set = "emblem_of_severed_fate",
+                               .set_plan = {},
                                .stat_weights = {}});
 
         test_builds.push_back({.character_id = "xiangling",
@@ -30,6 +31,7 @@ int main()
                                .tags = {"off_field", "sub_dps"},
                                .weapon = "the_catch",
                                .farm_set = "emblem_of_severed_fate",
+                               .set_plan = {},
                                .stat_weights = {}});
 
         // TEST: Xingqiu lookup
