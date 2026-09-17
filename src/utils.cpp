@@ -224,4 +224,3 @@ std::string rarity_to_string(Rarity r)
 }
 
 } // namespace genshin
-

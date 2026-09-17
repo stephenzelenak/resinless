@@ -85,4 +85,3 @@ std::optional<Domain> find_domain_by_set_id(const std::vector<Domain>& domains, 
 }
 
 } // namespace genshin
-

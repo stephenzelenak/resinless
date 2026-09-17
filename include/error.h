@@ -52,4 +52,3 @@ template <typename T> T unwrap(std::optional<T> value, std::string_view context)
 }
 
 } // namespace genshin
-

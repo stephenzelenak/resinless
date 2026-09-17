@@ -109,4 +109,3 @@ double score_build(const Character& character, const StatBlock& weights, const s
 }
 
 } // namespace genshin
-

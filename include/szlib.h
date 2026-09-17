@@ -218,4 +218,3 @@ extern "C"
 #endif
 
 #endif /* SZLIB_H */
-

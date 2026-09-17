@@ -1,28 +1,42 @@
-# Basic formatting rules for C++ using clang-format
+# Basic formatting rules for C/C++
 
 Language: Cpp
 BasedOnStyle: Microsoft
-IndentWidth: 4            # Use 4 spaces for indentation
-TabWidth: 4               # Width of tab characters
-UseTab: Never             # Never use tabs, only spaces
-AccessModifierOffset: -4
 
-# Braces settings
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+ContinuationIndentWidth: 4
+
+AccessModifierOffset: -4
+EmptyLineAfterAccessModifier: Never
+EmptyLineBeforeAccessModifier: LogicalBlock
+
+# Braces
 BreakBeforeBraces: Custom
 BraceWrapping:
-  AfterClass: true             # Put braces on the next line after class definition
-  AfterControlStatement: true  # Always place braces after control statements (e.g., if, for)
-  AfterEnum: true              # Place braces after enum declaration
-  AfterFunction: true          # Place braces after function definitions
-  AfterNamespace: false        # Namespace braces stay on the same line
-  BeforeCatch: true            # Place catch braces on a new line
-  BeforeElse: true             # Place else braces on a new line
-  SplitEmptyFunction: false    # Keep empty functions on one line
-  SplitEmptyRecord: true       # Split empty classes into two lines
+  AfterClass: true
+  AfterControlStatement: Always
+  AfterEnum: true
+  AfterFunction: true
+  AfterNamespace: false
+  AfterStruct: true
+  AfterUnion: true
+  AfterExternBlock: true
+  BeforeCatch: true
+  BeforeElse: true
+  BeforeLambdaBody: false
+  BeforeWhile: false
+  IndentBraces: false
+  SplitEmptyFunction: false
+  SplitEmptyRecord: true
 
-# Column limit and alignment
-ColumnLimit: 120             # Set maximum line length to 120 characters
-AlignTrailingComments: true  # Align trailing comments
+# Line length and alignment
+ColumnLimit: 120
+
+AlignTrailingComments:
+  Kind: Always
+  OverEmptyLines: 0
 
 AlignConsecutiveDeclarations:
   Enabled: false
@@ -34,16 +48,27 @@ AlignConsecutiveAssignments:
   AcrossEmptyLines: false
   AcrossComments: false
 
+# Short constructs
+AllowShortBlocksOnASingleLine: Never
+AllowShortCaseLabelsOnASingleLine: false
 AllowShortEnumsOnASingleLine: false
-InsertNewlineAtEOF: true
-IndentPPDirectives: AfterHash
+AllowShortFunctionsOnASingleLine: None
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLambdasOnASingleLine: Inline
+AllowShortLoopsOnASingleLine: false
 
-# Control statements
-AllowShortIfStatementsOnASingleLine: false  # Always split if-else statements into multiple lines
-
-# Miscellaneous settings
-KeepEmptyLinesAtEOF: true
-SortIncludes: false                   # Don't automatically sort using directives
-SpaceBeforeParens: ControlStatements  # Add space before parentheses in control statements
+# Pointers / references
+DerivePointerAlignment: false
 PointerAlignment: Left
+ReferenceAlignment: Pointer
 
+# Preprocessor
+IndentPPDirectives: AfterHash
+PPIndentWidth: 4
+
+# Miscellaneous
+InsertNewlineAtEOF: true
+KeepEmptyLinesAtEOF: false
+
+SortIncludes: false
+SpaceBeforeParens: ControlStatements

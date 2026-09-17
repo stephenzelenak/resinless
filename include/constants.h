@@ -39,4 +39,3 @@ inline std::filesystem::path data_dir()
 #endif
 }
 } // namespace genshin
-

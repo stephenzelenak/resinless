@@ -29,4 +29,3 @@ std::vector<Build> find_builds_by_tag(const std::vector<Build>& builds, std::str
                                       std::string_view tag);
 
 } // namespace genshin
-

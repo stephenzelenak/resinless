@@ -13,4 +13,3 @@ double score_artifact(const Artifact& artifact, const StatBlock& weights);
 double score_build(const Character& character, const StatBlock& weights, const std::vector<ArtifactSet>& set_catalog);
 
 } // namespace genshin
-

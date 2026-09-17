@@ -21,4 +21,3 @@ auto load_json(const std::filesystem::path& path) -> std::expected<nlohmann::jso
     }
 }
 } // namespace genshin
-

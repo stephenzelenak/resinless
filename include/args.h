@@ -19,4 +19,3 @@ struct Args
 auto parse_args(int argc, char* argv[]) -> std::expected<Args, std::string>;
 
 } // namespace genshin
-

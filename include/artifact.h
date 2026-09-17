@@ -66,4 +66,3 @@ const std::array<double, 4>& get_substat_values(StatType stat);
 SubstatRoll roll_substat_value(StatType stat);
 
 } // namespace genshin
-

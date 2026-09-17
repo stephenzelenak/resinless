@@ -228,6 +228,7 @@ static std::array<StatType, SUBSTAT_TYPE_COUNT> build_substat_pool(const Artifac
 
         const auto match = std::find_if(a.substats.begin(), a.substats.begin() + a.substat_count,
                                         [&stat](const Affix& affix) { return affix.stat == stat; });
+
         if (match != a.substats.begin() + a.substat_count)
         {
             continue;
@@ -556,4 +557,3 @@ SubstatRoll roll_substat_value(StatType stat)
 }
 
 } // namespace genshin
-

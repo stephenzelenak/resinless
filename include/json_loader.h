@@ -10,4 +10,3 @@ namespace genshin {
 auto load_json(const std::filesystem::path& path) -> std::expected<nlohmann::json, std::string>;
 
 } // namespace genshin
-

@@ -85,4 +85,3 @@ enum class WeaponType : uint8_t
 };
 
 } // namespace genshin
-

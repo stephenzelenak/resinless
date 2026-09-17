@@ -30,4 +30,3 @@ inline bool roll_chance(double probability)
 }
 
 } // namespace genshin
-

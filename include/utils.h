@@ -21,4 +21,3 @@ std::string artifact_slot_to_string(ArtifactSlot slot);
 std::string rarity_to_string(Rarity r);
 
 } // namespace genshin
-

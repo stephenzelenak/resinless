@@ -26,4 +26,3 @@ auto load_artifact_sets() -> std::expected<std::vector<ArtifactSet>, std::string
 std::expected<uint16_t, std::string> find_set_index(const std::vector<ArtifactSet>& sets, std::string_view set_id);
 
 } // namespace genshin
-

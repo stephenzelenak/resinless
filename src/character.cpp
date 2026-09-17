@@ -254,4 +254,3 @@ void print_character_stats(const Character& c, const std::vector<ArtifactSet>& s
 }
 
 } // namespace genshin
-

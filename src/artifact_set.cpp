@@ -70,4 +70,3 @@ std::expected<uint16_t, std::string> find_set_index(const std::vector<ArtifactSe
 }
 
 } // namespace genshin
-

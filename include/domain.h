@@ -29,4 +29,3 @@ auto run_domain(const Domain& domain, ResinPool& resin_pool) -> std::array<std::
 std::optional<Domain> find_domain_by_set_id(const std::vector<Domain>& domains, uint16_t set_id);
 
 } // namespace genshin
-

@@ -50,4 +50,3 @@ std::optional<Weapon> find_weapon_by_id(const std::vector<Weapon>& weapons, std:
 }
 
 } // namespace genshin
-

@@ -10,4 +10,3 @@ struct ResinPool
 };
 
 } // namespace genshin
-

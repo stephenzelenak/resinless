@@ -133,13 +133,13 @@ int main(int argc, char* argv[])
         std::println("Starting simulation for character {} (seed: {})", character.name, seed);
         print_character_stats(character, artifact_sets);
 
+        // main farming loop
+        std::println("Running {} ({})", character.name, character_build->name);
+
         auto evaluate_build = [&]() -> std::pair<int, double> {
             return {plan_progress(count_set_pieces(character), set_plan),
                     score_build(character, character_build->stat_weights, artifact_sets)};
         };
-
-        // main farming loop
-        std::println("Running {} ({})", character.name, character_build->name);
 
         std::pair<int, double> current = evaluate_build();
         for (size_t i = 0; i < args.runs; ++i)
@@ -199,4 +199,3 @@ int main(int argc, char* argv[])
 
     return 0;
 }
-

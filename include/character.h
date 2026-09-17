@@ -62,4 +62,3 @@ std::optional<Character> find_character_by_id(const std::vector<Character>& char
 void print_character_stats(const Character& c, const std::vector<ArtifactSet>& set_catalog);
 
 } // namespace genshin
-
