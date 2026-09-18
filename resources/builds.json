@@ -5,6 +5,9 @@
             "character_id": "aether",
             "name": "anemo_support",
             "weapon": "favonius_sword",
+            "set_plan": {
+                "viridescent_venerer": 4
+            },
             "farm_set": "viridescent_venerer",
             "stat_weights": {
                 "hp": 0,
@@ -38,6 +41,9 @@
             "character_id": "aether",
             "name": "dendro_support",
             "weapon": "sapwood_blade",
+            "set_plan": {
+                "deepwood_memories": 4
+            },
             "farm_set": "deepwood_memories",
             "stat_weights": {
                 "hp": 0,
@@ -71,6 +77,9 @@
             "character_id": "aino",
             "name": "lunar_reaction_support",
             "weapon": "master_key",
+            "set_plan": {
+                "silken_moons_serenade": 4
+            },
             "farm_set": "silken_moons_serenade",
             "stat_weights": {
                 "hp": 0,
@@ -102,6 +111,9 @@
             "character_id": "albedo",
             "name": "off_field_geo",
             "weapon": "cinnabar_spindle",
+            "set_plan": {
+                "golden_troupe": 4
+            },
             "farm_set": "golden_troupe",
             "stat_weights": {
                 "hp": 0,
@@ -134,6 +146,9 @@
             "character_id": "alhaitham",
             "name": "spread",
             "weapon": "light_of_foliar_incision",
+            "set_plan": {
+                "gilded_dreams": 4
+            },
             "farm_set": "gilded_dreams",
             "stat_weights": {
                 "hp": 0,
@@ -166,6 +181,9 @@
             "character_id": "aloy",
             "name": "freeze_burst_dps",
             "weapon": "polar_star",
+            "set_plan": {
+                "blizzard_strayer": 4
+            },
             "farm_set": "blizzard_strayer",
             "stat_weights": {
                 "hp": 0,
@@ -201,6 +219,9 @@
             "character_id": "amber",
             "name": "charged_melt",
             "weapon": "amos_bow",
+            "set_plan": {
+                "wanderers_troupe": 4
+            },
             "farm_set": "wanderers_troupe",
             "stat_weights": {
                 "hp": 0,
@@ -233,6 +254,9 @@
             "character_id": "arataki_itto",
             "name": "geo_hypercarry",
             "weapon": "redhorn_stonethresher",
+            "set_plan": {
+                "husk_of_opulent_dreams": 4
+            },
             "farm_set": "husk_of_opulent_dreams",
             "stat_weights": {
                 "hp": 0,
@@ -268,6 +292,9 @@
             "character_id": "arlecchino",
             "name": "vaporize",
             "weapon": "crimson_moons_semblance",
+            "set_plan": {
+                "fragment_of_harmonic_whimsy": 4
+            },
             "farm_set": "fragment_of_harmonic_whimsy",
             "stat_weights": {
                 "hp": 0,
@@ -303,6 +330,9 @@
             "character_id": "arlecchino",
             "name": "melt",
             "weapon": "crimson_moons_semblance",
+            "set_plan": {
+                "fragment_of_harmonic_whimsy": 4
+            },
             "farm_set": "fragment_of_harmonic_whimsy",
             "stat_weights": {
                 "hp": 0,
@@ -338,6 +368,9 @@
             "character_id": "arlecchino",
             "name": "overload",
             "weapon": "crimson_moons_semblance",
+            "set_plan": {
+                "fragment_of_harmonic_whimsy": 4
+            },
             "farm_set": "fragment_of_harmonic_whimsy",
             "stat_weights": {
                 "hp": 0,
@@ -373,6 +406,9 @@
             "character_id": "baizhu",
             "name": "dendro_healer",
             "weapon": "jadefalls_splendor",
+            "set_plan": {
+                "deepwood_memories": 4
+            },
             "farm_set": "deepwood_memories",
             "stat_weights": {
                 "hp": 0.2,
@@ -404,6 +440,9 @@
             "character_id": "barbara",
             "name": "healer_driver",
             "weapon": "everlasting_moonglow",
+            "set_plan": {
+                "ocean_hued_clam": 4
+            },
             "farm_set": "ocean_hued_clam",
             "stat_weights": {
                 "hp": 0.2,
@@ -436,6 +475,9 @@
             "character_id": "barbara",
             "name": "nilou_bloom_driver",
             "weapon": "sacrificial_fragments",
+            "set_plan": {
+                "flower_of_paradise_lost": 4
+            },
             "farm_set": "flower_of_paradise_lost",
             "stat_weights": {
                 "hp": 0.15,
@@ -471,6 +513,9 @@
             "character_id": "beidou",
             "name": "electro_charged",
             "weapon": "serpent_spine",
+            "set_plan": {
+                "emblem_of_severed_fate": 4
+            },
             "farm_set": "emblem_of_severed_fate",
             "stat_weights": {
                 "hp": 0,
@@ -506,6 +551,9 @@
             "character_id": "bennett",
             "name": "burst_support",
             "weapon": "skyward_blade",
+            "set_plan": {
+                "noblesse_oblige": 4
+            },
             "farm_set": "noblesse_oblige",
             "stat_weights": {
                 "hp": 0.15,
@@ -538,6 +586,9 @@
             "character_id": "candace",
             "name": "normal_attack_support",
             "weapon": "favonius_lance",
+            "set_plan": {
+                "noblesse_oblige": 4
+            },
             "farm_set": "noblesse_oblige",
             "stat_weights": {
                 "hp": 0.2,
@@ -569,6 +620,9 @@
             "character_id": "charlotte",
             "name": "team_healer",
             "weapon": "oathsworn_eye",
+            "set_plan": {
+                "song_of_days_past": 4
+            },
             "farm_set": "song_of_days_past",
             "stat_weights": {
                 "hp": 0,
@@ -600,6 +654,9 @@
             "character_id": "chasca",
             "name": "rainbow_hypercarry",
             "weapon": "astral_vultures_crimson_plumage",
+            "set_plan": {
+                "obsidian_codex": 4
+            },
             "farm_set": "obsidian_codex",
             "stat_weights": {
                 "hp": 0,
@@ -635,6 +692,9 @@
             "character_id": "chevreuse",
             "name": "overload_support",
             "weapon": "rightful_reward",
+            "set_plan": {
+                "song_of_days_past": 4
+            },
             "farm_set": "song_of_days_past",
             "stat_weights": {
                 "hp": 0.2,
@@ -667,6 +727,9 @@
             "character_id": "chiori",
             "name": "off_field_geo",
             "weapon": "uraku_misugiri",
+            "set_plan": {
+                "golden_troupe": 4
+            },
             "farm_set": "golden_troupe",
             "stat_weights": {
                 "hp": 0,
@@ -698,6 +761,9 @@
             "character_id": "chongyun",
             "name": "reverse_melt_burst",
             "weapon": "wolfs_gravestone",
+            "set_plan": {
+                "noblesse_oblige": 4
+            },
             "farm_set": "noblesse_oblige",
             "stat_weights": {
                 "hp": 0,
@@ -733,6 +799,9 @@
             "character_id": "citlali",
             "name": "melt_freeze_support",
             "weapon": "starcallers_watch",
+            "set_plan": {
+                "scroll_of_the_hero_of_cinder_city": 4
+            },
             "farm_set": "scroll_of_the_hero_of_cinder_city",
             "stat_weights": {
                 "hp": 0,
@@ -765,6 +834,9 @@
             "character_id": "clorinde",
             "name": "aggravate",
             "weapon": "absolution",
+            "set_plan": {
+                "fragment_of_harmonic_whimsy": 4
+            },
             "farm_set": "fragment_of_harmonic_whimsy",
             "stat_weights": {
                 "hp": 0,
@@ -797,6 +869,9 @@
             "character_id": "collei",
             "name": "dendro_enabler",
             "weapon": "elegy_for_the_end",
+            "set_plan": {
+                "deepwood_memories": 4
+            },
             "farm_set": "deepwood_memories",
             "stat_weights": {
                 "hp": 0,
@@ -829,6 +904,9 @@
             "character_id": "columbina",
             "name": "lunar_reaction_support",
             "weapon": "nocturnes_curtain_call",
+            "set_plan": {
+                "silken_moons_serenade": 4
+            },
             "farm_set": "silken_moons_serenade",
             "stat_weights": {
                 "hp": 0.15,
@@ -860,6 +938,9 @@
             "character_id": "cyno",
             "name": "quickbloom",
             "weapon": "staff_of_the_scarlet_sands",
+            "set_plan": {
+                "gilded_dreams": 4
+            },
             "farm_set": "gilded_dreams",
             "stat_weights": {
                 "hp": 0,
@@ -892,6 +973,9 @@
             "character_id": "dahlia",
             "name": "shield_support",
             "weapon": "favonius_sword",
+            "set_plan": {
+                "noblesse_oblige": 4
+            },
             "farm_set": "noblesse_oblige",
             "stat_weights": {
                 "hp": 0.2,
@@ -923,6 +1007,9 @@
             "character_id": "dehya",
             "name": "burgeon",
             "weapon": "mailed_flower",
+            "set_plan": {
+                "flower_of_paradise_lost": 4
+            },
             "farm_set": "flower_of_paradise_lost",
             "stat_weights": {
                 "hp": 0.1,
@@ -954,6 +1041,9 @@
             "character_id": "dehya",
             "name": "off_field_burning",
             "weapon": "beacon_of_the_reed_sea",
+            "set_plan": {
+                "vourukashas_glow": 4
+            },
             "farm_set": "vourukashas_glow",
             "stat_weights": {
                 "hp": 0.1,
@@ -985,6 +1075,9 @@
             "character_id": "diluc",
             "name": "plunge_vaporize",
             "weapon": "wolfs_gravestone",
+            "set_plan": {
+                "crimson_witch_of_flames": 4
+            },
             "farm_set": "crimson_witch_of_flames",
             "stat_weights": {
                 "hp": 0,
@@ -1021,6 +1114,9 @@
             "character_id": "diona",
             "name": "shield_healer",
             "weapon": "sacrificial_bow",
+            "set_plan": {
+                "noblesse_oblige": 4
+            },
             "farm_set": "noblesse_oblige",
             "stat_weights": {
                 "hp": 0.2,
@@ -1053,6 +1149,9 @@
             "character_id": "dori",
             "name": "burst_healer",
             "weapon": "favonius_greatsword",
+            "set_plan": {
+                "ocean_hued_clam": 4
+            },
             "farm_set": "ocean_hued_clam",
             "stat_weights": {
                 "hp": 0.15,
@@ -1084,6 +1183,9 @@
             "character_id": "durin",
             "name": "off_field_hexerei",
             "weapon": "athame_artis",
+            "set_plan": {
+                "a_day_carved_from_rising_winds": 4
+            },
             "farm_set": "a_day_carved_from_rising_winds",
             "stat_weights": {
                 "hp": 0,
@@ -1115,6 +1217,9 @@
             "character_id": "emilie",
             "name": "burning_off_field",
             "weapon": "lumidouce_elegy",
+            "set_plan": {
+                "unfinished_reverie": 4
+            },
             "farm_set": "unfinished_reverie",
             "stat_weights": {
                 "hp": 0,
@@ -1146,6 +1251,9 @@
             "character_id": "escoffier",
             "name": "freeze_off_field",
             "weapon": "symphonist_of_scents",
+            "set_plan": {
+                "golden_troupe": 4
+            },
             "farm_set": "golden_troupe",
             "stat_weights": {
                 "hp": 0,
@@ -1179,6 +1287,9 @@
             "character_id": "eula",
             "name": "physical_hypercarry",
             "weapon": "song_of_broken_pines",
+            "set_plan": {
+                "pale_flame": 4
+            },
             "farm_set": "pale_flame",
             "stat_weights": {
                 "hp": 0,
@@ -1215,6 +1326,9 @@
             "character_id": "faruzan",
             "name": "anemo_support",
             "weapon": "elegy_for_the_end",
+            "set_plan": {
+                "emblem_of_severed_fate": 4
+            },
             "farm_set": "emblem_of_severed_fate",
             "stat_weights": {
                 "hp": 0,
@@ -1246,6 +1360,9 @@
             "character_id": "fischl",
             "name": "aggravate_off_field",
             "weapon": "aqua_simulacra",
+            "set_plan": {
+                "golden_troupe": 4
+            },
             "farm_set": "golden_troupe",
             "stat_weights": {
                 "hp": 0,
@@ -1277,6 +1394,9 @@
             "character_id": "flins",
             "name": "lunar_charged_carry",
             "weapon": "bloodsoaked_ruins",
+            "set_plan": {
+                "night_of_the_skys_unveiling": 4
+            },
             "farm_set": "night_of_the_skys_unveiling",
             "stat_weights": {
                 "hp": 0,
@@ -1309,6 +1429,9 @@
             "character_id": "freminet",
             "name": "physical_shatter",
             "weapon": "song_of_broken_pines",
+            "set_plan": {
+                "pale_flame": 4
+            },
             "farm_set": "pale_flame",
             "stat_weights": {
                 "hp": 0,
@@ -1341,6 +1464,9 @@
             "character_id": "furina",
             "name": "off_field_support",
             "weapon": "splendor_of_tranquil_waters",
+            "set_plan": {
+                "golden_troupe": 4
+            },
             "farm_set": "golden_troupe",
             "stat_weights": {
                 "hp": 0.15,
@@ -1374,6 +1500,9 @@
             "character_id": "gaming",
             "name": "plunge_vaporize",
             "weapon": "serpent_spine",
+            "set_plan": {
+                "marechaussee_hunter": 4
+            },
             "farm_set": "marechaussee_hunter",
             "stat_weights": {
                 "hp": 0,
@@ -1407,6 +1536,9 @@
             "character_id": "ganyu",
             "name": "freeze",
             "weapon": "amos_bow",
+            "set_plan": {
+                "blizzard_strayer": 4
+            },
             "farm_set": "blizzard_strayer",
             "stat_weights": {
                 "hp": 0,
@@ -1440,6 +1572,9 @@
             "character_id": "ganyu",
             "name": "melt",
             "weapon": "hunters_path",
+            "set_plan": {
+                "wanderers_troupe": 4
+            },
             "farm_set": "wanderers_troupe",
             "stat_weights": {
                 "hp": 0,
@@ -1473,6 +1608,9 @@
             "character_id": "gorou",
             "name": "geo_def_support",
             "weapon": "favonius_warbow",
+            "set_plan": {
+                "the_exile": 4
+            },
             "farm_set": "the_exile",
             "stat_weights": {
                 "hp": 0,
@@ -1504,6 +1642,9 @@
             "character_id": "hu_tao",
             "name": "vaporize",
             "weapon": "staff_of_homa",
+            "set_plan": {
+                "crimson_witch_of_flames": 4
+            },
             "farm_set": "crimson_witch_of_flames",
             "stat_weights": {
                 "hp": 0.15,
@@ -1536,6 +1677,9 @@
             "character_id": "hu_tao",
             "name": "furina",
             "weapon": "staff_of_homa",
+            "set_plan": {
+                "marechaussee_hunter": 4
+            },
             "farm_set": "marechaussee_hunter",
             "stat_weights": {
                 "hp": 0.15,
@@ -1568,6 +1712,9 @@
             "character_id": "iansan",
             "name": "attack_buffer",
             "weapon": "favonius_lance",
+            "set_plan": {
+                "scroll_of_the_hero_of_cinder_city": 4
+            },
             "farm_set": "scroll_of_the_hero_of_cinder_city",
             "stat_weights": {
                 "hp": 0,
@@ -1599,6 +1746,9 @@
             "character_id": "ifa",
             "name": "electro_charged_driver",
             "weapon": "vivid_notions",
+            "set_plan": {
+                "viridescent_venerer": 4
+            },
             "farm_set": "viridescent_venerer",
             "stat_weights": {
                 "hp": 0,
@@ -1635,6 +1785,9 @@
             "character_id": "illuga",
             "name": "lunar_crystallize_support",
             "weapon": "favonius_lance",
+            "set_plan": {
+                "silken_moons_serenade": 4
+            },
             "farm_set": "silken_moons_serenade",
             "stat_weights": {
                 "hp": 0,
@@ -1666,6 +1819,9 @@
             "character_id": "ineffa",
             "name": "lunar_charged_off_field",
             "weapon": "fractured_halo",
+            "set_plan": {
+                "aubade_of_morningstar_and_moon": 4
+            },
             "farm_set": "aubade_of_morningstar_and_moon",
             "stat_weights": {
                 "hp": 0,
@@ -1697,6 +1853,9 @@
             "character_id": "jahoda",
             "name": "anemo_healer_support",
             "weapon": "favonius_warbow",
+            "set_plan": {
+                "viridescent_venerer": 4
+            },
             "farm_set": "viridescent_venerer",
             "stat_weights": {
                 "hp": 0,
@@ -1728,6 +1887,9 @@
             "character_id": "jean",
             "name": "viridescent_healer",
             "weapon": "favonius_sword",
+            "set_plan": {
+                "viridescent_venerer": 4
+            },
             "farm_set": "viridescent_venerer",
             "stat_weights": {
                 "hp": 0,
@@ -1762,6 +1924,9 @@
             "character_id": "kachina",
             "name": "geo_scroll_support",
             "weapon": "favonius_lance",
+            "set_plan": {
+                "scroll_of_the_hero_of_cinder_city": 4
+            },
             "farm_set": "scroll_of_the_hero_of_cinder_city",
             "stat_weights": {
                 "hp": 0,
@@ -1794,6 +1959,9 @@
             "character_id": "kaedehara_kazuha",
             "name": "swirl_support",
             "weapon": "freedom_sworn",
+            "set_plan": {
+                "viridescent_venerer": 4
+            },
             "farm_set": "viridescent_venerer",
             "stat_weights": {
                 "hp": 0,
@@ -1825,6 +1993,9 @@
             "character_id": "kaeya",
             "name": "freeze_off_field",
             "weapon": "mistsplitter_reforged",
+            "set_plan": {
+                "blizzard_strayer": 4
+            },
             "farm_set": "blizzard_strayer",
             "stat_weights": {
                 "hp": 0,
@@ -1856,6 +2027,9 @@
             "character_id": "kamisato_ayaka",
             "name": "freeze",
             "weapon": "mistsplitter_reforged",
+            "set_plan": {
+                "blizzard_strayer": 4
+            },
             "farm_set": "blizzard_strayer",
             "stat_weights": {
                 "hp": 0,
@@ -1888,6 +2062,9 @@
             "character_id": "kamisato_ayato",
             "name": "electro_charged_driver",
             "weapon": "haran_geppaku_futsu",
+            "set_plan": {
+                "echoes_of_an_offering": 4
+            },
             "farm_set": "echoes_of_an_offering",
             "stat_weights": {
                 "hp": 0,
@@ -1924,6 +2101,9 @@
             "character_id": "kaveh",
             "name": "bloom_driver",
             "weapon": "mailed_flower",
+            "set_plan": {
+                "flower_of_paradise_lost": 4
+            },
             "farm_set": "flower_of_paradise_lost",
             "stat_weights": {
                 "hp": 0,
@@ -1991,6 +2171,9 @@
             "character_id": "keqing",
             "name": "quickbloom",
             "weapon": "freedom_sworn",
+            "set_plan": {
+                "thundering_fury": 4
+            },
             "farm_set": "thundering_fury",
             "stat_weights": {
                 "hp": 0,
@@ -2023,6 +2206,9 @@
             "character_id": "kinich",
             "name": "burning_carry",
             "weapon": "fang_of_the_mountain_king",
+            "set_plan": {
+                "obsidian_codex": 4
+            },
             "farm_set": "obsidian_codex",
             "stat_weights": {
                 "hp": 0,
@@ -2055,6 +2241,9 @@
             "character_id": "kirara",
             "name": "dendro_shield_support",
             "weapon": "key_of_khaj_nisut",
+            "set_plan": {
+                "deepwood_memories": 4
+            },
             "farm_set": "deepwood_memories",
             "stat_weights": {
                 "hp": 0.2,
@@ -2086,6 +2275,9 @@
             "character_id": "klee",
             "name": "mono_pyro",
             "weapon": "lost_prayer_to_the_sacred_winds",
+            "set_plan": {
+                "crimson_witch_of_flames": 4
+            },
             "farm_set": "crimson_witch_of_flames",
             "stat_weights": {
                 "hp": 0,
@@ -2118,6 +2310,9 @@
             "character_id": "kujou_sara",
             "name": "electro_burst_support",
             "weapon": "skyward_harp",
+            "set_plan": {
+                "emblem_of_severed_fate": 4
+            },
             "farm_set": "emblem_of_severed_fate",
             "stat_weights": {
                 "hp": 0,
@@ -2149,6 +2344,9 @@
             "character_id": "kuki_shinobu",
             "name": "aggravate_healer",
             "weapon": "key_of_khaj_nisut",
+            "set_plan": {
+                "tenacity_of_the_millelith": 4
+            },
             "farm_set": "tenacity_of_the_millelith",
             "stat_weights": {
                 "hp": 0.15,
@@ -2180,6 +2378,9 @@
             "character_id": "kuki_shinobu",
             "name": "hyperbloom",
             "weapon": "freedom_sworn",
+            "set_plan": {
+                "flower_of_paradise_lost": 4
+            },
             "farm_set": "flower_of_paradise_lost",
             "stat_weights": {
                 "hp": 0.1,
@@ -2212,6 +2413,9 @@
             "character_id": "lan_yan",
             "name": "anemo_shield_support",
             "weapon": "favonius_codex",
+            "set_plan": {
+                "viridescent_venerer": 4
+            },
             "farm_set": "viridescent_venerer",
             "stat_weights": {
                 "hp": 0,
@@ -2243,6 +2447,9 @@
             "character_id": "lauma",
             "name": "lunar_bloom_support",
             "weapon": "nightweavers_looking_glass",
+            "set_plan": {
+                "deepwood_memories": 4
+            },
             "farm_set": "deepwood_memories",
             "stat_weights": {
                 "hp": 0,
@@ -2274,6 +2481,9 @@
             "character_id": "layla",
             "name": "cryo_shield_support",
             "weapon": "key_of_khaj_nisut",
+            "set_plan": {
+                "tenacity_of_the_millelith": 4
+            },
             "farm_set": "tenacity_of_the_millelith",
             "stat_weights": {
                 "hp": 0.2,
@@ -2305,6 +2515,9 @@
             "character_id": "linnea",
             "name": "lunar_crystallize_support",
             "weapon": "golden_frostbound_oath",
+            "set_plan": {
+                "aubade_of_morningstar_and_moon": 4
+            },
             "farm_set": "aubade_of_morningstar_and_moon",
             "stat_weights": {
                 "hp": 0,
@@ -2336,6 +2549,9 @@
             "character_id": "lisa",
             "name": "aggravate",
             "weapon": "kaguras_verity",
+            "set_plan": {
+                "gilded_dreams": 4
+            },
             "farm_set": "gilded_dreams",
             "stat_weights": {
                 "hp": 0,
@@ -2368,6 +2584,9 @@
             "character_id": "lohen",
             "name": "hexerei_cryo_carry",
             "weapon": "disaster_and_remorse",
+            "set_plan": {
+                "a_day_carved_from_rising_winds": 4
+            },
             "farm_set": "a_day_carved_from_rising_winds",
             "stat_weights": {
                 "hp": 0,
@@ -2400,6 +2619,9 @@
             "character_id": "lumine",
             "name": "anemo_support",
             "weapon": "favonius_sword",
+            "set_plan": {
+                "viridescent_venerer": 4
+            },
             "farm_set": "viridescent_venerer",
             "stat_weights": {
                 "hp": 0,
@@ -2433,6 +2655,9 @@
             "character_id": "lumine",
             "name": "dendro_support",
             "weapon": "sapwood_blade",
+            "set_plan": {
+                "deepwood_memories": 4
+            },
             "farm_set": "deepwood_memories",
             "stat_weights": {
                 "hp": 0,
@@ -2466,6 +2691,9 @@
             "character_id": "lynette",
             "name": "anemo_support",
             "weapon": "favonius_sword",
+            "set_plan": {
+                "viridescent_venerer": 4
+            },
             "farm_set": "viridescent_venerer",
             "stat_weights": {
                 "hp": 0,
@@ -2497,6 +2725,9 @@
             "character_id": "lyney",
             "name": "mono_pyro",
             "weapon": "the_first_great_magic",
+            "set_plan": {
+                "marechaussee_hunter": 4
+            },
             "farm_set": "marechaussee_hunter",
             "stat_weights": {
                 "hp": 0,
@@ -2530,6 +2761,9 @@
             "character_id": "manekin",
             "name": "elemental_driver",
             "weapon": "iron_sting",
+            "set_plan": {
+                "gladiators_finale": 4
+            },
             "farm_set": "gladiators_finale",
             "stat_weights": {
                 "hp": 0,
@@ -2561,6 +2795,9 @@
             "character_id": "manekina",
             "name": "elemental_driver",
             "weapon": "iron_sting",
+            "set_plan": {
+                "gladiators_finale": 4
+            },
             "farm_set": "gladiators_finale",
             "stat_weights": {
                 "hp": 0,
@@ -2592,6 +2829,9 @@
             "character_id": "mavuika",
             "name": "vaporize_carry",
             "weapon": "a_thousand_blazing_suns",
+            "set_plan": {
+                "obsidian_codex": 4
+            },
             "farm_set": "obsidian_codex",
             "stat_weights": {
                 "hp": 0,
@@ -2628,6 +2868,9 @@
             "character_id": "mavuika",
             "name": "overload",
             "weapon": "a_thousand_blazing_suns",
+            "set_plan": {
+                "obsidian_codex": 4
+            },
             "farm_set": "obsidian_codex",
             "stat_weights": {
                 "hp": 0,
@@ -2664,6 +2907,9 @@
             "character_id": "mika",
             "name": "physical_support_healer",
             "weapon": "favonius_lance",
+            "set_plan": {
+                "song_of_days_past": 4
+            },
             "farm_set": "song_of_days_past",
             "stat_weights": {
                 "hp": 0.15,
@@ -2696,6 +2942,9 @@
             "character_id": "mona",
             "name": "omen_support",
             "weapon": "thrilling_tales_of_dragon_slayers",
+            "set_plan": {
+                "noblesse_oblige": 4
+            },
             "farm_set": "noblesse_oblige",
             "stat_weights": {
                 "hp": 0,
@@ -2727,6 +2976,9 @@
             "character_id": "mona",
             "name": "vaporize_nuke",
             "weapon": "the_widsith",
+            "set_plan": {
+                "emblem_of_severed_fate": 4
+            },
             "farm_set": "emblem_of_severed_fate",
             "stat_weights": {
                 "hp": 0,
@@ -2758,6 +3010,9 @@
             "character_id": "mualani",
             "name": "vaporize_carry",
             "weapon": "surfs_up",
+            "set_plan": {
+                "obsidian_codex": 4
+            },
             "farm_set": "obsidian_codex",
             "stat_weights": {
                 "hp": 0.15,
@@ -2794,6 +3049,9 @@
             "character_id": "nahida",
             "name": "dendro_reaction_support",
             "weapon": "a_thousand_floating_dreams",
+            "set_plan": {
+                "deepwood_memories": 4
+            },
             "farm_set": "deepwood_memories",
             "stat_weights": {
                 "hp": 0,
@@ -2826,6 +3084,9 @@
             "character_id": "navia",
             "name": "crystallize_carry",
             "weapon": "verdict",
+            "set_plan": {
+                "nighttime_whispers_in_the_echoing_woods": 4
+            },
             "farm_set": "nighttime_whispers_in_the_echoing_woods",
             "stat_weights": {
                 "hp": 0,
@@ -2858,6 +3119,9 @@
             "character_id": "nefer",
             "name": "lunar_bloom_carry",
             "weapon": "reliquary_of_truth",
+            "set_plan": {
+                "night_of_the_skys_unveiling": 4
+            },
             "farm_set": "night_of_the_skys_unveiling",
             "stat_weights": {
                 "hp": 0,
@@ -2890,6 +3154,9 @@
             "character_id": "neuvillette",
             "name": "charged_attack_carry",
             "weapon": "tome_of_the_eternal_flow",
+            "set_plan": {
+                "marechaussee_hunter": 4
+            },
             "farm_set": "marechaussee_hunter",
             "stat_weights": {
                 "hp": 0.15,
@@ -2923,6 +3190,9 @@
             "character_id": "nicole",
             "name": "hexerei_shield_buffer",
             "weapon": "angelos_heptades",
+            "set_plan": {
+                "celestial_gift": 4
+            },
             "farm_set": "celestial_gift",
             "stat_weights": {
                 "hp": 0,
@@ -2955,6 +3225,9 @@
             "character_id": "nilou",
             "name": "bountiful_bloom",
             "weapon": "key_of_khaj_nisut",
+            "set_plan": {
+                "vourukashas_glow": 4
+            },
             "farm_set": "vourukashas_glow",
             "stat_weights": {
                 "hp": 0.2,
@@ -2990,6 +3263,9 @@
             "character_id": "ningguang",
             "name": "geo_carry",
             "weapon": "lost_prayer_to_the_sacred_winds",
+            "set_plan": {
+                "nighttime_whispers_in_the_echoing_woods": 4
+            },
             "farm_set": "nighttime_whispers_in_the_echoing_woods",
             "stat_weights": {
                 "hp": 0,
@@ -3021,6 +3297,9 @@
             "character_id": "noelle",
             "name": "geo_carry_healer",
             "weapon": "redhorn_stonethresher",
+            "set_plan": {
+                "husk_of_opulent_dreams": 4
+            },
             "farm_set": "husk_of_opulent_dreams",
             "stat_weights": {
                 "hp": 0,
@@ -3053,6 +3332,9 @@
             "character_id": "ororon",
             "name": "electro_charged_support",
             "weapon": "elegy_for_the_end",
+            "set_plan": {
+                "scroll_of_the_hero_of_cinder_city": 4
+            },
             "farm_set": "scroll_of_the_hero_of_cinder_city",
             "stat_weights": {
                 "hp": 0,
@@ -3088,6 +3370,9 @@
             "character_id": "prune",
             "name": "hexerei_sub_dps",
             "weapon": "nocturnes_curtain_call",
+            "set_plan": {
+                "a_day_carved_from_rising_winds": 4
+            },
             "farm_set": "a_day_carved_from_rising_winds",
             "stat_weights": {
                 "hp": 0,
@@ -3119,6 +3404,9 @@
             "character_id": "qiqi",
             "name": "clam_healer",
             "weapon": "sacrificial_sword",
+            "set_plan": {
+                "ocean_hued_clam": 4
+            },
             "farm_set": "ocean_hued_clam",
             "stat_weights": {
                 "hp": 0,
@@ -3150,6 +3438,9 @@
             "character_id": "raiden_shogun",
             "name": "burst_hypercarry",
             "weapon": "engulfing_lightning",
+            "set_plan": {
+                "emblem_of_severed_fate": 4
+            },
             "farm_set": "emblem_of_severed_fate",
             "stat_weights": {
                 "hp": 0,
@@ -3186,6 +3477,9 @@
             "character_id": "raiden_shogun",
             "name": "hyperbloom",
             "weapon": "dragons_bane",
+            "set_plan": {
+                "flower_of_paradise_lost": 4
+            },
             "farm_set": "flower_of_paradise_lost",
             "stat_weights": {
                 "hp": 0,
@@ -3217,6 +3511,9 @@
             "character_id": "razor",
             "name": "physical_hypercarry",
             "weapon": "song_of_broken_pines",
+            "set_plan": {
+                "disenchantment_in_deep_shadow": 4
+            },
             "farm_set": "disenchantment_in_deep_shadow",
             "stat_weights": {
                 "hp": 0,
@@ -3253,6 +3550,9 @@
             "character_id": "rosaria",
             "name": "reverse_melt",
             "weapon": "staff_of_the_scarlet_sands",
+            "set_plan": {
+                "gilded_dreams": 4
+            },
             "farm_set": "gilded_dreams",
             "stat_weights": {
                 "hp": 0,
@@ -3288,6 +3588,9 @@
             "character_id": "sangonomiya_kokomi",
             "name": "hydro_driver_healer",
             "weapon": "everlasting_moonglow",
+            "set_plan": {
+                "ocean_hued_clam": 4
+            },
             "farm_set": "ocean_hued_clam",
             "stat_weights": {
                 "hp": 0.15,
@@ -3323,6 +3626,9 @@
             "character_id": "sayu",
             "name": "swirl_healer",
             "weapon": "favonius_greatsword",
+            "set_plan": {
+                "viridescent_venerer": 4
+            },
             "farm_set": "viridescent_venerer",
             "stat_weights": {
                 "hp": 0,
@@ -3354,6 +3660,9 @@
             "character_id": "sethos",
             "name": "aggravate_carry",
             "weapon": "hunters_path",
+            "set_plan": {
+                "gilded_dreams": 4
+            },
             "farm_set": "gilded_dreams",
             "stat_weights": {
                 "hp": 0,
@@ -3386,6 +3695,9 @@
             "character_id": "shenhe",
             "name": "cryo_buffer",
             "weapon": "calamity_queller",
+            "set_plan": {
+                "noblesse_oblige": 4
+            },
             "farm_set": "noblesse_oblige",
             "stat_weights": {
                 "hp": 0,
@@ -3417,6 +3729,9 @@
             "character_id": "shikanoin_heizou",
             "name": "anemo_driver",
             "weapon": "lost_prayer_to_the_sacred_winds",
+            "set_plan": {
+                "viridescent_venerer": 4
+            },
             "farm_set": "viridescent_venerer",
             "stat_weights": {
                 "hp": 0,
@@ -3448,6 +3763,9 @@
             "character_id": "sigewinne",
             "name": "team_healer",
             "weapon": "silvershower_heartstrings",
+            "set_plan": {
+                "song_of_days_past": 4
+            },
             "farm_set": "song_of_days_past",
             "stat_weights": {
                 "hp": 0.2,
@@ -3479,6 +3797,9 @@
             "character_id": "skirk",
             "name": "freeze",
             "weapon": "azurelight",
+            "set_plan": {
+                "finale_of_the_deep_galleries": 4
+            },
             "farm_set": "finale_of_the_deep_galleries",
             "stat_weights": {
                 "hp": 0,
@@ -3512,6 +3833,9 @@
             "character_id": "sucrose",
             "name": "swirl_driver",
             "weapon": "sacrificial_fragments",
+            "set_plan": {
+                "viridescent_venerer": 4
+            },
             "farm_set": "viridescent_venerer",
             "stat_weights": {
                 "hp": 0,
@@ -3544,6 +3868,9 @@
             "character_id": "tartaglia",
             "name": "international_driver",
             "weapon": "polar_star",
+            "set_plan": {
+                "nymphs_dream": 4
+            },
             "farm_set": "nymphs_dream",
             "stat_weights": {
                 "hp": 0,
@@ -3580,6 +3907,9 @@
             "character_id": "thoma",
             "name": "burgeon",
             "weapon": "kitain_cross_spear",
+            "set_plan": {
+                "flower_of_paradise_lost": 4
+            },
             "farm_set": "flower_of_paradise_lost",
             "stat_weights": {
                 "hp": 0.1,
@@ -3611,6 +3941,9 @@
             "character_id": "thoma",
             "name": "shield_support",
             "weapon": "favonius_lance",
+            "set_plan": {
+                "tenacity_of_the_millelith": 4
+            },
             "farm_set": "tenacity_of_the_millelith",
             "stat_weights": {
                 "hp": 0.2,
@@ -3642,6 +3975,9 @@
             "character_id": "tighnari",
             "name": "spread",
             "weapon": "hunters_path",
+            "set_plan": {
+                "wanderers_troupe": 4
+            },
             "farm_set": "wanderers_troupe",
             "stat_weights": {
                 "hp": 0,
@@ -3674,6 +4010,9 @@
             "character_id": "varesa",
             "name": "plunge_carry",
             "weapon": "vivid_notions",
+            "set_plan": {
+                "long_nights_oath": 4
+            },
             "farm_set": "long_nights_oath",
             "stat_weights": {
                 "hp": 0,
@@ -3707,6 +4046,9 @@
             "character_id": "varka",
             "name": "hexerei_on_field_carry",
             "weapon": "gest_of_the_mighty_wolf",
+            "set_plan": {
+                "a_day_carved_from_rising_winds": 4
+            },
             "farm_set": "a_day_carved_from_rising_winds",
             "stat_weights": {
                 "hp": 0,
@@ -3739,6 +4081,9 @@
             "character_id": "venti",
             "name": "swirl_support",
             "weapon": "elegy_for_the_end",
+            "set_plan": {
+                "viridescent_venerer": 4
+            },
             "farm_set": "viridescent_venerer",
             "stat_weights": {
                 "hp": 0,
@@ -3770,6 +4115,9 @@
             "character_id": "venti",
             "name": "hexerei_on_field_carry",
             "weapon": "the_daybreak_chronicles",
+            "set_plan": {
+                "a_day_carved_from_rising_winds": 4
+            },
             "farm_set": "a_day_carved_from_rising_winds",
             "stat_weights": {
                 "hp": 0,
@@ -3801,6 +4149,9 @@
             "character_id": "wanderer",
             "name": "anemo_hypercarry",
             "weapon": "tulaytullahs_remembrance",
+            "set_plan": {
+                "desert_pavilion_chronicle": 4
+            },
             "farm_set": "desert_pavilion_chronicle",
             "stat_weights": {
                 "hp": 0,
@@ -3836,6 +4187,9 @@
             "character_id": "wriothesley",
             "name": "melt_carry",
             "weapon": "cashflow_supervision",
+            "set_plan": {
+                "marechaussee_hunter": 4
+            },
             "farm_set": "marechaussee_hunter",
             "stat_weights": {
                 "hp": 0,
@@ -3868,6 +4222,9 @@
             "character_id": "xiangling",
             "name": "vaporize_off_field",
             "weapon": "the_catch",
+            "set_plan": {
+                "emblem_of_severed_fate": 4
+            },
             "farm_set": "emblem_of_severed_fate",
             "stat_weights": {
                 "hp": 0,
@@ -3902,6 +4259,9 @@
             "character_id": "xianyun",
             "name": "plunge_support_healer",
             "weapon": "cranes_echoing_call",
+            "set_plan": {
+                "viridescent_venerer": 4
+            },
             "farm_set": "viridescent_venerer",
             "stat_weights": {
                 "hp": 0,
@@ -3935,6 +4295,9 @@
             "character_id": "xiao",
             "name": "plunge_hypercarry",
             "weapon": "primordial_jade_winged_spear",
+            "set_plan": {
+                "vermillion_hereafter": 4
+            },
             "farm_set": "vermillion_hereafter",
             "stat_weights": {
                 "hp": 0,
@@ -3971,6 +4334,9 @@
             "character_id": "xilonen",
             "name": "geo_support_healer",
             "weapon": "peak_patrol_song",
+            "set_plan": {
+                "scroll_of_the_hero_of_cinder_city": 4
+            },
             "farm_set": "scroll_of_the_hero_of_cinder_city",
             "stat_weights": {
                 "hp": 0,
@@ -4003,6 +4369,9 @@
             "character_id": "xingqiu",
             "name": "vaporize_off_field",
             "weapon": "favonius_sword",
+            "set_plan": {
+                "emblem_of_severed_fate": 4
+            },
             "farm_set": "emblem_of_severed_fate",
             "stat_weights": {
                 "hp": 0,
@@ -4038,6 +4407,9 @@
             "character_id": "xinyan",
             "name": "physical_carry",
             "weapon": "redhorn_stonethresher",
+            "set_plan": {
+                "pale_flame": 4
+            },
             "farm_set": "pale_flame",
             "stat_weights": {
                 "hp": 0,
@@ -4070,6 +4442,9 @@
             "character_id": "yae_miko",
             "name": "aggravate_off_field",
             "weapon": "kaguras_verity",
+            "set_plan": {
+                "golden_troupe": 4
+            },
             "farm_set": "golden_troupe",
             "stat_weights": {
                 "hp": 0,
@@ -4101,6 +4476,9 @@
             "character_id": "yanfei",
             "name": "vaporize_carry",
             "weapon": "lost_prayer_to_the_sacred_winds",
+            "set_plan": {
+                "crimson_witch_of_flames": 4
+            },
             "farm_set": "crimson_witch_of_flames",
             "stat_weights": {
                 "hp": 0,
@@ -4136,6 +4514,9 @@
             "character_id": "yaoyao",
             "name": "dendro_healer",
             "weapon": "favonius_lance",
+            "set_plan": {
+                "deepwood_memories": 4
+            },
             "farm_set": "deepwood_memories",
             "stat_weights": {
                 "hp": 0.15,
@@ -4167,6 +4548,9 @@
             "character_id": "yelan",
             "name": "off_field_hydro",
             "weapon": "aqua_simulacra",
+            "set_plan": {
+                "emblem_of_severed_fate": 4
+            },
             "farm_set": "emblem_of_severed_fate",
             "stat_weights": {
                 "hp": 0.15,
@@ -4199,6 +4583,9 @@
             "character_id": "yoimiya",
             "name": "vaporize_carry",
             "weapon": "thundering_pulse",
+            "set_plan": {
+                "shimenawas_reminiscence": 4
+            },
             "farm_set": "shimenawas_reminiscence",
             "stat_weights": {
                 "hp": 0,
@@ -4236,6 +4623,9 @@
             "character_id": "yumemizuki_mizuki",
             "name": "swirl_driver_healer",
             "weapon": "sunny_morning_sleep_in",
+            "set_plan": {
+                "viridescent_venerer": 4
+            },
             "farm_set": "viridescent_venerer",
             "stat_weights": {
                 "hp": 0,
@@ -4268,6 +4658,9 @@
             "character_id": "yun_jin",
             "name": "normal_attack_buffer",
             "weapon": "favonius_lance",
+            "set_plan": {
+                "husk_of_opulent_dreams": 4
+            },
             "farm_set": "husk_of_opulent_dreams",
             "stat_weights": {
                 "hp": 0,
@@ -4299,6 +4692,9 @@
             "character_id": "zhongli",
             "name": "shield_support",
             "weapon": "black_tassel",
+            "set_plan": {
+                "tenacity_of_the_millelith": 4
+            },
             "farm_set": "tenacity_of_the_millelith",
             "stat_weights": {
                 "hp": 0.2,
@@ -4330,6 +4726,9 @@
             "character_id": "zibai",
             "name": "lunar_crystallize_carry",
             "weapon": "lightbearing_moonshard",
+            "set_plan": {
+                "night_of_the_skys_unveiling": 4
+            },
             "farm_set": "night_of_the_skys_unveiling",
             "stat_weights": {
                 "hp": 0,
