@@ -497,15 +497,9 @@ StatType generate_main_stat(ArtifactSlot slot)
     throw Error(std::format("Couldn't get main stat for artifact slot: {}", artifact_slot_to_string(slot)));
 }
 
-void level_artifact_once(Artifact& a)
+static void roll_substat_upgrade(Artifact& a)
 {
-    SZ_ASSERT(a.level < get_max_artifact_level(a.rarity));
-
-    ++a.level;
-    a.main_stat_value = get_main_stat_value(a.rarity, a.main_stat, a.level);
-
     const bool should_roll = (a.level % 4) == 0;
-
     if (should_roll)
     {
         if (a.substat_count < 4)
@@ -531,6 +525,15 @@ void level_artifact_once(Artifact& a)
     }
 }
 
+void level_artifact_once(Artifact& a)
+{
+    SZ_ASSERT(a.level < get_max_artifact_level(a.rarity));
+
+    ++a.level;
+    a.main_stat_value = get_main_stat_value(a.rarity, a.main_stat, a.level);
+    roll_substat_upgrade(a);
+}
+
 void level_artifact_to_max(Artifact& a)
 {
     SZ_ASSERT(a.level < get_max_artifact_level(a.rarity));
@@ -538,8 +541,10 @@ void level_artifact_to_max(Artifact& a)
     uint8_t max_artifact_level = get_max_artifact_level(a.rarity);
     while (a.level < max_artifact_level)
     {
-        level_artifact_once(a);
+        ++a.level;
+        roll_substat_upgrade(a);
     }
+    a.main_stat_value = get_main_stat_value(a.rarity, a.main_stat, a.level);
 }
 
 void print_artifact(const Artifact& artifact, const std::vector<ArtifactSet>& set_catalog)
