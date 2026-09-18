@@ -8,6 +8,7 @@
 
 namespace genshin {
 
+static constexpr size_t SUBSTAT_TYPE_COUNT = 10;
 struct ArtifactSet;
 
 enum class ArtifactSlot : uint8_t
@@ -51,6 +52,12 @@ struct SubstatRoll
 {
     double value;
     RollQuality quality;
+};
+
+struct SubstatPool
+{
+    std::array<StatType, SUBSTAT_TYPE_COUNT> stats;
+    size_t size;
 };
 
 Artifact generate_artifact(Rarity r);

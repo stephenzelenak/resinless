@@ -170,7 +170,6 @@ static constexpr std::array<bool, static_cast<size_t>(StatType::count)> stat_is_
     false, // physical_dmg
 };
 
-static constexpr size_t SUBSTAT_TYPE_COUNT = 10;
 static_assert(std::ranges::count(stat_is_substat, true) == SUBSTAT_TYPE_COUNT);
 
 bool is_substat(StatType stat)
@@ -208,10 +207,35 @@ static int get_substat_weight(StatType stat)
     return substat_weights[static_cast<size_t>(stat)];
 }
 
-static std::array<StatType, SUBSTAT_TYPE_COUNT> build_substat_pool(const Artifact& a, size_t& out_size)
+static constexpr std::array<SubstatPool, static_cast<size_t>(StatType::count)> substat_pools = [] {
+    std::array<SubstatPool, static_cast<size_t>(StatType::count)> pools = {};
+
+    // main stat
+    for (size_t i = 0; i < static_cast<size_t>(StatType::count); ++i)
+    {
+        const auto main_stat = static_cast<StatType>(i);
+        // substats
+        for (size_t j = 0; j < static_cast<size_t>(StatType::count); ++j)
+        {
+            const auto stat = static_cast<StatType>(j);
+            if (stat == main_stat)
+            {
+                continue;
+            }
+            if (!stat_is_substat[j])
+            {
+                continue;
+            }
+            pools[i].stats[pools[i].size++] = stat;
+        }
+    }
+
+    return pools;
+}();
+
+static SubstatPool build_substat_pool(const Artifact& a)
 {
-    std::array<StatType, SUBSTAT_TYPE_COUNT> pool = {};
-    out_size = 0;
+    SubstatPool pool = {};
 
     for (size_t i = 0; i < static_cast<size_t>(StatType::count); ++i)
     {
@@ -234,8 +258,7 @@ static std::array<StatType, SUBSTAT_TYPE_COUNT> build_substat_pool(const Artifac
             continue;
         }
 
-        SZ_ASSERT(out_size < pool.size());
-        pool[out_size++] = stat;
+        pool.stats[pool.size++] = stat;
     }
 
     return pool;
@@ -384,27 +407,27 @@ static double calculate_crit_value(const Artifact& a)
     return (crit_rate * 2) + crit_dmg;
 }
 
-static StatType take_substat_from_pool(std::array<StatType, SUBSTAT_TYPE_COUNT>& substat_pool, size_t& pool_size)
+static StatType take_substat_from_pool(SubstatPool& substat_pool)
 {
-    SZ_ASSERT(pool_size > 0);
-    std::array<int, substat_pool.size()> weights = {};
+    SZ_ASSERT(substat_pool.size > 0);
+    std::array<int, SUBSTAT_TYPE_COUNT> weights = {};
 
     int total = 0;
-    for (size_t i = 0; i < pool_size; ++i)
+    for (size_t i = 0; i < substat_pool.size; ++i)
     {
-        weights[i] = get_substat_weight(substat_pool[i]);
+        weights[i] = get_substat_weight(substat_pool.stats[i]);
         total += weights[i];
     }
 
     int r = roll_int(0, total - 1);
-    for (size_t i = 0; i < pool_size; ++i)
+    for (size_t i = 0; i < substat_pool.size; ++i)
     {
         r -= weights[i];
         if (r < 0)
         {
-            const StatType picked = substat_pool[i];
-            std::shift_left(substat_pool.begin() + i, substat_pool.begin() + pool_size, 1);
-            --pool_size;
+            const StatType picked = substat_pool.stats[i];
+            std::shift_left(substat_pool.stats.begin() + i, substat_pool.stats.begin() + substat_pool.size, 1);
+            --substat_pool.size;
             return picked;
         }
     }
@@ -413,10 +436,8 @@ static StatType take_substat_from_pool(std::array<StatType, SUBSTAT_TYPE_COUNT>&
 
 static StatType pick_new_substat(const Artifact& a)
 {
-    size_t pool_size = 0;
-    std::array<StatType, SUBSTAT_TYPE_COUNT> substat_pool = build_substat_pool(a, pool_size);
-    SZ_ASSERT(pool_size > 0);
-    return take_substat_from_pool(substat_pool, pool_size);
+    SubstatPool substat_pool = build_substat_pool(a);
+    return take_substat_from_pool(substat_pool);
 }
 
 Artifact generate_artifact(Rarity r)
@@ -431,13 +452,12 @@ Artifact generate_artifact(Rarity r)
         .main_stat = main_stat,
     };
 
-    size_t pool_size = 0;
-    std::array<StatType, SUBSTAT_TYPE_COUNT> substat_pool = build_substat_pool(new_artifact, pool_size);
+    SubstatPool substat_pool = substat_pools[static_cast<size_t>(main_stat)];
 
     uint8_t starting_substats = get_number_of_starting_substats(new_artifact.rarity);
     for (size_t i = 0; i < starting_substats; ++i)
     {
-        StatType picked = take_substat_from_pool(substat_pool, pool_size);
+        StatType picked = take_substat_from_pool(substat_pool);
         auto [value, quality] = roll_substat_value(picked);
         new_artifact.substats[i] = {.value = value, .rolls = {quality}, .stat = picked, .roll_count = 1};
         new_artifact.substat_count++;
