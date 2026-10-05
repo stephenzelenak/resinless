@@ -32,8 +32,8 @@ static constexpr StatType circlet_main_stat_pool[] = {
     StatType::crit_rate,  StatType::crit_dmg,    StatType::healing_bonus};
 
 // Each weights array must stay in the same order as its corresponding pool array
-static constexpr double sands_main_stat_weights[] = {26.68, 26.68, 26.68, 10.0, 10.0};
-static constexpr double goblet_main_stat_weights[] = {19.25, 19.25, 19.25, 2.5, 5, 5, 5, 5, 5, 5, 5, 5};
+static constexpr double sands_main_stat_weights[] = {26.68, 26.66, 26.66, 10.0, 10.0};
+static constexpr double goblet_main_stat_weights[] = {19.25, 19.25, 19.00, 2.5, 5, 5, 5, 5, 5, 5, 5, 5};
 static constexpr double circlet_main_stat_weights[] = {22, 22, 22, 4, 10, 10, 10};
 
 static constexpr double NA = -1.0;
