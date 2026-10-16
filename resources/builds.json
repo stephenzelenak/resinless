@@ -76,7 +76,7 @@
         {
             "character_id": "aino",
             "name": "lunar_reaction_support",
-            "weapon": "master_key",
+            "weapon": "flame_forged_insight",
             "set_plan": {
                 "silken_moons_serenade": 4
             },
@@ -94,7 +94,7 @@
                 "crit_dmg": 0.2,
                 "healing_bonus": 0,
                 "pyro_dmg": 0,
-                "hydro_dmg": 0.25,
+                "hydro_dmg": 0,
                 "electro_dmg": 0,
                 "cryo_dmg": 0,
                 "anemo_dmg": 0,
@@ -921,7 +921,7 @@
                 "crit_dmg": 1,
                 "healing_bonus": 0,
                 "pyro_dmg": 0,
-                "hydro_dmg": 0.35,
+                "hydro_dmg": 0,
                 "electro_dmg": 0,
                 "cryo_dmg": 0,
                 "anemo_dmg": 0,
@@ -965,6 +965,42 @@
             },
             "tags": [
                 "carry",
+                "hypercarry",
+                "on_field"
+            ]
+        },
+        {
+            "character_id": "cyno",
+            "name": "stellar_conduct",
+            "weapon": "staff_of_the_scarlet_sands",
+            "set_plan": {
+                "disenchantment_in_deep_shadow": 4
+            },
+            "farm_set": "disenchantment_in_deep_shadow",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.1,
+                "atk_percent": 0.35,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.8,
+                "energy_recharge": 0.55,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 1,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "carry",
+                "stellar",
                 "hypercarry",
                 "on_field"
             ]
@@ -1359,7 +1395,7 @@
         {
             "character_id": "fischl",
             "name": "aggravate_off_field",
-            "weapon": "aqua_simulacra",
+            "weapon": "polar_star",
             "set_plan": {
                 "golden_troupe": 4
             },
@@ -1462,12 +1498,48 @@
         },
         {
             "character_id": "furina",
-            "name": "off_field_support",
-            "weapon": "splendor_of_tranquil_waters",
+            "name": "support",
+            "weapon": "favonius_sword",
             "set_plan": {
                 "golden_troupe": 4
             },
             "farm_set": "golden_troupe",
+            "stat_weights": {
+                "hp": 0.15,
+                "hp_percent": 0.85,
+                "atk": 0,
+                "atk_percent": 0,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.7,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "off_field",
+                "sub_dps",
+                "support",
+                "buffer"
+            ]
+        },
+        {
+            "character_id": "furina",
+            "name": "on_field_carry",
+            "weapon": "splendor_of_tranquil_waters",
+            "set_plan": {
+                "marechaussee_hunter": 4
+            },
+            "farm_set": "marechaussee_hunter",
             "stat_weights": {
                 "hp": 0.15,
                 "hp_percent": 0.85,
@@ -1490,10 +1562,8 @@
                 "physical_dmg": 0
             },
             "tags": [
-                "off_field",
-                "sub_dps",
-                "support",
-                "buffer"
+                "on_field",
+                "carry"
             ]
         },
         {
@@ -1685,7 +1755,7 @@
                 "hp": 0.15,
                 "hp_percent": 0.75,
                 "atk": 0,
-                "atk_percent": 0.15,
+                "atk_percent": 0.25,
                 "def": 0,
                 "def_percent": 0,
                 "elemental_mastery": 0.6,
@@ -2059,6 +2129,41 @@
             ]
         },
         {
+            "character_id": "kamisato_ayaka",
+            "name": "furina",
+            "weapon": "mistsplitter_reforged",
+            "set_plan": {
+                "marechaussee_hunter": 4
+            },
+            "farm_set": "marechaussee_hunter",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.75,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.45,
+                "crit_rate": 0.4,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 1,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field"
+            ]
+        },
+        {
             "character_id": "kamisato_ayato",
             "name": "electro_charged_driver",
             "weapon": "haran_geppaku_futsu",
@@ -2172,9 +2277,9 @@
             "name": "quickbloom",
             "weapon": "freedom_sworn",
             "set_plan": {
-                "thundering_fury": 4
+                "gilded_dreams": 4
             },
-            "farm_set": "thundering_fury",
+            "farm_set": "gilded_dreams",
             "stat_weights": {
                 "hp": 0,
                 "hp_percent": 0,
@@ -2197,8 +2302,6 @@
                 "physical_dmg": 0
             },
             "tags": [
-                "carry",
-                "on_field",
                 "quickswap"
             ]
         },
@@ -3131,7 +3234,7 @@
                 "def": 0,
                 "def_percent": 0,
                 "elemental_mastery": 1,
-                "energy_recharge": 0.1,
+                "energy_recharge": 0.2,
                 "crit_rate": 0.65,
                 "crit_dmg": 1,
                 "healing_bonus": 0,
@@ -3141,7 +3244,7 @@
                 "cryo_dmg": 0,
                 "anemo_dmg": 0,
                 "geo_dmg": 0,
-                "dendro_dmg": 0.35,
+                "dendro_dmg": 0,
                 "physical_dmg": 0
             },
             "tags": [
@@ -4043,6 +4146,42 @@
             ]
         },
         {
+            "character_id": "varesa",
+            "name": "overload",
+            "weapon": "vivid_notions",
+            "set_plan": {
+                "long_nights_oath": 4
+            },
+            "farm_set": "long_nights_oath",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.75,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0,
+                "energy_recharge": 0.2,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 1,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "carry",
+                "hypercarry",
+                "on_field",
+                "plunge"
+            ]
+        },
+        {
             "character_id": "varka",
             "name": "hexerei_on_field_carry",
             "weapon": "gest_of_the_mighty_wolf",
@@ -4489,7 +4628,7 @@
                 "def_percent": 0,
                 "elemental_mastery": 0.5,
                 "energy_recharge": 0.25,
-                "crit_rate": 1,
+                "crit_rate": 0.7,
                 "crit_dmg": 1,
                 "healing_bonus": 0,
                 "pyro_dmg": 1,
