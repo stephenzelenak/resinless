@@ -128,6 +128,15 @@
             "secondary_stat_value": 36.8
         },
         {
+            "name": "Breezeborne Refrain",
+            "id": "breezeborne_refrain",
+            "type": "bow",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 27.6
+        },
+        {
             "name": "Chain Breaker",
             "id": "chain_breaker",
             "type": "bow",
@@ -153,6 +162,15 @@
             "base_atk": 454,
             "secondary_stat": "physical_dmg",
             "secondary_stat_value": 69
+        },
+        {
+            "name": "Covenant of Frost and Snow",
+            "id": "covenant_of_frost_and_snow",
+            "type": "bow",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "def_percent",
+            "secondary_stat_value": 51.7
         },
         {
             "name": "End of the Line",
@@ -206,6 +224,15 @@
             "rarity": 4,
             "base_atk": 565,
             "secondary_stat": "atk_percent",
+            "secondary_stat_value": 27.6
+        },
+        {
+            "name": "Jade Vista",
+            "id": "jade_vista",
+            "type": "bow",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "crit_rate",
             "secondary_stat_value": 27.6
         },
         {
@@ -470,6 +497,15 @@
             "secondary_stat_value": 49.6
         },
         {
+            "name": "Hymn of the Maelstrom",
+            "id": "hymn_of_the_maelstrom",
+            "type": "catalyst",
+            "rarity": 5,
+            "base_atk": 542,
+            "secondary_stat": "hp_percent",
+            "secondary_stat_value": 66.2
+        },
+        {
             "name": "Jadefall's Splendor",
             "id": "jadefalls_splendor",
             "type": "catalyst",
@@ -632,6 +668,15 @@
             "secondary_stat_value": 220
         },
         {
+            "name": "Clash of Kings",
+            "id": "clash_of_kings",
+            "type": "catalyst",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 27.6
+        },
+        {
             "name": "Dawning Frost",
             "id": "dawning_frost",
             "type": "catalyst",
@@ -648,6 +693,15 @@
             "base_atk": 454,
             "secondary_stat": "atk_percent",
             "secondary_stat_value": 55.1
+        },
+        {
+            "name": "Echoes of the Heart",
+            "id": "echoes_of_the_heart",
+            "type": "catalyst",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 27.6
         },
         {
             "name": "Etherlight Spindlelute",
@@ -819,6 +873,15 @@
             "base_atk": 565,
             "secondary_stat": "energy_recharge",
             "secondary_stat_value": 30.6
+        },
+        {
+            "name": "Winter's Heavy Heart",
+            "id": "winters_heavy_heart",
+            "type": "catalyst",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 55.1
         },
         {
             "name": "Emerald Orb",
@@ -1010,6 +1073,15 @@
             "secondary_stat_value": 55.1
         },
         {
+            "name": "Blade of Atonement",
+            "id": "blade_of_atonement",
+            "type": "claymore",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 27.6
+        },
+        {
             "name": "Earth Shaker",
             "id": "earth_shaker",
             "type": "claymore",
@@ -1044,6 +1116,15 @@
             "base_atk": 565,
             "secondary_stat": "energy_recharge",
             "secondary_stat_value": 30.6
+        },
+        {
+            "name": "Forged by the Golden Melody",
+            "id": "forged_by_the_golden_melody",
+            "type": "claymore",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 27.6
         },
         {
             "name": "Fruitful Hook",
@@ -1478,6 +1559,15 @@
             "secondary_stat_value": 51.7
         },
         {
+            "name": "Frostbreath",
+            "id": "frostbreath",
+            "type": "polearm",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "energy_recharge",
+            "secondary_stat_value": 45.9
+        },
+        {
             "name": "Kitain Cross Spear",
             "id": "kitain_cross_spear",
             "type": "polearm",
@@ -1577,6 +1667,15 @@
             "secondary_stat_value": 9.2
         },
         {
+            "name": "Song of the Vigil",
+            "id": "song_of_the_vigil",
+            "type": "polearm",
+            "rarity": 4,
+            "base_atk": 565,
+            "secondary_stat": "elemental_mastery",
+            "secondary_stat_value": 110
+        },
+        {
             "name": "Tamayuratei no Ohanashi",
             "id": "tamayuratei_no_ohanashi",
             "type": "polearm",
@@ -1674,6 +1773,24 @@
             "base_atk": 674,
             "secondary_stat": "crit_rate",
             "secondary_stat_value": 22.1
+        },
+        {
+            "name": "Beyond the Chrysalis",
+            "id": "beyond_the_chrysalis",
+            "type": "sword",
+            "rarity": 5,
+            "base_atk": 674,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 44.1
+        },
+        {
+            "name": "Exaiphanes Blade",
+            "id": "exaiphanes_blade",
+            "type": "sword",
+            "rarity": 5,
+            "base_atk": 608,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 33.1
         },
         {
             "name": "Freedom-Sworn",
@@ -1784,6 +1901,15 @@
             "secondary_stat_value": 88.2
         },
         {
+            "name": "Whitelake Frostfeather",
+            "id": "whitelake_frostfeather",
+            "type": "sword",
+            "rarity": 5,
+            "base_atk": 674,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 22.1
+        },
+        {
             "name": "Amenoma Kageuchi",
             "id": "amenoma_kageuchi",
             "type": "sword",
@@ -1818,6 +1944,15 @@
             "base_atk": 454,
             "secondary_stat": "def_percent",
             "secondary_stat_value": 69
+        },
+        {
+            "name": "Emberwell",
+            "id": "emberwell",
+            "type": "sword",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "elemental_mastery",
+            "secondary_stat_value": 165
         },
         {
             "name": "Favonius Sword",
@@ -1865,6 +2000,15 @@
             "secondary_stat_value": 69
         },
         {
+            "name": "Heretic's Molten Blade",
+            "id": "heretics_molten_blade",
+            "type": "sword",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "crit_rate",
+            "secondary_stat_value": 27.6
+        },
+        {
             "name": "Iron Sting",
             "id": "iron_sting",
             "type": "sword",
@@ -1899,6 +2043,15 @@
             "base_atk": 565,
             "secondary_stat": "atk_percent",
             "secondary_stat_value": 27.6
+        },
+        {
+            "name": "New Bough",
+            "id": "new_bough",
+            "type": "sword",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "crit_dmg",
+            "secondary_stat_value": 55.1
         },
         {
             "name": "Prototype Rancour",
@@ -1944,6 +2097,15 @@
             "base_atk": 454,
             "secondary_stat": "energy_recharge",
             "secondary_stat_value": 61.3
+        },
+        {
+            "name": "Silver Light",
+            "id": "silver_light",
+            "type": "sword",
+            "rarity": 4,
+            "base_atk": 510,
+            "secondary_stat": "atk_percent",
+            "secondary_stat_value": 41.3
         },
         {
             "name": "Sturdy Bone",

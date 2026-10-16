@@ -2,16 +2,15 @@
     "schema_version": 1,
     "metadata": {
         "source": "theBowja/genshin-db",
-        "source_package": "genshin-db",
-        "source_package_version": "5.2.11",
-        "generated_at": "2026-06-05",
-        "character_count": 119,
+        "generated_at": "2026-10-16",
+        "character_count": 124,
         "notes": [
             "Percent values are stored as in-game display percentages, e.g. 38.4 means 38.4%.",
             "base_stats are rounded level 90 base HP/ATK/DEF values.",
             "ascension_stat.value is the level 90 ascension bonus value, not including global defaults such as 5.0 CRIT Rate, 50.0 CRIT DMG, or 100.0 Energy Recharge.",
             "modifiers are intentionally left empty for manual curation."
-        ]
+        ],
+        "source_api": "https://genshin-db-api.vercel.app/api/v5"
     },
     "defaults": {
         "base_combat_stats": {
@@ -107,6 +106,23 @@
             "modifiers": []
         },
         {
+            "id": "alyosha",
+            "name": "Alyosha",
+            "element": "electro",
+            "weapon_type": "polearm",
+            "rarity": 4,
+            "base_stats": {
+                "hp": 11962,
+                "atk": 265,
+                "def": 703
+            },
+            "ascension_stat": {
+                "stat": "energy_recharge",
+                "value": 26.7
+            },
+            "modifiers": []
+        },
+        {
             "id": "amber",
             "name": "Amber",
             "element": "pyro",
@@ -136,7 +152,7 @@
             },
             "ascension_stat": {
                 "stat": "crit_rate",
-                "value": 24.2
+                "value": 19.2
             },
             "modifiers": []
         },
@@ -272,7 +288,7 @@
             },
             "ascension_stat": {
                 "stat": "crit_rate",
-                "value": 24.2
+                "value": 19.2
             },
             "modifiers": []
         },
@@ -306,7 +322,7 @@
             },
             "ascension_stat": {
                 "stat": "crit_rate",
-                "value": 24.2
+                "value": 19.2
             },
             "modifiers": []
         },
@@ -357,7 +373,7 @@
             },
             "ascension_stat": {
                 "stat": "crit_rate",
-                "value": 24.2
+                "value": 19.2
             },
             "modifiers": []
         },
@@ -391,7 +407,7 @@
             },
             "ascension_stat": {
                 "stat": "crit_rate",
-                "value": 24.2
+                "value": 19.2
             },
             "modifiers": []
         },
@@ -459,7 +475,7 @@
             },
             "ascension_stat": {
                 "stat": "crit_rate",
-                "value": 24.2
+                "value": 19.2
             },
             "modifiers": []
         },
@@ -544,7 +560,7 @@
             },
             "ascension_stat": {
                 "stat": "crit_rate",
-                "value": 24.2
+                "value": 19.2
             },
             "modifiers": []
         },
@@ -646,7 +662,7 @@
             },
             "ascension_stat": {
                 "stat": "crit_rate",
-                "value": 24.2
+                "value": 19.2
             },
             "modifiers": []
         },
@@ -782,7 +798,7 @@
             },
             "ascension_stat": {
                 "stat": "crit_rate",
-                "value": 24.2
+                "value": 19.2
             },
             "modifiers": []
         },
@@ -1088,7 +1104,7 @@
             },
             "ascension_stat": {
                 "stat": "crit_rate",
-                "value": 24.2
+                "value": 19.2
             },
             "modifiers": []
         },
@@ -1173,7 +1189,7 @@
             },
             "ascension_stat": {
                 "stat": "crit_rate",
-                "value": 24.2
+                "value": 19.2
             },
             "modifiers": []
         },
@@ -1275,7 +1291,7 @@
             },
             "ascension_stat": {
                 "stat": "crit_rate",
-                "value": 24.2
+                "value": 19.2
             },
             "modifiers": []
         },
@@ -1416,6 +1432,23 @@
             "modifiers": []
         },
         {
+            "id": "odette",
+            "name": "Odette",
+            "element": "cryo",
+            "weapon_type": "sword",
+            "rarity": 5,
+            "base_stats": {
+                "hp": 12981,
+                "atk": 335,
+                "def": 787
+            },
+            "ascension_stat": {
+                "stat": "crit_dmg",
+                "value": 38.4
+            },
+            "modifiers": []
+        },
+        {
             "id": "ororon",
             "name": "Ororon",
             "element": "electro",
@@ -1514,6 +1547,23 @@
             "ascension_stat": {
                 "stat": "atk_percent",
                 "value": 24
+            },
+            "modifiers": []
+        },
+        {
+            "id": "sandrone",
+            "name": "Sandrone",
+            "element": "cryo",
+            "weapon_type": "claymore",
+            "rarity": 5,
+            "base_stats": {
+                "hp": 13226,
+                "atk": 342,
+                "def": 752
+            },
+            "ascension_stat": {
+                "stat": "crit_rate",
+                "value": 19.2
             },
             "modifiers": []
         },
@@ -1733,7 +1783,7 @@
             },
             "ascension_stat": {
                 "stat": "crit_rate",
-                "value": 24.2
+                "value": 19.2
             },
             "modifiers": []
         },
@@ -1772,6 +1822,40 @@
             "modifiers": []
         },
         {
+            "id": "vesna",
+            "name": "Vesna",
+            "element": "anemo",
+            "weapon_type": "sword",
+            "rarity": 5,
+            "base_stats": {
+                "hp": 13262,
+                "atk": 354,
+                "def": 730
+            },
+            "ascension_stat": {
+                "stat": "crit_rate",
+                "value": 19.2
+            },
+            "modifiers": []
+        },
+        {
+            "id": "vodyanitsa",
+            "name": "Vodyanitsa",
+            "element": "hydro",
+            "weapon_type": "catalyst",
+            "rarity": 5,
+            "base_stats": {
+                "hp": 14818,
+                "atk": 108,
+                "def": 484
+            },
+            "ascension_stat": {
+                "stat": "hp_percent",
+                "value": 28.8
+            },
+            "modifiers": []
+        },
+        {
             "id": "wanderer",
             "name": "Wanderer",
             "element": "anemo",
@@ -1784,7 +1868,7 @@
             },
             "ascension_stat": {
                 "stat": "crit_rate",
-                "value": 24.2
+                "value": 19.2
             },
             "modifiers": []
         },
@@ -1852,7 +1936,7 @@
             },
             "ascension_stat": {
                 "stat": "crit_rate",
-                "value": 24.2
+                "value": 19.2
             },
             "modifiers": []
         },
@@ -1920,7 +2004,7 @@
             },
             "ascension_stat": {
                 "stat": "crit_rate",
-                "value": 24.2
+                "value": 19.2
             },
             "modifiers": []
         },
@@ -1971,7 +2055,7 @@
             },
             "ascension_stat": {
                 "stat": "crit_rate",
-                "value": 24.2
+                "value": 19.2
             },
             "modifiers": []
         },
@@ -1988,7 +2072,7 @@
             },
             "ascension_stat": {
                 "stat": "crit_rate",
-                "value": 24.2
+                "value": 19.2
             },
             "modifiers": []
         },
