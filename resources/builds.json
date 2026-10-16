@@ -980,18 +980,18 @@
             "stat_weights": {
                 "hp": 0,
                 "hp_percent": 0,
-                "atk": 0.1,
-                "atk_percent": 0.35,
+                "atk": 0.15,
+                "atk_percent": 0.8,
                 "def": 0,
                 "def_percent": 0,
-                "elemental_mastery": 0.8,
+                "elemental_mastery": 0.3,
                 "energy_recharge": 0.55,
                 "crit_rate": 1,
                 "crit_dmg": 1,
                 "healing_bonus": 0,
                 "pyro_dmg": 0,
                 "hydro_dmg": 0,
-                "electro_dmg": 1,
+                "electro_dmg": 0,
                 "cryo_dmg": 0,
                 "anemo_dmg": 0,
                 "geo_dmg": 0,
@@ -3432,6 +3432,40 @@
             ]
         },
         {
+            "character_id": "odette",
+            "name": "stellar_support",
+            "weapon": "whitelake_frostfeather",
+            "set_plan": {
+                "heart_of_the_furnace": 4
+            },
+            "farm_set": "heart_of_the_furnace",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.8,
+                "def": 0.0,
+                "def_percent": 0.0,
+                "elemental_mastery": 0.3,
+                "energy_recharge": 0.0,
+                "crit_rate": 1,
+                "crit_dmg": 1,
+                "healing_bonus": 0.0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "support",
+                "off_field"
+            ]
+        },
+        {
             "character_id": "ororon",
             "name": "electro_charged_support",
             "weapon": "elegy_for_the_end",
@@ -4282,6 +4316,40 @@
             "tags": [
                 "support",
                 "off_field"
+            ]
+        },
+        {
+            "character_id": "vesna",
+            "name": "stellar_swirl_carry",
+            "weapon": "beyond_the_chrysalis",
+            "set_plan": {
+                "scarlet_proof": 4
+            },
+            "farm_set": "scarlet_proof",
+            "stat_weights": {
+                "hp": 0,
+                "hp_percent": 0,
+                "atk": 0.15,
+                "atk_percent": 0.8,
+                "def": 0,
+                "def_percent": 0,
+                "elemental_mastery": 0.5,
+                "energy_recharge": 0.2,
+                "crit_rate": 0.8,
+                "crit_dmg": 1,
+                "healing_bonus": 0,
+                "pyro_dmg": 0,
+                "hydro_dmg": 0,
+                "electro_dmg": 0,
+                "cryo_dmg": 0,
+                "anemo_dmg": 0,
+                "geo_dmg": 0,
+                "dendro_dmg": 0,
+                "physical_dmg": 0
+            },
+            "tags": [
+                "carry",
+                "on_field"
             ]
         },
         {

@@ -189,6 +189,15 @@
                 "bloodstained_chivalry",
                 "noblesse_oblige"
             ]
+        },
+        {
+            "name": "Inverted Glacier",
+            "id": "inverted_glacier",
+            "resin_cost": 20,
+            "drops": [
+                "scarlet_proof",
+                "heart_of_the_furnace"
+            ]
         }
     ]
 }

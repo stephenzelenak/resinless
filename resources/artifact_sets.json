@@ -757,7 +757,33 @@
             "2pc_stats": {
                 "atk_percent": 18
             },
-            "4pc_bonus": "Increases Superconduct Reaction DMG by 80%. When the wielder attacks opponents affected by Superconduct, this attack's CRIT Rate is increased by 16%. An all-new blessing may be obtained as you make your way toward Snezhnaya ..."
+            "4pc_bonus": "Increases Superconduct Reaction DMG by 80% and Stellar-Conduct Reaction DMG by 40%. When the wielder attacks opponents affected by Superconduct or Stellar-Conduct, this attack's CRIT Rate is increased by 16%."
+        },
+        {
+            "name": "Scarlet Proof",
+            "id": "scarlet_proof",
+            "rarity": [
+                4,
+                5
+            ],
+            "2pc_bonus": "ATK +18%.",
+            "2pc_stats": {
+                "atk_percent": 18
+            },
+            "4pc_bonus": "Increases the equipping character's CRIT Rate by 16%, and their Stellar Swirl reaction dealt by 40%, for 10s after they trigger a Stellar Swirl reaction."
+        },
+        {
+            "name": "Heart of the Furnace",
+            "id": "heart_of_the_furnace",
+            "rarity": [
+                4,
+                5
+            ],
+            "2pc_bonus": "ATK +18%.",
+            "2pc_stats": {
+                "atk_percent": 18
+            },
+            "4pc_bonus": "Increases the equipping character's ATK by 12% for 12s when they trigger a Stellar Glimmer reaction or deal Stellar Glimmer reaction DMG. Also increases Stellar Glimmer reaction DMG dealt by all nearby party members by 50%. The above effects can trigger even when the equipping character is not on the field, and the DMG bonus from multiple Artifact Sets with the same name do not stack."
         }
     ]
 }
