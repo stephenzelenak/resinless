@@ -14,41 +14,53 @@
 #include "utils.h"
 #include "weapon.h"
 
+#include <algorithm>
 #include <array>
 #include <chrono>
 #include <cstdint>
 #include <cstdlib>
-#include <cstring>
 #include <format>
 #include <print>
+#include <ranges>
 #include <string>
 
 int main(int argc, char* argv[])
 {
     using namespace genshin;
 
-    if (argc > 1)
+    auto args = std::ranges::subrange(argv + 1, argv + argc);
+
+    if (args.empty())
     {
-        const std::string_view first_arg = argv[1];
-        if (first_arg == "-V" || first_arg == "--version")
-        {
-            std::println("resinless {}", RESINLESS_VERSION);
-            return EXIT_SUCCESS;
-        }
+        print_help();
+        return EXIT_FAILURE;
     }
 
-    std::expected<Args, std::string> parsed = parse_args(argc, argv);
+    if (std::ranges::any_of(args, [](std::string_view arg) { return arg == "--help" || arg == "-h"; }))
+    {
+        print_help();
+        return EXIT_SUCCESS;
+    }
+
+    if (std::ranges::any_of(args, [](std::string_view arg) { return arg == "--version" || arg == "-V"; }))
+    {
+        std::println("resinless {}", RESINLESS_VERSION);
+        return EXIT_SUCCESS;
+    }
+
+    std::expected<Args, std::string> parsed = parse_args(args);
     if (!parsed)
     {
         std::println(stderr, "{}", parsed.error());
+        std::println(stderr, "Try 'resinless --help' for more information.");
         return EXIT_FAILURE;
     }
-    const Args& args = *parsed;
+    const Args& parsed_args = *parsed;
 
     const auto default_seed = static_cast<uint32_t>(
         std::chrono::duration_cast<std::chrono::seconds>(std::chrono::system_clock::now().time_since_epoch()).count());
 
-    const uint32_t seed = args.seed.value_or(default_seed);
+    const uint32_t seed = parsed_args.seed.value_or(default_seed);
     seed_rng(seed);
 
     try
@@ -61,10 +73,10 @@ int main(int argc, char* argv[])
         // TEST:
         // Run a user-specified domain a user-specified number of times
         // Equip the artifacts on the character and print equipped artifacts at the end
-        Character character = unwrap(find_character_by_id(characters, args.character_id),
-                                     std::format("Could not load character {}", args.character_id));
+        Character character = unwrap(find_character_by_id(characters, parsed_args.character_id),
+                                     std::format("Could not load character {}", parsed_args.character_id));
 
-        const std::string& selected_build_name = args.build_name;
+        const std::string& selected_build_name = parsed_args.build_name;
         std::optional<Build> character_build = find_build(builds, character.id, selected_build_name);
         if (!character_build)
         {
@@ -76,11 +88,11 @@ int main(int argc, char* argv[])
             }
             else if (tag_matches.empty())
             {
-                std::println(stderr, "No build \"{}\" for {}", selected_build_name, args.character_id);
+                std::println(stderr, "No build \"{}\" for {}", selected_build_name, parsed_args.character_id);
                 std::println(stderr, "Available builds:");
                 for (const auto& build : builds)
                 {
-                    if (build.character_id == args.character_id)
+                    if (build.character_id == parsed_args.character_id)
                     {
                         std::println(stderr, "  {}", build.name);
                     }
@@ -98,9 +110,9 @@ int main(int argc, char* argv[])
             }
         }
 
-        if (args.weapon_override)
+        if (parsed_args.weapon_override)
         {
-            character_build->weapon = *args.weapon_override;
+            character_build->weapon = *parsed_args.weapon_override;
         }
 
         Weapon weapon = unwrap(find_weapon_by_id(weapons, character_build->weapon),

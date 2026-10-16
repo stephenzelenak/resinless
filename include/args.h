@@ -3,6 +3,7 @@
 #include <cstdint>
 #include <expected>
 #include <optional>
+#include <span>
 #include <string>
 
 namespace genshin {
@@ -16,6 +17,7 @@ struct Args
     std::optional<uint32_t> seed;
 };
 
-auto parse_args(int argc, char* argv[]) -> std::expected<Args, std::string>;
+auto parse_args(std::span<const char* const> user_args) -> std::expected<Args, std::string>;
+void print_help();
 
 } // namespace genshin
