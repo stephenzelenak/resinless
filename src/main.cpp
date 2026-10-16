@@ -142,19 +142,17 @@ int main(int argc, char* argv[])
         const Domain domain_to_run =
             unwrap(find_domain_by_set_id(domains, selected_artifact_set_index), "Could not find domain");
 
-        std::println("Starting simulation for character {} (seed: {})", character.name, seed);
+        std::println("Starting simulation for {} \"{}\" (seed: {})\n", character.name, character_build->name, seed);
         print_character_stats(character, artifact_sets);
-
-        // main farming loop
-        std::println("Running {} ({})", character.name, character_build->name);
 
         auto evaluate_build = [&]() -> std::pair<int, double> {
             return {plan_progress(count_set_pieces(character), set_plan),
                     score_build(character, character_build->stat_weights, artifact_sets)};
         };
 
+        // main farming loop
         std::pair<int, double> current = evaluate_build();
-        for (size_t i = 0; i < args.runs; ++i)
+        for (size_t i = 0; i < parsed_args.runs; ++i)
         {
             std::array<std::optional<Artifact>, 2> artifact_drops = run_domain(domain_to_run, resin_pool);
             for (std::optional<Artifact>& drop : artifact_drops)
@@ -166,7 +164,7 @@ int main(int argc, char* argv[])
 
                 const ArtifactSlot drop_slot = drop->slot;
                 const size_t slot_index = static_cast<size_t>(drop_slot);
-                std::optional<Artifact> saved_artifact = character.artifact_slots[slot_index];
+                const std::optional<Artifact> saved_artifact = character.artifact_slots[slot_index];
 
                 level_artifact_to_max(*drop);
 
