@@ -225,7 +225,7 @@ void print_character_stats(const Character& c, const std::vector<ArtifactSet>& s
         const auto& two_pc_stats = set.two_pc_stats;
         if (two_pc_stats.has_value())
         {
-            std::println("{} ({} pieces), 2pc active", set.name, count);
+            std::println("{} ({} pieces), 2pc modeled", set.name, count);
             for (size_t i = 0; i < static_cast<size_t>(StatType::count); ++i)
             {
                 const StatType stat = static_cast<StatType>(i);
