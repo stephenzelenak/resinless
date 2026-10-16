@@ -246,11 +246,12 @@ void print_character_stats(const Character& c, const std::vector<ArtifactSet>& s
     std::println("ATK: {:.0f}", computed_stats[StatType::atk]);
     std::println("DEF: {:.0f}", computed_stats[StatType::def]);
     std::println("Elemental Mastery: {:.0f}", computed_stats[StatType::elemental_mastery]);
-    std::println("Crit RATE: {:.1f}%", computed_stats[StatType::crit_rate]);
-    std::println("Crit DMG: {:.1f}%", computed_stats[StatType::crit_dmg]);
+    std::println("CRIT Rate: {:.1f}%", computed_stats[StatType::crit_rate]);
+    std::println("CRIT DMG: {:.1f}%", computed_stats[StatType::crit_dmg]);
     std::println("Energy Recharge: {:.1f}%", computed_stats[StatType::energy_recharge]);
     std::println("Elemental DMG Bonus: {:.1f}%", elem_dmg);
     std::println("Healing Bonus: {:.1f}%", computed_stats[StatType::healing_bonus]);
+    std::println();
 }
 
 } // namespace genshin
