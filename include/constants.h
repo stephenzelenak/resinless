@@ -23,7 +23,7 @@ inline std::filesystem::path data_dir()
 {
 #if defined(SZ_DEBUG)
     return RESINLESS_SOURCE_DATA_DIR;
-#elif SZ_PLATFORM_MACOS
+#elif SZ_PLATFORM_APPLE
     return detail::env_path("HOME") / "Library/Application Support/resinless";
 #elif SZ_PLATFORM_WINDOWS
     return detail::env_path("LOCALAPPDATA") / "resinless";
