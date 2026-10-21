@@ -92,7 +92,15 @@ target_link_libraries(resinless PRIVATE
     resinless_core
 )
 
-if(NOT MSVC)
+check_cxx_source_compiles("
+#include <version>
+#ifndef __GLIBCXX__
+#error not libstdc++
+#endif
+int main() {}
+" RESINLESS_USES_LIBSTDCXX)
+
+if(RESINLESS_USES_LIBSTDCXX)
     target_link_libraries(resinless_core PUBLIC stdc++exp)
 endif()
 

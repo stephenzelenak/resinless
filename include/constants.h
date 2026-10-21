@@ -27,7 +27,7 @@ inline std::filesystem::path data_dir()
     return detail::env_path("HOME") / "Library/Application Support/resinless";
 #elif SZ_PLATFORM_WINDOWS
     return detail::env_path("LOCALAPPDATA") / "resinless";
-#elif SZ_PLATFORM_LINUX
+#elif SZ_PLATFORM_LINUX || SZ_PLATFORM_FREEBSD
     const char* xdg = getenv("XDG_DATA_HOME");
     if (!sz_is_null_or_empty(xdg))
     {

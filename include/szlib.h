@@ -37,13 +37,19 @@
 #    define SZ_PLATFORM_LINUX 0
 #endif
 
+#if defined(__FreeBSD__)
+#    define SZ_PLATFORM_FREEBSD 1
+#else
+#    define SZ_PLATFORM_FREEBSD 0
+#endif
+
 #if defined(__APPLE__)
 #    define SZ_PLATFORM_APPLE 1
 #else
 #    define SZ_PLATFORM_APPLE 0
 #endif
 
-#define SZ_PLATFORM_UNKNOWN (!SZ_PLATFORM_WINDOWS && !SZ_PLATFORM_LINUX && !SZ_PLATFORM_APPLE)
+#define SZ_PLATFORM_UNKNOWN (!SZ_PLATFORM_WINDOWS && !SZ_PLATFORM_LINUX && !SZ_PLATFORM_FREEBSD && !SZ_PLATFORM_APPLE)
 
 /*=========================================================================*
  *  Compiler detection

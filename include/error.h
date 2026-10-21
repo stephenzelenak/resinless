@@ -2,10 +2,19 @@
 
 #include <expected>
 #include <optional>
-#include <stacktrace>
 #include <stdexcept>
 #include <string>
 #include <string_view>
+
+#if __has_include(<stacktrace>)
+#    include <stacktrace>
+#endif
+
+#if defined(__cpp_lib_stacktrace) && __cpp_lib_stacktrace >= 202011L
+#    define RESINLESS_HAS_STACKTRACE 1
+#else
+#    define RESINLESS_HAS_STACKTRACE 0
+#endif
 
 namespace genshin {
 
@@ -13,16 +22,24 @@ class Error : public std::runtime_error
 {
 public:
     explicit Error(std::string_view message)
-        : std::runtime_error(std::string(message)), stacktrace_(std::stacktrace::current(1))
+        : std::runtime_error(std::string(message))
+#if RESINLESS_HAS_STACKTRACE
+          ,
+          stacktrace_(std::stacktrace::current(1))
+#endif
     {}
 
+#if RESINLESS_HAS_STACKTRACE
     [[nodiscard]] const std::stacktrace& trace() const noexcept
     {
         return stacktrace_;
     }
+#endif
 
+#if RESINLESS_HAS_STACKTRACE
 private:
     std::stacktrace stacktrace_;
+#endif
 };
 
 inline void ensure(bool condition, std::string_view message)

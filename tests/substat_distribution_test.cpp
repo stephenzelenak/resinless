@@ -71,7 +71,11 @@ int main()
     catch (const Error& e)
     {
         std::println(stderr, "Error: {}", e.what());
+
+#if RESINLESS_HAS_STACKTRACE
         std::println(stderr, "{}", e.trace());
+#endif
+
         return EXIT_FAILURE;
     }
     catch (const std::exception& e)

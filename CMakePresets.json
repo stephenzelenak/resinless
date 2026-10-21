@@ -7,7 +7,7 @@
     },
     "configurePresets": [
         {
-            "name": "linux-base",
+            "name": "unix-base",
             "hidden": true,
             "condition": {
                 "type": "notEquals",
@@ -22,10 +22,10 @@
             }
         },
         {
-            "name": "linux-clang-debug",
-            "displayName": "Linux Clang Debug",
-            "inherits": "linux-base",
-            "binaryDir": "${sourceDir}/build/linux-clang-debug",
+            "name": "unix-clang-debug",
+            "displayName": "Unix Clang Debug",
+            "inherits": "unix-base",
+            "binaryDir": "${sourceDir}/build/unix-clang-debug",
             "cacheVariables": {
                 "CMAKE_BUILD_TYPE": "Debug",
                 "CMAKE_CXX_COMPILER": "clang++",
@@ -33,20 +33,20 @@
             }
         },
         {
-            "name": "linux-clang-release",
-            "displayName": "Linux Clang Release",
-            "inherits": "linux-base",
-            "binaryDir": "${sourceDir}/build/linux-clang-release",
+            "name": "unix-clang-release",
+            "displayName": "Unix Clang Release",
+            "inherits": "unix-base",
+            "binaryDir": "${sourceDir}/build/unix-clang-release",
             "cacheVariables": {
                 "CMAKE_BUILD_TYPE": "Release",
                 "CMAKE_CXX_COMPILER": "clang++"
             }
         },
         {
-            "name": "linux-gcc-debug",
-            "displayName": "Linux GCC Debug",
-            "inherits": "linux-base",
-            "binaryDir": "${sourceDir}/build/linux-gcc-debug",
+            "name": "unix-gcc-debug",
+            "displayName": "Unix GCC Debug",
+            "inherits": "unix-base",
+            "binaryDir": "${sourceDir}/build/unix-gcc-debug",
             "cacheVariables": {
                 "CMAKE_BUILD_TYPE": "Debug",
                 "CMAKE_CXX_COMPILER": "g++",
@@ -54,10 +54,10 @@
             }
         },
         {
-            "name": "linux-gcc-release",
-            "displayName": "Linux GCC Release",
-            "inherits": "linux-base",
-            "binaryDir": "${sourceDir}/build/linux-gcc-release",
+            "name": "unix-gcc-release",
+            "displayName": "Unix GCC Release",
+            "inherits": "unix-base",
+            "binaryDir": "${sourceDir}/build/unix-gcc-release",
             "cacheVariables": {
                 "CMAKE_BUILD_TYPE": "Release",
                 "CMAKE_CXX_COMPILER": "g++"
@@ -66,7 +66,7 @@
         {
             "name": "linux-gcc-profile",
             "displayName": "Linux GCC Profile (optimized + symbols)",
-            "inherits": "linux-base",
+            "inherits": "unix-base",
             "binaryDir": "${sourceDir}/build/linux-gcc-profile",
             "cacheVariables": {
                 "CMAKE_BUILD_TYPE": "RelWithDebInfo",
@@ -113,20 +113,20 @@
     ],
     "buildPresets": [
         {
-            "name": "linux-clang-debug",
-            "configurePreset": "linux-clang-debug"
+            "name": "unix-clang-debug",
+            "configurePreset": "unix-clang-debug"
         },
         {
-            "name": "linux-clang-release",
-            "configurePreset": "linux-clang-release"
+            "name": "unix-clang-release",
+            "configurePreset": "unix-clang-release"
         },
         {
-            "name": "linux-gcc-debug",
-            "configurePreset": "linux-gcc-debug"
+            "name": "unix-gcc-debug",
+            "configurePreset": "unix-gcc-debug"
         },
         {
-            "name": "linux-gcc-release",
-            "configurePreset": "linux-gcc-release"
+            "name": "unix-gcc-release",
+            "configurePreset": "unix-gcc-release"
         },
         {
             "name": "linux-gcc-profile",
