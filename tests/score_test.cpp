@@ -4,11 +4,13 @@
 #include "error.h"
 #include "genshin_types.h"
 #include "score.h"
+#include "weapon.h"
 
 #include <cassert>
 #include <cmath>
 #include <cstdlib>
 #include <print>
+#include <vector>
 
 using namespace genshin;
 
@@ -98,6 +100,7 @@ void test_2pc_bonus_scores_higher()
                        .rarity = Rarity::five_star,
                        .slot = ArtifactSlot::flower,
                        .main_stat = StatType::hp};
+
     Artifact feather = {.substats = {},
                         .set_index = SET_2PC_BONUS,
                         .rarity = Rarity::five_star,
@@ -107,13 +110,13 @@ void test_2pc_bonus_scores_higher()
     equip_artifact(keqing, flower);
     equip_artifact(keqing, feather);
 
-    double score_pair_active = score_build(keqing, weights, test_sets);
+    double score_pair_active = score_build(keqing, weights, test_sets, count_set_pieces(keqing));
 
     keqing.artifact_slots[static_cast<uint8_t>(ArtifactSlot::flower)]->set_index = SET_NO_BONUS;
-    double score_pair_broken = score_build(keqing, weights, test_sets);
+    double score_pair_broken = score_build(keqing, weights, test_sets, count_set_pieces(keqing));
 
     keqing.artifact_slots[static_cast<uint8_t>(ArtifactSlot::feather)]->set_index = SET_NO_BONUS;
-    double score_pair_unmodeled = score_build(keqing, weights, test_sets);
+    double score_pair_unmodeled = score_build(keqing, weights, test_sets, count_set_pieces(keqing));
 
     assert(score_pair_active > score_pair_unmodeled);
     assert(score_pair_active - score_pair_unmodeled ==
@@ -177,11 +180,13 @@ void test_raw_stats_outweigh_2pc_bonus_effect()
 
     equip_artifact(keqing, feather_two_pc);
     equip_artifact(keqing, goblet_two_pc);
-    double two_pc_score = score_build(keqing, weights, test_sets);
+    const SetPieceCounts two_pc_sets = count_set_pieces(keqing);
+    double two_pc_score = score_build(keqing, weights, test_sets, two_pc_sets);
 
     equip_artifact(keqing, feather_no_bonus);
     equip_artifact(keqing, goblet_no_bonus);
-    double no_bonus_score = score_build(keqing, weights, test_sets);
+    const SetPieceCounts no_bonus_sets = count_set_pieces(keqing);
+    double no_bonus_score = score_build(keqing, weights, test_sets, no_bonus_sets);
 
     assert(no_bonus_score > two_pc_score);
 }
@@ -236,6 +241,58 @@ void test_crit_roll_score_equally()
     weights[StatType::crit_dmg] = 1.0;
 
     assert(approx(score_artifact(a, weights), 2.0));
+}
+
+// TEST: The value of CRIT Rate over cap removed is correct
+void test_crit_rate_over_cap()
+{
+    std::vector<ArtifactSet> test_sets(1);
+
+    Character vesna = {};
+    vesna.ascension_stat = {.stat = StatType::crit_rate, .value = 19.2};
+    vesna.base_stats[StatType::crit_rate] = 5.0;
+
+    StatBlock weights = {};
+    weights[StatType::crit_rate] = 1.0;
+
+    Weapon weapon = {.name = "test", .id = "test", .secondary_stat = StatType::crit_rate, .secondary_stat_value = 33.1};
+    vesna.weapon = weapon;
+
+    Artifact circlet = make_artifact(ArtifactSlot::circlet, StatType::crit_rate);
+    Artifact flower = make_artifact(ArtifactSlot::flower, StatType::hp);
+    add_substat(flower, StatType::crit_rate, RollQuality::high, 6);
+
+    const double artifact_crit = circlet.main_stat_value + flower.substats[0].value;
+    const double over_cap = 19.2 + 5.0 + 33.1 + artifact_crit - 100;
+
+    equip_artifact(vesna, circlet);
+    equip_artifact(vesna, flower);
+
+    double expected = score_artifact(circlet, weights) + score_artifact(flower, weights) -
+                      (over_cap / get_substat_values(StatType::crit_rate)[3]);
+    assert(approx(score_build(vesna, weights, test_sets, count_set_pieces(vesna)), expected));
+}
+
+// TEST: CRIT Rate removal is limited to what the artifacts contributed
+void test_crit_rate_over_cap_from_character_only()
+{
+    std::vector<ArtifactSet> test_sets(1);
+
+    Character vesna = {};
+    vesna.base_stats[StatType::crit_rate] = 80.0;
+
+    StatBlock weights = {};
+    weights[StatType::crit_rate] = 1.0;
+
+    Weapon weapon = {.name = "test", .id = "test", .secondary_stat = StatType::crit_rate, .secondary_stat_value = 33.1};
+    vesna.weapon = weapon;
+
+    // character is at 113.1 before any artifacts
+    Artifact flower = make_artifact(ArtifactSlot::flower, StatType::hp);
+    add_substat(flower, StatType::crit_rate, RollQuality::high, 6);
+    equip_artifact(vesna, flower);
+
+    assert(approx(score_build(vesna, weights, test_sets, count_set_pieces(vesna)), 0.0));
 }
 
 // TEST: A mediocre artifact with the correct main stat should be preferred over a different artifact with good substats
@@ -301,6 +358,8 @@ int main()
         test_raw_stats_outweigh_2pc_bonus_effect();
         test_known_game_values();
         test_crit_roll_score_equally();
+        test_crit_rate_over_cap();
+        test_crit_rate_over_cap_from_character_only();
         test_artifact_main_stat_preference();
         test_main_stats_rank_by_weight();
     }

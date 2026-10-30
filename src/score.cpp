@@ -31,13 +31,24 @@ double score_artifact(const Artifact& artifact, const StatBlock& weights)
     return score;
 }
 
-double score_build(const Character& character, const StatBlock& weights, const std::vector<ArtifactSet>& set_catalog)
+// Must cover the same CRIT Rate sources as calculate_total_stats().
+// Kept separate because calculating the full StatBlock was slow.
+double score_build(const Character& character, const StatBlock& weights, const std::vector<ArtifactSet>& set_catalog,
+                   const SetPieceCounts& set_pieces)
 {
     double score = 0.0;
     double artifact_crit_rate = 0.0;
+    double character_crit_rate = character.base_stats[StatType::crit_rate];
 
-    const SetPieceCounts set_pieces = count_set_pieces(character);
-    StatBlock totals = calculate_total_stats(character, set_catalog, set_pieces);
+    if (character.weapon && character.weapon->secondary_stat == StatType::crit_rate)
+    {
+        character_crit_rate += character.weapon->secondary_stat_value;
+    }
+
+    if (character.ascension_stat.stat == StatType::crit_rate)
+    {
+        character_crit_rate += character.ascension_stat.value;
+    }
 
     for (const auto& artifact : character.artifact_slots)
     {
@@ -76,6 +87,8 @@ double score_build(const Character& character, const StatBlock& weights, const s
 
         const StatBlock& two_pc_stats = *set.two_pc_stats;
 
+        character_crit_rate += two_pc_stats[StatType::crit_rate];
+
         for (size_t i = 0; i < static_cast<size_t>(StatType::count); ++i)
         {
             const StatType stat = static_cast<StatType>(i);
@@ -98,7 +111,9 @@ double score_build(const Character& character, const StatBlock& weights, const s
 
     // Remove value of CRIT Rate over cap, but only the portion the artifacts
     // contributed — CRIT from the character/weapon was never added to score.
-    double over_cap = totals[StatType::crit_rate] - CRIT_RATE_CAP;
+    double total_crit_rate = artifact_crit_rate + character_crit_rate;
+    double over_cap = total_crit_rate - CRIT_RATE_CAP;
+
     double wasted_crit_rate = std::min(over_cap, artifact_crit_rate);
     if (wasted_crit_rate > 0.0)
     {

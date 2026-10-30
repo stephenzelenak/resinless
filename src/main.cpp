@@ -146,8 +146,9 @@ int main(int argc, char* argv[])
         print_character_stats(character, artifact_sets);
 
         auto evaluate_build = [&]() -> std::pair<int, double> {
-            return {plan_progress(count_set_pieces(character), set_plan),
-                    score_build(character, character_build->stat_weights, artifact_sets)};
+            const SetPieceCounts set_pieces = count_set_pieces(character);
+            return {plan_progress(set_pieces, set_plan),
+                    score_build(character, character_build->stat_weights, artifact_sets, set_pieces)};
         };
 
         // main farming loop
