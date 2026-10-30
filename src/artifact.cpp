@@ -201,7 +201,7 @@ static constexpr std::array<int, static_cast<size_t>(StatType::count)> substat_w
     0  // physical_dmg
 };
 
-static int get_substat_weight(StatType stat)
+static constexpr int get_substat_weight(StatType stat)
 {
     SZ_ASSERT(stat < StatType::count);
     return substat_weights[static_cast<size_t>(stat)];
@@ -227,6 +227,7 @@ static constexpr std::array<SubstatPool, static_cast<size_t>(StatType::count)> s
                 continue;
             }
             pools[i].stats[pools[i].size++] = stat;
+            pools[i].total_weight += get_substat_weight(stat);
         }
     }
 
@@ -259,6 +260,7 @@ static SubstatPool build_substat_pool(const Artifact& a)
         }
 
         pool.stats[pool.size++] = stat;
+        pool.total_weight += get_substat_weight(stat);
     }
 
     return pool;
@@ -410,27 +412,21 @@ static double calculate_crit_value(const Artifact& a)
 static StatType take_substat_from_pool(SubstatPool& substat_pool)
 {
     SZ_ASSERT(substat_pool.size > 0);
-    std::array<int, SUBSTAT_TYPE_COUNT> weights = {};
 
-    int total = 0;
+    int r = roll_int(0, substat_pool.total_weight - 1);
     for (size_t i = 0; i < substat_pool.size; ++i)
     {
-        weights[i] = get_substat_weight(substat_pool.stats[i]);
-        total += weights[i];
-    }
-
-    int r = roll_int(0, total - 1);
-    for (size_t i = 0; i < substat_pool.size; ++i)
-    {
-        r -= weights[i];
+        r -= get_substat_weight(substat_pool.stats[i]);
         if (r < 0)
         {
             const StatType picked = substat_pool.stats[i];
             std::shift_left(substat_pool.stats.begin() + i, substat_pool.stats.begin() + substat_pool.size, 1);
             --substat_pool.size;
+            substat_pool.total_weight -= get_substat_weight(picked);
             return picked;
         }
     }
+
     throw Error("Substat weight walk did not select a stat");
 }
 

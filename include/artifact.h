@@ -57,7 +57,8 @@ struct SubstatRoll
 struct SubstatPool
 {
     std::array<StatType, SUBSTAT_TYPE_COUNT> stats;
-    size_t size;
+    size_t size = 0;
+    int total_weight = 0;
 };
 
 Artifact generate_artifact(Rarity r);
