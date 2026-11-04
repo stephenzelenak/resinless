@@ -4,9 +4,33 @@
 #include "error.h"
 #include "genshin_types.h"
 
+#include <algorithm>
 #include <format>
+#include <iterator>
 
 namespace genshin {
+
+std::string format_aligned_keys(const std::vector<std::pair<std::string, std::string>>& entries)
+{
+    if (entries.empty())
+    {
+        return {};
+    }
+
+    size_t max_length = 0;
+    for (const auto& entry : entries)
+    {
+        max_length = std::max(max_length, entry.first.length());
+    }
+
+    std::string formatted;
+    for (const auto& entry : entries)
+    {
+        std::format_to(std::back_inserter(formatted), "{:>{}}: {}\n", entry.first, max_length, entry.second);
+    }
+
+    return formatted;
+}
 
 WeaponType weapon_type_from_string(const std::string& s)
 {

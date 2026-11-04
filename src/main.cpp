@@ -20,6 +20,7 @@
 #include <cstdint>
 #include <cstdlib>
 #include <format>
+#include <locale>
 #include <print>
 #include <ranges>
 #include <string>
@@ -151,6 +152,10 @@ int main(int argc, char* argv[])
                     score_build(character, character_build->stat_weights, artifact_sets, set_pieces)};
         };
 
+#if SZ_DEBUG
+        const std::locale locale("");
+#endif
+
         // main farming loop
         std::pair<int, double> current = evaluate_build();
         for (size_t i = 0; i < parsed_args.runs; ++i)
@@ -174,9 +179,12 @@ int main(int argc, char* argv[])
 
                 if (candidate > current)
                 {
-                    SZ_DBG("[Run %zu] Upgrade: %s (%.2f -> %.2f) (plan progress: %d -> %d)", i,
-                           artifact_slot_to_string(drop_slot).c_str(), current.second, candidate.second, current.first,
-                           candidate.first);
+#if SZ_DEBUG
+                    std::string formatted_run_number = std::format(locale, "{:L}", i);
+                    SZ_DBG("[Run %s] Upgrade: %s (%.2f -> %.2f) (plan progress: %d -> %d)",
+                           formatted_run_number.c_str(), artifact_slot_to_string(drop_slot).c_str(), current.second,
+                           candidate.second, current.first, candidate.first);
+#endif
                     current = candidate;
                 }
                 else

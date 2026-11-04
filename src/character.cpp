@@ -9,6 +9,8 @@
 
 #include <algorithm>
 #include <cstdint>
+#include <format>
+#include <locale>
 #include <print>
 
 namespace genshin {
@@ -233,7 +235,7 @@ void print_character_stats(const Character& c, const std::vector<ArtifactSet>& s
                 if (value > 0.0)
                 {
                     std::string stat_name = stat_type_to_string(stat);
-                    std::println("  {}: {:+.1f}", stat_name, value);
+                    std::println("{}: {:+.1f}", stat_name, value);
                 }
             }
         }
@@ -242,16 +244,22 @@ void print_character_stats(const Character& c, const std::vector<ArtifactSet>& s
             std::println("{} ({} pieces) (not modeled)", set.name, count);
         }
     }
-    std::println("Max HP: {:.0f}", computed_stats[StatType::hp]);
-    std::println("ATK: {:.0f}", computed_stats[StatType::atk]);
-    std::println("DEF: {:.0f}", computed_stats[StatType::def]);
-    std::println("Elemental Mastery: {:.0f}", computed_stats[StatType::elemental_mastery]);
-    std::println("CRIT Rate: {:.1f}%", computed_stats[StatType::crit_rate]);
-    std::println("CRIT DMG: {:.1f}%", computed_stats[StatType::crit_dmg]);
-    std::println("Energy Recharge: {:.1f}%", computed_stats[StatType::energy_recharge]);
-    std::println("Elemental DMG Bonus: {:.1f}%", elem_dmg);
-    std::println("Healing Bonus: {:.1f}%", computed_stats[StatType::healing_bonus]);
-    std::println();
+
+    const std::locale locale("");
+
+    const std::vector<std::pair<std::string, std::string>> stat_entries = {
+        {"Max HP", std::format(locale, "{:.0Lf}", computed_stats[StatType::hp])},
+        {"ATK", std::format(locale, "{:.0Lf}", computed_stats[StatType::atk])},
+        {"DEF", std::format(locale, "{:.0Lf}", computed_stats[StatType::def])},
+        {"Elemental Mastery", std::format(locale, "{:.0Lf}", computed_stats[StatType::elemental_mastery])},
+        {"CRIT Rate", std::format(locale, "{:.1Lf}%", computed_stats[StatType::crit_rate])},
+        {"CRIT DMG", std::format(locale, "{:.1Lf}%", computed_stats[StatType::crit_dmg])},
+        {"Energy Recharge", std::format(locale, "{:.1Lf}%", computed_stats[StatType::energy_recharge])},
+        {"Elemental DMG Bonus", std::format(locale, "{:.1Lf}%", elem_dmg)},
+        {"Healing Bonus", std::format(locale, "{:.1Lf}%", computed_stats[StatType::healing_bonus])},
+    };
+
+    std::print("{}", format_aligned_keys(stat_entries));
 }
 
 } // namespace genshin

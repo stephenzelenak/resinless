@@ -4,8 +4,12 @@
 #include "artifact.h"
 
 #include <string>
+#include <utility>
+#include <vector>
 
 namespace genshin {
+
+std::string format_aligned_keys(const std::vector<std::pair<std::string, std::string>>& entries);
 
 WeaponType weapon_type_from_string(const std::string& s);
 std::string weapon_type_to_string(const WeaponType w);
